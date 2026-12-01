@@ -1,0 +1,104 @@
+ISLAND LIFE — UI LIQUID GLASS VÀ KHẢO SÁT ĐỒ HỌA BƯỚC 0
+Ngày 28/11/2026. Unity 6000.6.7f1.
+
+PHẠM VI ĐƯỢC THỰC HIỆN
+Theo yêu cầu bổ sung, chỉ thay nền bảng nhiệm vụ thành Liquid Glass.
+Đối với vật liệu, ánh sáng, địa hình, mở rộng đảo: chỉ khảo sát, chờ duyệt.
+Không tạo hay sửa model nhân vật, nhà hoặc cây trong lượt này.
+Không đổi 3 góc nhìn/phím G, nhiệm vụ, NPC, NavMesh hoặc Scene.
+
+UI ĐÃ THAY ĐỔI
+- Giữ tông xanh đậm và chữ vàng/trắng, vị trí và kích thước thích ứng hiện có.
+- Lấy cảnh từ đúng camera người chơi, làm mờ hai chiều ở 1/3 độ phân giải.
+- Viền bo tròn có phản sáng, khúc xạ nhẹ ở mép; chữ và thanh tiến độ vẫn sắc nét.
+- Không thêm camera hoặc đổi renderer asset. Dùng RenderGraph URP 17.6 hiện có.
+- Tạo GameObject con riêng trong Play Mode: “UI • Liquid Glass nhiệm vụ”.
+- Có nền dự phòng nếu shader hoặc nguồn cảnh không khả dụng.
+- Thanh máu, minimap và bảng F6 không đổi.
+
+TỆP THAY ĐỔI
+Có sẵn: Assets/Scripts/Environment/FirstDay.FinalRoute.cs — thay đúng đoạn vẽ nền HUD.
+Mới: Assets/Scripts/UI/QuestLiquidGlass.cs
+Mới: Assets/Resources/IslandLifeUI/QuestLiquidGlass.shader
+Mới: Assets/Resources/IslandLifeUI/QuestGlassBlur.shader
+Mới: Assets/Editor/QuestGlassReview.cs — công cụ xem trước bằng ô lưu tách biệt.
+Các tệp mới có .meta do Unity nhập. Không tải texture ngoài.
+
+SAO LƯU / HOÀN TÁC
+Backups/QuestLiquidGlass-before-20261128_001015
+Đã lưu FirstDay.FinalRoute.cs và .meta trước khi sửa, giữ mọi thay đổi có từ trước.
+Hoàn tác: dừng Play, khôi phục hai tệp trên từ backup; chuyển các tệp mới và .meta
+liệt kê ở trên ra ngoài Assets. Không cần khôi phục hoặc di chuyển nhà, đất hay NavMesh.
+Scene trước lượt có SHA256:
+810FC3C1588AB115A9E02ED37557D99CC4627BDAA01DBDE30B7E61184C854758
+
+KIỂM TRA UI
+Review.txt ghi kết quả lần xem trước gần nhất.
+Lần cuối: ShadersSupported=True, RuntimeErrors=0, Passed=True; Console 0 lỗi.
+Còn một cảnh báo Unity Account API/mạng của Editor, không thuộc shader hay gameplay.
+SHA256 Scene sau kiểm tra khớp hoàn toàn giá trị trước lượt; không ghi thay đổi môi trường.
+Ô lưu thử dùng hậu tố .glass-review, được xóa khi thoát; không xóa tiến độ thật.
+quest-glass-before.png và quest-glass-after.png chụp cùng vị trí/thời điểm trong game.
+Kiểm tra shader supported/không lỗi biên dịch và đếm lỗi runtime.
+Chưa benchmark FPS. Chưa thử trên thiết bị mobile hoặc pipeline HDRP.
+Một lỗi file request bị khóa trong công cụ xem trước đã được sửa bằng kiểm tra IOException;
+file request chỉ dùng trong Editor và không tham gia bản build.
+
+KHẢO SÁT BƯỚC 0 — CHƯA THAY MÔI TRƯỜNG
+1. Pipeline: URP 17.6.0, core 17.6.0; Quality PC dùng PC_RPAsset.
+   Graphics mặc định không gán pipeline nhưng Quality PC có override, đã xác nhận trong Play.
+   Không có package HDRP hoặc Post-processing Stack v2; hậu kỳ dùng Volume tích hợp URP.
+2. PC renderer đã có SSAO hoạt động: intensity 0,4, radius 0,3.
+   Depth/Opaque texture bật, render scale 1, HDR bật, main shadow 2048, 4 cascades,
+   shadow distance 50, hỗ trợ soft shadow. Không cần bật lại một SSAO thứ hai.
+3. Directional Light: “Test Directional Light”, soft shadows.
+   Giá trị lưu intensity 1,15; trong game CoastalAtmosphere điều chỉnh theo giờ/thời tiết,
+   tại lần kiểm tra ban ngày là 1,58. useColorTemperature=false; số 6570 K đang không áp dụng.
+   Vì script ghi đè theo thời gian, chỉ sửa Inspector không đủ để đổi ánh sáng lâu dài.
+4. Skybox: CoastalSky, shader Skybox/Procedural; exposure/tint được script chỉnh theo giờ.
+5. Global Volume runtime: “Issum • Nghề biển”, priority 30, weight 1.
+   Bloom intensity 0,22/threshold 1,18; Contrast 8; Saturation 12; Vignette intensity 0,12.
+   PC_RPAsset cũng tham chiếu SampleSceneProfile mặc định. Không nhầm profile mặc định với
+   Global Volume runtime và không chồng thêm Volume khi chưa đối chiếu.
+6. Vọng Triều: Sea-stone, Wall-oak, Honey-oak, Smoked-oak, Blue-slate, Slate-edge…
+   dùng URP Lit nhưng phần lớn không có BaseMap/Normal/MetallicGloss/AO.
+   Plank có WoodPlanks_Stylized_Albedo; một số đạo cụ M_Wood_Weathered có cả albedo/normal.
+7. Nhà lân cận nhập từ scene.gltf dùng atlas màu, roughness factor 0,6; nhóm vật liệu đã
+   kiểm tra không có normal/AO. Cần kiểm tra UV/submesh trước khi thay texture để tránh
+   làm ảnh hưởng mái, cửa và tường đang chung atlas.
+   Hai lối vào gần nhất được đo ở runtime: Nhà Xóm Thợ Gốm 3 (-16,73;6,16;-10,66)
+   và Nhà Xóm Thợ Gốm 1 (-12,80;6,14;-17,03). Đây là hai nhà đề xuất cho lượt PBR cùng Vọng Triều.
+8. Mặt đất là mesh, không phải Terrain; Ground_2/3/4 và Field loam đang dùng màu phẳng.
+   Không dùng Terrain Paint trực tiếp lên mesh. Tài nguyên có sẵn có JungleSoil, Grass,
+   Sand, CliffRock albedo/normal; chưa thấy bộ PBR đầy đủ roughness/AO phù hợp cho cả ba nhà.
+9. Cây không đồng nhất: M_Tree_Bark/M_Palm_Trunk có albedo/normal, lá có albedo;
+   Forest crown và một số bụi/cây tạo mới chỉ dùng màu. Không thay hàng loạt trong lượt UI.
+10. Blender MCP đang kết nối Blender 5.3.0, addon 2.0; không gọi dịch vụ AI trả phí.
+
+ĐỀ XUẤT CHỜ DUYỆT — MỖI LƯỢT MỘT HẠNG MỤC
+A. Theo ưu tiên mặt đất trong ảnh, làm thử một đoạn đường liên tục gần Vọng Triều:
+   vật liệu đất PBR, mép chuyển cỏ; giữ cao độ/collider/nhà hiện có.
+   Đề xuất từ đường trước hiên Vọng Triều đến lối vào Nhà Xóm Thợ Gốm 3.
+   Đo và chốt biên dải đường trước khi sửa; không áp đồng loạt toàn đảo.
+B. PBR riêng Vọng Triều và hai nhà gần nhất: sao chép material, kiểm tra UV trước;
+   gỗ/đá/ngói tách biệt, dùng normal và AO thật, chuyển roughness thành smoothness đúng URP.
+C. Tỷ lệ cửa/bậc và tiếp đất của đúng ba nhà; không di chuyển hay đổi kiểu nhà.
+D. Ánh sáng: chỉnh hệ đang có, không thêm hệ chồng; đo FPS trước/sau cùng camera, giờ,
+   độ phân giải và thời tiết. Sau đó mới đến chi tiết nhà và vật liệu nhân vật.
+E. Mở rộng đảo là lượt địa hình riêng, cần duyệt ranh giới/kích thước và đường tàu trước.
+   Không scale cả bản đồ vì sẽ đổi tỷ lệ nhà, lộ trình và va chạm. Giữ dữ liệu NavMesh cũ;
+   phần mới cần kế hoạch mặt đất/va chạm/điều hướng riêng sau khi được duyệt.
+
+ASSET CẦN XÁC NHẬN
+Thiếu bộ texture gỗ, đá/tường, ngói và đất có đủ albedo/normal/roughness/AO đã kiểm chứng
+nguồn/giấy phép và phù hợp phong cách ảnh. Chưa tải hoặc gán asset ngoài.
+Cần người dùng duyệt việc tìm texture CC0 (hoặc cung cấp bộ có giấy phép sử dụng).
+Ảnh mẫu dùng để đối chiếu vật liệu, mật độ cỏ, tỷ lệ và ánh sáng; chưa cam kết mức giống 99%.
+
+HƯỚNG DẪN KIỂM TRA
+Trong Unity đang mở IslandLifeFinal: bấm Play ở thanh trên, chọn Tiếp tục để dùng ô lưu thật.
+Nhìn bảng nhiệm vụ góc trái dưới khi xoay camera; cảnh sau bảng mờ, chữ không mờ.
+Thử G, J và nhận một mục tiêu mới để kiểm tra điều khiển/nội dung vẫn giữ nguyên.
+Bấm Stop để trở lại Edit Mode. Muốn so sánh không dùng tiến độ thật:
+Tools > Island Life > Review > Preview Liquid Glass (safe profile).
+Gửi “đạt” hoặc “sửa: …” cho UI; phần môi trường chỉ thực hiện sau khi duyệt phạm vi tiếp theo.

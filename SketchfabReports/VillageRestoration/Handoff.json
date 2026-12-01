@@ -1,0 +1,29 @@
+{
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "Milestone": "Lượt 1",
+  "Keys": {
+    "J": "Sổ tay",
+    "Tab": "Đổi trang Cư dân khi đang mở sổ",
+    "V": "Thứ nhất, qua vai, thứ ba",
+    "K": "Theo dõi nghề cá"
+  },
+  "Village": {
+    "Lights": "Đèn nhà trưởng làng và xóm thợ gốm theo tuyển dụng và giờ",
+    "Roles": [
+      "Trưởng làng",
+      "Thợ gốm"
+    ],
+    "DailyKilnCoins": 6
+  },
+  "Tests": [
+    "Ba góc, tường, lò, 3 mẫu thân cây, cửa phòng, tải lại",
+    "Cửa 112 nhà, thuyền và bơi, đơn gốm, Kho Sao, Ngày Một 9/9"
+  ],
+  "LeftForNextMilestone": [
+    "Tuyển ngư dân và thợ mộc",
+    "Tiến trình mở thuyền/cầu/dây leo, góc toàn cảnh",
+    "Huy hiệu khi đủ 4 người và sáng đèn toàn làng"
+  ],
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\VillageRestoration-before-20261122_224649",
+  "Rollback": "Đóng Unity, đưa ba script mới và tài sản VillageRestoration cùng meta ra ngoài Assets. Khôi phục Scene và năm script đã sao lưu."
+}

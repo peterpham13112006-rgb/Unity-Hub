@@ -1,0 +1,1119 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 7644)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 1968)
+VBCSCompiler prewarm took 16.21 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-11-19T17:11:29.5455337Z"
+OS: 'Windows 11  (10.0.26100) Professional' Language: 'en' Physical Memory: 16124 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-19T17:11:29Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15520, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+
+COMMAND LINE ARGUMENTS:
+D:\SQL\UNT2\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118
+-executeMethod
+IslandLifeQA.GardenHamletPlayQA.Run
+-logFile
+D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118/GardenHamlet-release.log
+Successfully changed project path to: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118
+D:/SQL/DUANLON/Backups/IslandLifeFinal-QA-20261118
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              970c2b9cd3f04adbb378a85e7eda267d
+  Correlation Id:          bbf8d8a9fa080202f820f94d121f0d95
+  External correlation Id: 839969517018132697
+  Machine Id:              y7OEbmLFOYFdlwbbWSe0lhohGfo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-11-19T17:11:29.5995935Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968542257844-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+Player connection [21996]  Target information:
+
+Player connection [21996]  * "[IP] 192.168.0.100 [Port] 55505 [Flags] 2 [Guid] 3605593558 [EditorId] 3605593558 [Version] 1048832 [Id] WindowsEditor(7,Admin-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [21996] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21996] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-13520" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/SQL/UNT2/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/SQL/DUANLON/Backups/IslandLifeFinal-QA-20261118Unity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/SQL/UNT2/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/SQL/DUANLON/Backups/IslandLifeFinal-QA-20261118/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 (ID=0x2507)
+    Vendor:          NVIDIA
+    VRAM:            8041 MB
+    App VRAM Budget: 7273 MB
+    Driver:          32.0.15.9186
+Initialize mono
+Mono path[0] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56520
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.000982 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.596 seconds
+Domain Reload Profiling: 1004ms
+	BeginReloadAssembly (98ms)
+		CreateAndSetChildDomain (7ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (247ms)
+		LoadAssemblies (91ms)
+		TypeCache.Refresh (169ms)
+			TypeCache.ScanAssembly (158ms)
+		AnalyzeDomain (0ms)
+	FinalizeReload (597ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (88ms)
+			ProcessInitializeOnLoadAttributes (119ms)
+			ProcessInitializeOnLoadMethodAttributes (182ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 64 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.assistant@2.21.0-pre.2 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ai.assistant@890548b66362)
+    com.unity.ai.inference@2.6.1 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.ai.navigation@2.0.16 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.cloud.gltfast@6.20.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.cloud.gltfast@11ddc2436f97)
+    com.unity.collab-proxy@2.13.6 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.dt.app-ui@2.2.4 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.dt.app-ui@8606a9847e5b)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.searcher@4.9.5 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1)
+    com.unity.ugui@2.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.render-pipelines.core@13460d8ea9e5)
+    com.unity.shadergraph@17.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.shadergraph@8b7e693cdbfe)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.burst@2.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.mathematics@1.4.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.2d.sprite@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.graph-authoring@1.0.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.ext.nunit@2.1.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.test-framework.performance@6.6.0 (location: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 2.13 ms, found 5 plugins.
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/Backups/IslandLifeFinal-QA-20261118
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 2s349ms
+[1183/1563  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1559/1563  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[1560/1563  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 150 defines and 392 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1561/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1562/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.32 seconds), 5 items updated, 1563 evaluated
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Total cache size 268397720
+Total cache size after purge 268397720, took 00:00:00.2724412
+AssetDatabase: script compilation time: 3.345774s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.15 ms, found 5 plugins.
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.512 seconds
+Domain Reload Profiling: 2641ms
+	BeginReloadAssembly (256ms)
+		DisableScriptedObjects (65ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (73ms)
+	LoadAllAssembliesAndSetupDomain (780ms)
+		LoadAssemblies (336ms)
+		TypeCache.Refresh (269ms)
+			TypeCache.ScanAssembly (250ms)
+		AnalyzeDomain (76ms)
+			BuildScriptInfoCaches (69ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1512ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (124ms)
+			ProcessInitializeOnLoadAttributes (791ms)
+			ProcessInitializeOnLoadMethodAttributes (261ms)
+		AwakeInstancesAfterBackupRestoration (24ms)
+Starting new worker id: 0 with log in D:/SQL/DUANLON/Backups/IslandLifeFinal-QA-20261118/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 3.88 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=9ad04170e521ca44abd57ca68234594e): Total: 7.171 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2077 ms
+		Asset DB Callback time: managed=462 ms, native=43 ms
+		Scripting: domain reloads=1, domain reload time=1180 ms, compile time=3348 ms, other=58 ms
+		Project Asset Count: scripts=2029, non-scripts=6219
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 15.389ms
+	ApplyChangesToAssetFolders: 0.640ms
+	Scan: 138.722ms
+	Collect global state as custom dependencies: 15.469ms
+	OnSourceAssetsModified: 0.513ms
+	CategorizeScriptCompilationAssets: 41.044ms
+	ProcessAssetsWithTransientArtifactChanges: 73.986ms
+	CategorizeAssets: 99.082ms
+	CompileScripts: 3347.680ms
+	ImportOutOfDateAssets: 1539.992ms (1523.625ms without children)
+		UnloadImportedAssets: 1.993ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.538ms
+		ImportSchedulerStart: 12.782ms
+	PostProcessAllAssets: 464.065ms
+		VCAutoAddAssetPostprocess 1.012ms
+		XRBuildSystem.XRAssetImported 0.558ms
+		MonoPostProcessAllAssets: 461.818ms
+			AssetPostprocessor.OnPostprocessAllAssets 167.786ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 43.479ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.203ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 15.572ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.691ms
+			AssetChangedListener.OnPostprocessAllAssets 2.988ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.190ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 1.837ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.521ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.479ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.378ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.377ms
+			AssetChangeDetector.OnPostprocessAllAssets 1.103ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.014ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.818ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.650ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.616ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.535ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.517ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.454ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.439ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.379ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.376ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.348ms
+			PostProcessor.OnPostprocessAllAssets 0.318ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.318ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.317ms
+			AssetEvents.OnPostprocessAllAssets 0.302ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.284ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.275ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.263ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.205ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.164ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.157ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.150ms
+			SyncVS.PostprocessSyncProject 0.141ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.137ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.126ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.126ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.078ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.060ms
+	PostAssetChangesProfiler: 27.492ms
+	UnloadStreamsBegin: 2.018ms
+	PersistCurrentRevisions: 0.360ms
+	GenerateScriptTypeHashes: 2.172ms
+	GenerateScriptTypeSerializationHashes: 3.735ms
+	Untracked: 1385.515ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 3.325ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-IslandSurvival3D
+Unloading 70 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8855 unused Assets / (23.5 MB). Loaded Objects now: 9901.
+Memory consumption went from 0.56 GB to 0.54 GB.
+Total: 22.743100 ms (FindLiveObjects: 1.143300 ms CreateObjectMapping: 0.627700 ms MarkObjects: 14.870400 ms  DeleteObjects: 5.728700 ms)
+
+Opening scene 'Assets/Scenes/IslandLifeFinal.unity'
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/IslandLifeFinal.unity'
+	Deserialize:            253.875 ms
+	Integration:            348.315 ms
+	Integration of assets:  1.601 ms
+	Thread Wait Time:       -0.014 ms
+	Total Operation Time:   603.777 ms
+Unloading 11 unused Assets / (199.5 KB). Loaded Objects now: 48311.
+Memory consumption went from 0.63 GB to 0.63 GB.
+Total: 20.166300 ms (FindLiveObjects: 3.442000 ms CreateObjectMapping: 0.856700 ms MarkObjects: 14.997000 ms  DeleteObjects: 0.105500 ms)
+
+Importing 'GUID: 02cb412a2f896f24ca6661f094200efb - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579' with importer (DefaultImporter)
+Imported 'GUID: 02cb412a2f896f24ca6661f094200efb' -> (Import Result ID: 'a8121b7d1233f5698a79073489238f39') in 0.012 seconds [static dependencies only]. Details - ImportResultOutputID=e75d516f76c9df9d37eb9c2ee4512cba DependenciesID=3c2d7985db8ca832901af7ea74868568 StaticDependenciesID=acc61ff188b77050ad66274142bf0951 
+Asset Pipeline Refresh (id=531684b67482f9b48ae1e6169cedcbd8): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a7b5d6d59d1d19b42ba96b474b79dd5a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/GardenRoadGround.asset' with importer (NativeFormatImporter)
+Imported 'GUID: a7b5d6d59d1d19b42ba96b474b79dd5a' -> (Import Result ID: '43de5634ea8af9d13a9a94d243349985') in 0.034 seconds [static dependencies only]. Details - ImportResultOutputID=e219c4bcd26ea0145dea2b6fe14f38ec DependenciesID=7b5d241d03295807fc46d8f927224dbf StaticDependenciesID=4fcc50c27a17db206d2cf30919942013 
+Refreshing native plugins compatible for Editor in 2.11 ms, found 5 plugins.
+Asset Pipeline Refresh (id=ea12ed23aa000bb4e8fe46a8e225a304): Total: 0.092 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+Importing 'GUID: 0014fa460401349418e40b9edd528cde - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.001_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0014fa460401349418e40b9edd528cde' -> (Import Result ID: 'c119c8d2877393a265505200c8a4f549') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a7add5792129b9bf98908b774aae058f DependenciesID=68d81d7365922ee7e725939b6ed5065c StaticDependenciesID=de220835ca3c1043648a8bbad24fc980 
+Asset Pipeline Refresh (id=e59ca1d81ae66394db4791ad604d522a): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bc64b7de963d48e45b9e6d6b2a80f28b - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.001_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: bc64b7de963d48e45b9e6d6b2a80f28b' -> (Import Result ID: '06c7134ce94e3e14c502f28a4087bf3f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2be68f85dcf7c50446ee0be831830ee4 DependenciesID=b728203dfe49da3b3e8de50c0c487bd9 StaticDependenciesID=3b134ec8969a63711a9dfd0e913a0d4d 
+Asset Pipeline Refresh (id=c47b611c86f58c24982022dabe5d0072): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: edc8d0025ff70db4b85ed83720e70366 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.001_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: edc8d0025ff70db4b85ed83720e70366' -> (Import Result ID: 'f4270c2a95bbf76054e0cedff6f44b9a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=91980f3a8d2a22f549e4177cc7bd3d30 DependenciesID=fb1040653bef521554d44990f4b79a83 StaticDependenciesID=df7ab5f8479b217917746f882c87bb77 
+Asset Pipeline Refresh (id=4f4019114eb0124479eb63f1e3fa7271): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b06f76f6701c3254da47ed876e7cd694 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.001_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b06f76f6701c3254da47ed876e7cd694' -> (Import Result ID: '2b0aae2632571b1bee07b30c2b2d55d1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4d8d2fce991cbeb973ee87f872fb99b2 DependenciesID=6d45133c2f2b5f1396116c7905cb26a5 StaticDependenciesID=727a90bddadbe29a71ecfc54feeb75a6 
+Asset Pipeline Refresh (id=0aaab78b22a66fe429947c092797137c): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a1a02130b064ea046aa1d2b47d85d68f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_5C3821.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a1a02130b064ea046aa1d2b47d85d68f' -> (Import Result ID: '7f3b0fcef3e10bce643e2c9d7034e8c3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=45c2ceb37481b0c271184bb743f804c5 DependenciesID=4ceb4b8c03bfbd1ae815b9c8d02a909b StaticDependenciesID=6ff923e8208ecb6f940d7cf67db2a097 
+Refreshing native plugins compatible for Editor in 2.22 ms, found 5 plugins.
+Asset Pipeline Refresh (id=1ee83b6ff1f653b47a0c926c2ab0347a): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fa0371358ba88a944a0d82399bc21965 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_50311D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fa0371358ba88a944a0d82399bc21965' -> (Import Result ID: '708c524b07af1f3c47e66123ed702d05') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=703453e46c2fc7c5e8effa3f54201409 DependenciesID=c1ef55db6cc89837d1ffd043331612d3 StaticDependenciesID=571b324870a8d8890bd8799459c27329 
+Refreshing native plugins compatible for Editor in 2.06 ms, found 5 plugins.
+Asset Pipeline Refresh (id=82e1808c6ac18bd4a9f00619173686ea): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1a9196baf71ea4d47bb40db1f318abec - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_56351F.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1a9196baf71ea4d47bb40db1f318abec' -> (Import Result ID: '097477252a79f0135f01d2974b39e8c9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fa315daf3772d6f41ae41e8e18cc7f1c DependenciesID=c73335e7145cc91de4502fd25c6c95bc StaticDependenciesID=33054edf8a25c2ab9166100e2e1094c8 
+Asset Pipeline Refresh (id=8bc9959abd50bc34887435fe78d5f9d4): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b98b03f05fb55f041935a21e77794406 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_623C23.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b98b03f05fb55f041935a21e77794406' -> (Import Result ID: 'a30cdbf9e5b1c9e9b99b76e62220d6d4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=04dd885ed2a8154f711b9150e4ce243e DependenciesID=ba247532c348fc2ea52343b3f0423727 StaticDependenciesID=51cf67f521224c7a883b83b17c31d0de 
+Asset Pipeline Refresh (id=625eaea43822ef44d8d652d918ca597e): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 38df9fc502f1959478eb6a2fa23d0dd0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A5A083.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 38df9fc502f1959478eb6a2fa23d0dd0' -> (Import Result ID: 'a81fcdc326aeebedb6ff1ca1efb6eeb7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=33178d8a949ca096812537f891f28dda DependenciesID=fcebe90444171cc2a9ed7386e4007ae2 StaticDependenciesID=e4a7675c4da97dd908aa4c56c609d58c 
+Refreshing native plugins compatible for Editor in 2.12 ms, found 5 plugins.
+Asset Pipeline Refresh (id=839f742a96ad9e141b139ee5dd5147aa): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e56de757704426049b00e8326a860428 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_301B11.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e56de757704426049b00e8326a860428' -> (Import Result ID: '452deebb9ab2f17e9a32cb84b926c76e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a5d9660d0b8c94a503c78bbf9319de3a DependenciesID=f9e02be735dd02f0e12364570a883983 StaticDependenciesID=1c355e516025ad75a0c3e48f5958942b 
+Asset Pipeline Refresh (id=9284fdecc7d85504387c0ae0cba05287): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a8d89a7949683a84ab6c9ad5e1d483b6 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_427A7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a8d89a7949683a84ab6c9ad5e1d483b6' -> (Import Result ID: 'd0737bf3fd33c53a218b593206496972') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=48db1b3636e2a002adfd1b89353b7456 DependenciesID=e6f2fd6f1a64c2d97b0e3d2f8ac5bd07 StaticDependenciesID=97e3cc961b22fbfe029ab20087eb0cb7 
+Asset Pipeline Refresh (id=ed7de3d1451deff4e83dcb94bd4a2f3e): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3d546678b6f55804399ad02fcafdbcbe - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_AF9B76.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3d546678b6f55804399ad02fcafdbcbe' -> (Import Result ID: '8a6a013dd41838d4780a8a813f7f4f34') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ef4d8d77f7a9d168fba3661e88d1e986 DependenciesID=a65441549816066a0f38fa24de26ee1e StaticDependenciesID=6908a07e7b0632ac65a6471c4502ec15 
+Asset Pipeline Refresh (id=1d878ac5e3ed21841bb52775d0a7b537): Total: 0.051 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 760ea800cad1d3547865956796e1194f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_2B363D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 760ea800cad1d3547865956796e1194f' -> (Import Result ID: '4a2e9cd6451ffb475b183fbc57bf9f5f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bdb4e7bee805d96b291a243bc44b46d0 DependenciesID=97c23e1087a554fc289d887f1f928732 StaticDependenciesID=9ec83cb054d01970570cc8f45ffce370 
+Asset Pipeline Refresh (id=ed6cbab9bca386e47ba13f1dbdae7ef1): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c9bfbd9969e5e274eb56b7574b960528 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_DBC294.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c9bfbd9969e5e274eb56b7574b960528' -> (Import Result ID: 'e7f2f90e542f229fedffa4d7364ade06') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=d783a4004830b312df4231dbf1bea863 DependenciesID=8e9a504b1136ba109e67f3e60fb8dbd6 StaticDependenciesID=d80ee14679e4ffaef13dd61dd27d15af 
+Asset Pipeline Refresh (id=816110b7df6bdd249a520391ba61a039): Total: 0.051 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 15fcd77416ff63942925b66c60667853 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_AB6E30.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 15fcd77416ff63942925b66c60667853' -> (Import Result ID: 'cf36e175e9e02d243adcd1b565977469') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c42134c8ba1dd1cb9b2e6091ad0dd331 DependenciesID=9719917d74670f7354999d9a2adeb66f StaticDependenciesID=e517116e4beac294ee0a243f83c6f5aa 
+Asset Pipeline Refresh (id=9bda2287a7d238e42a71f8f005e73504): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 97f8fef64aed372419cfb2b12a6233a6 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFBF75.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 97f8fef64aed372419cfb2b12a6233a6' -> (Import Result ID: 'ee53ebeb4190c5f9441a4926a422ed85') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6dde748907251a4491cdc4c1dc2a6571 DependenciesID=bfe8ff36d8b4408ecbd99d6e84c68cf7 StaticDependenciesID=88703202a77dd7113a34c4d3fa84e504 
+Asset Pipeline Refresh (id=9757bf0dad24cad40963430c9259f9a1): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2273 ms: Could not connect to server
+Importing 'GUID: 7a1109b73e426ab4499f8b1857a24414 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFC786.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7a1109b73e426ab4499f8b1857a24414' -> (Import Result ID: 'af48e33bd8df6b67d68c80c5de5fcba7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1f6d83f16df983d4113d94dd034ab1c1 DependenciesID=7a173fd57c9e02b9db278f2a3809cb58 StaticDependenciesID=43a3f8db913c79cc96e9031881827f13 
+Asset Pipeline Refresh (id=9aaa5c57b14aa5246838847739baac3f): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f06e0fb8e7631144bb9d18a2d96abc62 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/GardenHouseA.prefab' with importer (PrefabImporter)
+Imported 'GUID: f06e0fb8e7631144bb9d18a2d96abc62' -> (Import Result ID: '1011392e04b35798c48b45e32ea40020') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b2fe4df867f098b5a2fd67302862442 DependenciesID=5d22d254d1d1d9d7d8a320cea3f09cd5 StaticDependenciesID=2730fcdb1ac8b1e1a54e6170ae5b41a8 
+Asset Pipeline Refresh (id=c1bff73218b7f0e4fb7d089d3bb72633): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f89deb7615b19f7449adb871db27ec61 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.003_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f89deb7615b19f7449adb871db27ec61' -> (Import Result ID: 'cec149e3f75f4858197d0b2cf01b30eb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f149e87224e58fe570655743adf0e5db DependenciesID=dba9031bd3c2cdeafebef4bed063236f StaticDependenciesID=8a2c3acbe286cb0bc70db1ecd359b44b 
+Asset Pipeline Refresh (id=6aac7d9191948374797df79d6e2f2ef4): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 9ae035e57c4799743bde242076bc2e79 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.003_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 9ae035e57c4799743bde242076bc2e79' -> (Import Result ID: 'a393d751149f4fcccf975977c939ce7b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=47b89656134a5f3ed47ffd3ae0d37a9f DependenciesID=e0b328c73fffc0dff2d0a0b92ff396ae StaticDependenciesID=9c7cb8cf57e9e763e9108e42fdc0b6da 
+Asset Pipeline Refresh (id=547e87d072eaf9e43aadf5a8b4a5f8dc): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c50f85c2e8d13a345abc0b67e9e592f2 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.003_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: c50f85c2e8d13a345abc0b67e9e592f2' -> (Import Result ID: '371cc71c60f3a7c9df4312a580f60106') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eeae197ee1c99b0d24c416d2798f9f49 DependenciesID=3489b7e2e5bde5b69ea60c7304a3eec7 StaticDependenciesID=b8a8a42d7534501b7f3ac482eb0ffa44 
+Asset Pipeline Refresh (id=18135969808a70b4cad2eacbab8e59df): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b1af0c5e5897d6c4c838189c74d61d81 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.003_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b1af0c5e5897d6c4c838189c74d61d81' -> (Import Result ID: '79e9b7e1258dcbff86e461fd57617874') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a5bb6d45298d911fd896e8a6afcfcbd5 DependenciesID=ed0c15dd5e40c1ec99b9c5ea9cb596fb StaticDependenciesID=df8ef3188debea85ebb9ab2f10266da6 
+Asset Pipeline Refresh (id=37d9eb1650920fb4592b646f0043cb14): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ba504588c8258614eacdd596592bc0b0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A39E7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ba504588c8258614eacdd596592bc0b0' -> (Import Result ID: 'aa22a2961f697ff2b061a149cfd55055') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4c5889550c7d125766a486ad35c20bd7 DependenciesID=130f94f029b908510eb2498b64300948 StaticDependenciesID=f312d79bf961a88bbae7f1cff5d177f8 
+Asset Pipeline Refresh (id=ed9a9d687b88b00418d58000907a0448): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1569f6b2c9b7d634abd7836fa6904f6a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_4A785E.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1569f6b2c9b7d634abd7836fa6904f6a' -> (Import Result ID: 'e35a8f612748d9b5b3b799ea6f187954') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=53ccc4b154de1b097fdf1a06438425a0 DependenciesID=dad56f68413b65d705221fa80c033b1f StaticDependenciesID=6c6fecd318ca728f08ec5b7c80e93646 
+Asset Pipeline Refresh (id=8e741a7ec51c05e4395fab52ccf3ed0c): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1317c9d353c61d145818f46b805c3b7a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFCF96.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1317c9d353c61d145818f46b805c3b7a' -> (Import Result ID: '1cfd181825a9691c55e0c65f847d1514') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7c8fdb9b9d0316c039b1d82165ab64a5 DependenciesID=97d5a8f4c6cd4bdfcad27e089bcb8f85 StaticDependenciesID=2ebd43b74bcd6fa74a7f247f51868950 
+Asset Pipeline Refresh (id=f24ef5a98e5288e4b9ee8e2bcef5af3d): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: bac6171dff8d7a44c9974332ea75b095 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/GardenHouseB.prefab' with importer (PrefabImporter)
+Imported 'GUID: bac6171dff8d7a44c9974332ea75b095' -> (Import Result ID: '75908cbf1971ebf89652ab4000230dcf') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4354cb48e3e8659b4b6f29558b9305b9 DependenciesID=6cae78f531d190050fc7dbe839fe2949 StaticDependenciesID=ee3a3b04368243bfc92c2ef444e49b0a 
+Asset Pipeline Refresh (id=1ec9b3e02df4d1842a8a63380b48c9e2): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 355f1bc09485db04dbbc460535017194 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.004_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 355f1bc09485db04dbbc460535017194' -> (Import Result ID: 'ac384dc71419d12986d2f9ebae3e7df9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=56996a5f042c6a31160b35681dba4785 DependenciesID=20204f1392ef9bfac8ff53395d419cf5 StaticDependenciesID=ad4792dd35f79fe0354abebad4edcb6b 
+Asset Pipeline Refresh (id=4fff998d70c289842ab9154be9a7d94e): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8ab5a4df107ed9c49ac68b4a7ac89399 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.004_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 8ab5a4df107ed9c49ac68b4a7ac89399' -> (Import Result ID: 'e4a451d9bbd39156e2765c01acd4e217') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f6715eab2b8d766d96bcf2cb6d645c5b DependenciesID=af5fca2c1c5b13d51fa6437c653e945a StaticDependenciesID=98a9eaa0ba4a495035959cf674fc82c7 
+Asset Pipeline Refresh (id=f79de8c2018451a4eb92a5d547541603): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fe768a5bcdb791244aef31a116d29169 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.004_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: fe768a5bcdb791244aef31a116d29169' -> (Import Result ID: '304f4f873d494bc9508b32a967697879') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0b5ca703182820451d6fa5d4c8ba8015 DependenciesID=5b3ecb13a6a28b1fe2ab33210bb9444c StaticDependenciesID=198a3dde93ba562f4f2a20df4d9605d8 
+Refreshing native plugins compatible for Editor in 2.01 ms, found 5 plugins.
+Asset Pipeline Refresh (id=55104653190fda74f9d7830bccf7443d): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 22d89af8b37fd0c488610862ea10e68b - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.004_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 22d89af8b37fd0c488610862ea10e68b' -> (Import Result ID: 'ca879d9fd2006be2aa7f699fffc7cae5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f8853066292c68f9fb963757f9ffd913 DependenciesID=29e7e85fd809292331f2cf092dd48c65 StaticDependenciesID=e45096e30b2f217b631b1a3f31a865f2 
+Asset Pipeline Refresh (id=1a89dffc56152ec4aa47edb60c7ad68e): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ce1013f0eeb10dd42a694c9b2eb06445 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A69E73.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ce1013f0eeb10dd42a694c9b2eb06445' -> (Import Result ID: '94606de7d5843f44403c6542f9ef7399') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3dee7f0cb0c1351b5bdce9f4320456be DependenciesID=ad6c4b779f5d21ebbd54d62359c3039a StaticDependenciesID=b927f42da65978aae05eb5510788083f 
+Asset Pipeline Refresh (id=ec044a5c2d1f760479b50e53444f9665): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 69a9b1329a079f744a5275691d35bd7e - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_667D3D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 69a9b1329a079f744a5275691d35bd7e' -> (Import Result ID: 'd282a432b66f877db355fe6256e2a74d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=23090a8f7778a77ee093265e06d19bde DependenciesID=5aff79814a07892ee1a0f793d4d69e1d StaticDependenciesID=d4a28a750e4b74baf42d07d8f4b5199f 
+Asset Pipeline Refresh (id=c76603c9653751f47a5e9433275ab3f6): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 243cac5041c41394c8ee57464c7e04d3 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_63696B.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 243cac5041c41394c8ee57464c7e04d3' -> (Import Result ID: 'dda04dab92ceee370553afe7aa15f7ee') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e63cd099f684317348e955c439b1eb7e DependenciesID=23c07959ad4b0a17ba49f8b38b62e306 StaticDependenciesID=4c9794c1195c30db1e51702af172cb99 
+Asset Pipeline Refresh (id=880acc66ab60b3949b284ee418150914): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ac3c740b6617ea44fa847514021bb92d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FF6B1C.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac3c740b6617ea44fa847514021bb92d' -> (Import Result ID: '5f511e0f5db546f7740c82273e716efa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=af0cb3f4e243336f0cf3589a188c5dc8 DependenciesID=117ffd2f3a30d6977440a7dfa018fb01 StaticDependenciesID=72e464d458eb846895c41ed86123ec82 
+Asset Pipeline Refresh (id=fa3942c155db6f849b237251bea06c30): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e06ec78c852cc8840843166b25086b0f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFD6A7.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e06ec78c852cc8840843166b25086b0f' -> (Import Result ID: '2cd0360d0b27f1890b3585b0e0087551') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=83415aa7a2e9d74d3f6fbdf9a35ec946 DependenciesID=22f75468fbcdfa34134153ff0c0779bf StaticDependenciesID=686caec9a6036986d4290a1516b3138b 
+Asset Pipeline Refresh (id=22370dd3fbee00a4798c0547b2c4780c): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: c4b02a884acc3814f938e5765741a778 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/GardenHouseC.prefab' with importer (PrefabImporter)
+Imported 'GUID: c4b02a884acc3814f938e5765741a778' -> (Import Result ID: '111fe63f49ebef5d8675acfb86c3e854') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7dbceb7cd4ac7c4120ddfc74ef01bc6e DependenciesID=a42a8b64e9af10b195e0651b699f363f StaticDependenciesID=2948e6c42cf42c2b69d0c7b241058724 
+Asset Pipeline Refresh (id=b21bbf9cfc542e347819c0b245663c00): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[MatDebug] asset=assets/art/vegetation/palms/palmtree_1.fbx, go=Cọ ven vườn, slot=0, mName='palmtree_trunk' => ASSIGNED: M_Palm_Trunk
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:259)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/palms/palmtree_1.fbx, go=Cọ ven vườn, slot=1, mName='palmtree_leaves' => ASSIGNED: M_Palm_Fronds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:259)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 1, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 2, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 3, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 4, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '367cc2684ed4edc089b6b75a1e1982cb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=e8d39ef5c40fd03002e25353e4a1be8e StaticDependenciesID=31f4c3e732efa4a963b3b388de2428d4 
+Importing 'GUID: e06ec78c852cc8840843166b25086b0f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFD6A7.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e06ec78c852cc8840843166b25086b0f' -> (Import Result ID: 'df1fd460b0035650ffb3eba90468ea94') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=83415aa7a2e9d74d3f6fbdf9a35ec946 DependenciesID=eb79eddd9ba2e89e83e6bd0861fb9719 StaticDependenciesID=47b906afe2eb5db7e2086f103962f08c 
+Importing 'GUID: a1a02130b064ea046aa1d2b47d85d68f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_5C3821.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a1a02130b064ea046aa1d2b47d85d68f' -> (Import Result ID: 'e77b2841ac37642a330b1db01ed5800b') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=45c2ceb37481b0c271184bb743f804c5 DependenciesID=88e768900092cba01892d3ed5614d005 StaticDependenciesID=d5cd81b868275e83349aaa3932e6e3d0 
+Importing 'GUID: 1317c9d353c61d145818f46b805c3b7a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFCF96.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1317c9d353c61d145818f46b805c3b7a' -> (Import Result ID: '1c38f6f10f8c1bb21f8af8305d16fdc3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7c8fdb9b9d0316c039b1d82165ab64a5 DependenciesID=df3168211fd0a097835206c9c59b9655 StaticDependenciesID=4153b4dbb0033f5dbe576f0efdd25737 
+Importing 'GUID: 243cac5041c41394c8ee57464c7e04d3 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_63696B.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 243cac5041c41394c8ee57464c7e04d3' -> (Import Result ID: '7aa0d2fc88eb6e9fcdefc717a286c85e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e63cd099f684317348e955c439b1eb7e DependenciesID=07b6711b51fd0c1f05199d609fb9ada6 StaticDependenciesID=87002d4793360b1de5869e7a416cfbe4 
+Importing 'GUID: 1569f6b2c9b7d634abd7836fa6904f6a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_4A785E.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1569f6b2c9b7d634abd7836fa6904f6a' -> (Import Result ID: '74cdf756ef71a0bfc5aee59be7639ea3') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=53ccc4b154de1b097fdf1a06438425a0 DependenciesID=81565c00c4a895163ab5d1070829394f StaticDependenciesID=8aae43b88752f0dfba72784047fce4db 
+Importing 'GUID: 15fcd77416ff63942925b66c60667853 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_AB6E30.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 15fcd77416ff63942925b66c60667853' -> (Import Result ID: 'ca2a78399949767be83e546b5cb9e145') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=c42134c8ba1dd1cb9b2e6091ad0dd331 DependenciesID=aefb484c6c90806ac7d3f11330458f25 StaticDependenciesID=2c45d7f25f84e09a291bc69e13c61880 
+Importing 'GUID: e56de757704426049b00e8326a860428 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_301B11.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e56de757704426049b00e8326a860428' -> (Import Result ID: 'e649d2c7030953ec48fd75ebb3358dd1') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=a5d9660d0b8c94a503c78bbf9319de3a DependenciesID=8db6a435c5df6f27d45cf6bee1cb46a4 StaticDependenciesID=6112173ea5204c393e10ff7605281cd4 
+Importing 'GUID: 760ea800cad1d3547865956796e1194f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_2B363D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 760ea800cad1d3547865956796e1194f' -> (Import Result ID: '78b778645ac16b139533085c5fcf50b1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bdb4e7bee805d96b291a243bc44b46d0 DependenciesID=33f745e56e8e7ae71aaf03582eee0d95 StaticDependenciesID=e9f2339721a5500f7267dd811f61e129 
+Importing 'GUID: 97f8fef64aed372419cfb2b12a6233a6 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFBF75.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 97f8fef64aed372419cfb2b12a6233a6' -> (Import Result ID: '7387a57d1c7506180ca6db44b7c28541') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=6dde748907251a4491cdc4c1dc2a6571 DependenciesID=eda088795335f50fe201da36cfff52f7 StaticDependenciesID=108b6de7a79315a05f214d0b6a6c9e16 
+Importing 'GUID: 38df9fc502f1959478eb6a2fa23d0dd0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A5A083.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 38df9fc502f1959478eb6a2fa23d0dd0' -> (Import Result ID: '399ac1ac6033c1ed035041d3d573dce6') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=33178d8a949ca096812537f891f28dda DependenciesID=23009ee0fb2727b702acf98afc279dbd StaticDependenciesID=fb3e7b549a5a589370d4cb4483cf162b 
+Importing 'GUID: a8d89a7949683a84ab6c9ad5e1d483b6 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_427A7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a8d89a7949683a84ab6c9ad5e1d483b6' -> (Import Result ID: 'f887be23859db7c2ac306173615f7ae3') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=48db1b3636e2a002adfd1b89353b7456 DependenciesID=4c0ce7b6e51b145cead92cfc73b91815 StaticDependenciesID=f577f27ae4b74ae6598f984bd10e6be0 
+Importing 'GUID: 69a9b1329a079f744a5275691d35bd7e - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_667D3D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 69a9b1329a079f744a5275691d35bd7e' -> (Import Result ID: 'cfa9bc7b6fa3e387c9cdde143dc4c46c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=23090a8f7778a77ee093265e06d19bde DependenciesID=960c3821f4cf125c798d207f459d1ac2 StaticDependenciesID=9d3cb947a950c5c0a25284e68dbd46c3 
+Importing 'GUID: b98b03f05fb55f041935a21e77794406 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_623C23.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b98b03f05fb55f041935a21e77794406' -> (Import Result ID: '4a2f1de79f5f2a9b9cc73d029e110d1d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=04dd885ed2a8154f711b9150e4ce243e DependenciesID=6b62823bc95395952af8e152c1503a6e StaticDependenciesID=40bdb118707a8c24804968c55289e856 
+Importing 'GUID: c9bfbd9969e5e274eb56b7574b960528 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_DBC294.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c9bfbd9969e5e274eb56b7574b960528' -> (Import Result ID: '6aefd123d97e1670a60ed4d01a9c3a6c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=d783a4004830b312df4231dbf1bea863 DependenciesID=a0338d8e1a5ecc79cf707e4c2b91d4c2 StaticDependenciesID=11d84d876a9e0323338762045a6a1743 
+Importing 'GUID: 1a9196baf71ea4d47bb40db1f318abec - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_56351F.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1a9196baf71ea4d47bb40db1f318abec' -> (Import Result ID: 'd968c5c763d515db1967a69efd2f685c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=fa315daf3772d6f41ae41e8e18cc7f1c DependenciesID=872d29cded6469a9863ed6aa012af692 StaticDependenciesID=37553baf057b2cdac48596db5a9c778f 
+Importing 'GUID: 7a1109b73e426ab4499f8b1857a24414 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FFC786.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7a1109b73e426ab4499f8b1857a24414' -> (Import Result ID: 'a8764c2cd4ed121ad7055a4ea267b16a') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1f6d83f16df983d4113d94dd034ab1c1 DependenciesID=c0024218029501b7446a4a4b830e5ce4 StaticDependenciesID=394d56193b7c435cb069f626355e706b 
+Importing 'GUID: ba504588c8258614eacdd596592bc0b0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A39E7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ba504588c8258614eacdd596592bc0b0' -> (Import Result ID: 'f60d49b735fd1bd94d3a361944542b1f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=4c5889550c7d125766a486ad35c20bd7 DependenciesID=e1136125bc95188a46b6c7067c914d15 StaticDependenciesID=0ba627d4a4953bdbe614e0f6e2108781 
+Importing 'GUID: fa0371358ba88a944a0d82399bc21965 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_50311D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fa0371358ba88a944a0d82399bc21965' -> (Import Result ID: '6c686607b9844ca75823244486a0ea34') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=703453e46c2fc7c5e8effa3f54201409 DependenciesID=3c8243e1c5db92082916ec09c1c34dc5 StaticDependenciesID=be08f00497d2145120ac0de2a33e499c 
+Importing 'GUID: ac3c740b6617ea44fa847514021bb92d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Lantern_FF6B1C.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac3c740b6617ea44fa847514021bb92d' -> (Import Result ID: '25902be25d6b12559ea8c28181798fd8') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=af0cb3f4e243336f0cf3589a188c5dc8 DependenciesID=efbeaccc5ece30e059bf559739440cb0 StaticDependenciesID=053ff68776baff85c6a342f15510613b 
+Importing 'GUID: 3d546678b6f55804399ad02fcafdbcbe - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_AF9B76.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3d546678b6f55804399ad02fcafdbcbe' -> (Import Result ID: '36b7eac7b8e54e4d680553525cd0e9ad') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=ef4d8d77f7a9d168fba3661e88d1e986 DependenciesID=61e58e8ae5450d459b4faae1864dc318 StaticDependenciesID=092ef1bc14e58d3cc503f811737e0f88 
+Importing 'GUID: ce1013f0eeb10dd42a694c9b2eb06445 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/Color_A69E73.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ce1013f0eeb10dd42a694c9b2eb06445' -> (Import Result ID: '5dc302d01fdafd4ed0a1e37e237eb98c') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=3dee7f0cb0c1351b5bdce9f4320456be DependenciesID=75d11085d5834bed730dcd6edbede2c9 StaticDependenciesID=eb66b7841e9a6b5ae7214a86a39b50b2 
+Importing 'GUID: 0014fa460401349418e40b9edd528cde - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.001_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.001_0' does not match filename 'House_4_AO.001_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: 0014fa460401349418e40b9edd528cde' -> (Import Result ID: '43461ac5b96a2ca5c76ca0e9aee2eb6b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5fa4ea8e507c0d1d377b4e03042caa94 DependenciesID=b3b798247ef3b03bcb44533daadb7ce0 StaticDependenciesID=35c898297303bbcbe602e43903af0478 
+Importing 'GUID: 355f1bc09485db04dbbc460535017194 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.004_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.004_0' does not match filename 'House_4_AO.004_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: 355f1bc09485db04dbbc460535017194' -> (Import Result ID: '640c3b4152d1ad3b9b8dc0c714c0612b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8f50a4e6fca1741a82f482d6759c13fc DependenciesID=7313a391afd48feccce60b941e11b080 StaticDependenciesID=6099c6c9fa08cbab0d9682a555312c03 
+Importing 'GUID: f89deb7615b19f7449adb871db27ec61 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579/House_4_AO.003_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.003_0' does not match filename 'House_4_AO.003_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: f89deb7615b19f7449adb871db27ec61' -> (Import Result ID: '8d4a54e352a769c6ba8d9dcc45f0245f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1db8ce4e287d6d4e9b277b3f27fdba37 DependenciesID=d75f804201d4b530c166bcd31cc606e1 StaticDependenciesID=a721ebc24cae5c5e5ffdedffbad39ba2 
+Asset Pipeline Refresh (id=fb2ad6c2cec2f374aad510f378f596b9): Total: 0.067 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fe9467959cdca79448d00ce0fde314d9 - Path: Assets/Scenes/IslandLifeFinal.unity' with importer (DefaultImporter)
+Imported 'GUID: fe9467959cdca79448d00ce0fde314d9' -> (Import Result ID: '68c1e589658a7e6e179d036176272beb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=307c0db8a1a0cae97a49acd6729a0262 DependenciesID=8478980c6a7b41e0ef686e734d931a6b StaticDependenciesID=5b45676f04a9cdb7b26083380008266c 
+Asset Pipeline Refresh (id=21840751bc741ea40b06b9015d134b57): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Scene: Assets/Scenes/IslandLifeFinal.unity
+Backup: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Backups\GardenHamlet-20261119_171139_579
+Seed: 191126
+Houses: 3; gardens: 3; trees: 2; bushes: 4; grass clumps: 8
+Generated assets: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171139_579
+Signature: Nhà vườn A:(39.9000, 8.2863, -15.2000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Nhà vườn B:(43.0000, 7.8281, -15.5000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Nhà vườn C:(46.2000, 7.4735, -15.1000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Luống vườn 1:(42.1000, 8.1520, -9.2500):(1.0000, 1.0000, 1.0000):(3.845, 359.690, 350.781)|Luống vườn 2:(43.2500, 7.9366, -9.2500):(1.0000, 1.0000, 1.0000):(5.183, 359.445, 347.788)|Luống vườn 3:(44.4000, 7.6587, -9.2500):(1.0000, 1.0000, 1.0000):(5.516, 359.283, 345.190)|Cây tán rộng:(40.2000, 7.4687, -17.1000):(0.4000, 0.4000, 0.4000):(0.000, 18.000, 0.000)|Cọ ven vườn:(47.2000, 6.7762, -16.9000):(0.4000, 0.4000, 0.4000):(0.000, 41.000, 0.000)|Bụi vườn 1:(38.7000, 7.7309, -17.2000):(0.3287, 0.3287, 0.3287):(0.000, 267.851, 0.000)|Bụi vườn 2:(42.2000, 7.2111, -17.3000):(0.3047, 0.3047, 0.3047):(0.000, 18.616, 0.000)|Bụi vườn 3:(45.2000, 6.9337, -17.4000):(0.3370, 0.3370, 0.3370):(0.000, 54.391, 0.000)|Bụi vườn 4:(47.4000, 7.0161, -15.9000):(0.2690, 0.2690, 0.2690):(0.000, 135.126, 0.000)|Cỏ mép lối 1:(39.2000, 8.4949, -11.1680):(0.2196, 0.2196, 0.2196):(0.000, 234.284, 0.000)|Cỏ mép lối 2:(40.2500, 8.3797, -11.1967):(0.2404, 0.2404, 0.2404):(0.000, 280.118, 0.000)|Cỏ mép lối 3:(41.3000, 8.2681, -11.1051):(0.2211, 0.2211, 0.2211):(0.000, 147.604, 0.000)|Cỏ mép lối 4:(42.3500, 8.1346, -11.0724):(0.2532, 0.2532, 0.2532):(0.000, 84.581, 0.000)|Cỏ mép lối 5:(43.4000, 7.9571, -11.1004):(0.2070, 0.2070, 0.2070):(0.000, 87.664, 0.000)|Cỏ mép lối 6:(44.4500, 7.7329, -11.2296):(0.2140, 0.2140, 0.2140):(0.000, 188.043, 0.000)|Cỏ mép lối 7:(45.5000, 7.4634, -11.1830):(0.2879, 0.2879, 0.2879):(0.000, 11.480, 0.000)|Cỏ mép lối 8:(46.5500, 7.1855, -11.2071):(0.2652, 0.2652, 0.2652):(0.000, 124.420, 0.000)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:126)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:40)
+
+(Filename: Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs Line: 126)
+
+Importing 'GUID: 8e975ecd5fa9de14c97e9c731ffbd4d0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258' with importer (DefaultImporter)
+Imported 'GUID: 8e975ecd5fa9de14c97e9c731ffbd4d0' -> (Import Result ID: '3c21586610181faa31dd92e409795114') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=f63598a880a37a74e317488117a31e5b DependenciesID=564c54b05be2a04aafe27961a0d0aefa StaticDependenciesID=5012c5399d52150d8a65bf865eb37506 
+Asset Pipeline Refresh (id=31c82c8b7d243b246b167633a0bd260b): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0d86bed4c7c3bda4d958ae8b7d3d8c1d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/GardenRoadGround.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0d86bed4c7c3bda4d958ae8b7d3d8c1d' -> (Import Result ID: '8fc90854763f823649a0b71911130d8d') in 0.030 seconds [static dependencies only]. Details - ImportResultOutputID=2fd18a13b4518499f8a9ebc8ebfefb44 DependenciesID=53f8a6d11603294a6868513d8b652114 StaticDependenciesID=58b09c0dd5addd36ca5a17fd70c3130b 
+Asset Pipeline Refresh (id=f7dcd44b8befe9c4d9bf9b757b2b2a3d): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f87ab5e77b261fb49b6733d96a9be321 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.001_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f87ab5e77b261fb49b6733d96a9be321' -> (Import Result ID: '0f6293a3b64dc6c256e668d3c545c803') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7cd735416a2444f6642c09bf72cab3e8 DependenciesID=10a1c91641f246e756baf7e4b5b2b559 StaticDependenciesID=732f0442dbca295ea0ee690e214c00dd 
+Asset Pipeline Refresh (id=63b083af02ea66b4d99d3eb0c5561331): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0ca0e08fabf870b4ba53b0d981fb725b - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.001_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0ca0e08fabf870b4ba53b0d981fb725b' -> (Import Result ID: '8f0d192733c65cbd1c80d4987e126787') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=06b7efab6fb9d0a26ac372405e7bdbfe DependenciesID=a92532aed1c0a720d93a3eaaef7aacbd StaticDependenciesID=40e6cb579efe1eed67937ebdc9fbce94 
+Asset Pipeline Refresh (id=40d6cb0ad89f3fd4082bdf6207826ebe): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a5146920b03585f4ab348ebd9614aed4 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.001_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: a5146920b03585f4ab348ebd9614aed4' -> (Import Result ID: '10ef1b5b46a0589e95a89b3723260a5c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b391b938ab221fa9ff7c49104e6f04d9 DependenciesID=e1742a8a57a15654ec1fa548b9c9223d StaticDependenciesID=b62b6ba3e546ef6854d4637e5285371c 
+Asset Pipeline Refresh (id=54f39ff495d9066498259096e7072ba3): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 5e27f24e544f87a47bb295d3574350f6 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.001_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 5e27f24e544f87a47bb295d3574350f6' -> (Import Result ID: 'e65025eda0ceb869b0c31a5f3261c291') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f7c2dd2956ed137808fe44c19d40cd48 DependenciesID=3672d88aa5fcea2df6d7aaf063f23ca8 StaticDependenciesID=1542130cc3785bf8c4a2a3f4091fc2c6 
+Asset Pipeline Refresh (id=9403d5ef2180d564585e179539be635c): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 46319b39dd03ba94aaeca615213e238f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_5C3821.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 46319b39dd03ba94aaeca615213e238f' -> (Import Result ID: 'd095497eb62fc20ce1a15fc1e353ebad') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=93c747ef609f1de13165c66b73f3d5f1 DependenciesID=65e51caffb756b67dfd5c29db2e4e314 StaticDependenciesID=324fda53d66e5d4f8a8b2a384d387232 
+Asset Pipeline Refresh (id=2c020f2b72618be458d7c49551f4bbc1): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1c137fed9f9f2e74ab0f6480ba56dc80 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_50311D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1c137fed9f9f2e74ab0f6480ba56dc80' -> (Import Result ID: 'f53f7590553aa348d1b0bad3633071ca') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eb5d717cc630d6fafe73e019a5eb99a7 DependenciesID=21fc1a6a982a0439b92978d3abe57ca5 StaticDependenciesID=d77dc826ebe58934c05ee525ec269f38 
+Asset Pipeline Refresh (id=c2882b3300239c34e97b78509ed808e5): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 830d0f774056cb14b9abf1987a7588a0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_56351F.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 830d0f774056cb14b9abf1987a7588a0' -> (Import Result ID: '9f1ec34585d6dcf51d9bc39d4d80fec0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6b0219431d1cd529961916a3ba0fc781 DependenciesID=1fd28f9db294e847effbae0c84d64b91 StaticDependenciesID=b5bbd9bf5d149fe7ed3df05a33560880 
+Asset Pipeline Refresh (id=990390d7dd47cbd4ea589c5fc5c259a1): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 93872c143e642e4448b5f2807ee6937e - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_623C23.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 93872c143e642e4448b5f2807ee6937e' -> (Import Result ID: '4efc7cae80ebe77bb4740ab4a58da196') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1cea4d46baee98bfcabd1df6ec9df743 DependenciesID=c99eb14842a0f5d679321c77c51038af StaticDependenciesID=3fd553dcdd02dac35cd5ccfb869d487e 
+Asset Pipeline Refresh (id=f24078c1884b0e04a8e48ea8e386cdb1): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3b11b710914dfc74c9f7f34a14398237 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A5A083.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3b11b710914dfc74c9f7f34a14398237' -> (Import Result ID: '61037fde7a4139ac21bc4c3327a88df3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=017df3fc09d8c1be9e52881a48fdc0c9 DependenciesID=e5b93dfd0a29a425a2d7d6d759aa9dec StaticDependenciesID=876b0e6f6fb25667d315d89a852e710a 
+Asset Pipeline Refresh (id=8360e7d6813cf2747b4f086d092249b1): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ac6ef481b3dc5584ab4b6fab98129195 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_301B11.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac6ef481b3dc5584ab4b6fab98129195' -> (Import Result ID: '17f9e4a5e718e0ff4ab4f6a7477e84c9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1e97e7339ca71f5038e42027c8c47c02 DependenciesID=eb4d61ead7f55b27ccedb26fcc5ceb67 StaticDependenciesID=c3f483efdbe49f6b7f405cc802cd5d0b 
+Asset Pipeline Refresh (id=eb027ce950052fa45b32757f898bad65): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: ac1cc532ab0587f429bafb1aaa6d20fe - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_427A7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac1cc532ab0587f429bafb1aaa6d20fe' -> (Import Result ID: '33c7a32fada52e70f38213b7bccb61c7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8e1706d5479658b242935c71812d9f77 DependenciesID=2afea14c44b57a17ac7373fa4afbf21d StaticDependenciesID=b5ef5c22de8d48360c7c451d041eab9b 
+Asset Pipeline Refresh (id=9b1923ec177c8424494fff71320b83d7): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 94300d9d41896894b9619eeb7816071a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_AF9B76.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 94300d9d41896894b9619eeb7816071a' -> (Import Result ID: '8e6c603598e53a83a2e3bedb7a2bfbe7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=17f347b319cf702d2b9d9aab3b86fc6f DependenciesID=aed37fa5fc4e8e7d040b5f2e28907d7f StaticDependenciesID=60e389d7491473c101214cf412366759 
+Asset Pipeline Refresh (id=87a7988f3cd68dc4a930d5d09d77c1f2): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1600030a7a75e3840b2827c5bb582f91 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_2B363D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1600030a7a75e3840b2827c5bb582f91' -> (Import Result ID: '759b8f1dcc26847263b9d51a908350c8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eb3f134c36dbb902efd989a703a554dc DependenciesID=76792a00ff46cc7a57e58ce0863c02bc StaticDependenciesID=2f1595677246ac2c1386bd59c56d1254 
+Asset Pipeline Refresh (id=a3f4b0a53c733e04dad8139efed8bd1c): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 06cf434adfabcf045b6a6caf4bbde7b0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_DBC294.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 06cf434adfabcf045b6a6caf4bbde7b0' -> (Import Result ID: '58b4cbc2348cf3ca16dc974cce9633de') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1b988b57c1a61139525a908b6925bf7a DependenciesID=f99ae52e13fbf1dc2e565c5f536d22f6 StaticDependenciesID=a8fccb3399ded4dabcf49f323dbfc0d8 
+Asset Pipeline Refresh (id=21c075df5343f364f88f08f0b2104af0): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 57d0de59c92469a4bacce9e6b3638673 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_AB6E30.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 57d0de59c92469a4bacce9e6b3638673' -> (Import Result ID: 'e565630ecea63642f92e433d6c486498') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fdc287a001c3b650afac603bec6228c4 DependenciesID=d50205433a34608f4c7e84f74e1ccb95 StaticDependenciesID=c25e35292ec51451a595a4431c55bd8d 
+Asset Pipeline Refresh (id=5bfaac2e106e00244acc3e5a2b09cc27): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f72b0b6c745c8114486380a0e2421b8a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFBF75.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f72b0b6c745c8114486380a0e2421b8a' -> (Import Result ID: 'e604405cb703339e81494605aa31a562') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=66bda2987c8099b075788e1cabe9493a DependenciesID=3bc7dd1365bd547893d9ed8ce60a823c StaticDependenciesID=8f885b94145bfbc7e7c6a3f16dd9dd1a 
+Asset Pipeline Refresh (id=6170ff261fe936c48b1427aa07664b90): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0ed713aa4111e6542960454dfdd4ddf5 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFC786.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0ed713aa4111e6542960454dfdd4ddf5' -> (Import Result ID: 'cca01dcee8c1937af60b3bc46b5a12a0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0e3af9da9daf99eeea4b77835074269f DependenciesID=8f59951b1397a74ee21747873bb17adf StaticDependenciesID=69a323ef088acfdb0cb391fa358f86f6 
+Asset Pipeline Refresh (id=74cabb8a1b2b5c9499f375c073362692): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1542274fff470a84cba38cb2a539044c - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/GardenHouseA.prefab' with importer (PrefabImporter)
+Imported 'GUID: 1542274fff470a84cba38cb2a539044c' -> (Import Result ID: '1520df49e002de0838d90b7b455f1a11') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd207fe7c7ef92eca22b5c655f650a38 DependenciesID=91dbc7e734c5970a7bb1f332e6977fc8 StaticDependenciesID=3b4340c9f25c0acfdcdc2e3b3362c697 
+Asset Pipeline Refresh (id=8fbdd675026bb234a92a684812761eb1): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f32ec6168d76d734dab73b0e74b59c2d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.003_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f32ec6168d76d734dab73b0e74b59c2d' -> (Import Result ID: 'd53f504210ff1b921cd4f795cc4f8d9b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a663c555a7c15bdbea1ba4a53025e2d1 DependenciesID=3abce8969b86756405a6fec156573e62 StaticDependenciesID=91dd86f075cb0762db72055a750304d7 
+Asset Pipeline Refresh (id=ab8cb7696e06b684998b32d528863218): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 292fa24521d8ae648993d4b9315a5887 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.003_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 292fa24521d8ae648993d4b9315a5887' -> (Import Result ID: '8f8cee9947a35adff8de70d982d7511f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f1cfd9dc3cf8dabdcac37c6000faebb5 DependenciesID=5cf77388f8b42d29068d3c0b88ffb2ad StaticDependenciesID=ada510c35027bfab3a5bd925f9a01174 
+Asset Pipeline Refresh (id=045d42d6561e962478ea04328fb1afe4): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4af77adb4f74d1448bb1425590c2c589 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.003_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4af77adb4f74d1448bb1425590c2c589' -> (Import Result ID: '539009c361d377c31536c648c18d4ad4') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=67a482d2ba746eae75743c0b541e94b3 DependenciesID=d6aae3e1ac8b7e47623675133688373c StaticDependenciesID=18ef6747a89ed469d5300ec61188a142 
+Asset Pipeline Refresh (id=efd36128146e2644eb4c80d4af643281): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1ba856e8e870d094899357d1985182af - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.003_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1ba856e8e870d094899357d1985182af' -> (Import Result ID: '6973f3264efc7416b9c9aafaf7ce92cd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c2ef90e13b6d93f6e3bf94213101f8ce DependenciesID=eb876e5f3ee80f9617062d54037e547f StaticDependenciesID=2a001d90d1809e6fe6f5269924cf1122 
+Asset Pipeline Refresh (id=0057cd7c45d53f74eb1c42d0968a7332): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 70a5b63b352a79744b5b04afc47b7ed3 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A39E7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 70a5b63b352a79744b5b04afc47b7ed3' -> (Import Result ID: 'c2242d36212903703a0f54a8b839cba3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=437e019cd0c958f650f671563e13205d DependenciesID=4551565dc5256a6596ec33d93aaa0e85 StaticDependenciesID=f25cb223f3a427bd8cb531b52dd792e0 
+Asset Pipeline Refresh (id=fcd9b4b32c7adea4e8bb12b4c35cc8cb): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a0aebe81f0d70b9428c88c82bc4c9e85 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_4A785E.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a0aebe81f0d70b9428c88c82bc4c9e85' -> (Import Result ID: '938f1651c1ba5f55c5fbafa6d0d1c8fb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bdcabeac968f358b87f3ef724b5e6cfe DependenciesID=9ecf22841a8b0e9fa0dcb9217d114c28 StaticDependenciesID=69f8d1b5c32e16e4e7fdc70943817d50 
+Asset Pipeline Refresh (id=4f6b3c54dfda4054ca80c723412396e3): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e359ba8f768540a4dbc029ed7b2c4382 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFCF96.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e359ba8f768540a4dbc029ed7b2c4382' -> (Import Result ID: 'dcc3315db6634d6fc2e207904fc35965') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5b54d20e3e31297d314bf9b7ba6aca50 DependenciesID=d0bc2ed5c173c30241f453152c19a7ab StaticDependenciesID=67d59269578fe7fb89242533f1deb452 
+Asset Pipeline Refresh (id=e071f234197e92d47858b28d79b1f07c): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fd1b08a5b91d9ec4f8ce814e13405222 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/GardenHouseB.prefab' with importer (PrefabImporter)
+Imported 'GUID: fd1b08a5b91d9ec4f8ce814e13405222' -> (Import Result ID: 'bbec0e7cd91f6dd6f8f652479db00ea2') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1154705a16013139dd3d01903693487 DependenciesID=a247ee224b35194c1c4a295a41b54e0f StaticDependenciesID=8f70fa3e219c43c50ec9259cafc0549c 
+Asset Pipeline Refresh (id=9c6f4f7b56c7fc64895e78f2777769a2): Total: 0.059 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f978799732f84b14fbe7a59674183351 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.004_0-Normalized.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f978799732f84b14fbe7a59674183351' -> (Import Result ID: '39b782f283bb363ecfd8ec0b5a567299') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d686a7e9484c6a2db4b43fa057d8f3ac DependenciesID=36f539e4af6efbba630cb861844d0cfb StaticDependenciesID=cf89623257a8f8bee5d227b060e8b369 
+Asset Pipeline Refresh (id=f41cb9ec201f078439c5d4b96cfccfd2): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 6ece9061d64c74d4195f2df693b79d49 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.004_0_LeafA.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 6ece9061d64c74d4195f2df693b79d49' -> (Import Result ID: '1170d9038807d1f0ae8bfcca705d20f7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8f11dd24e97fc5cdca57ba5bea016208 DependenciesID=876fda2d0d2e760d2951d69249f2c01a StaticDependenciesID=b35715405e06b9d83bd7e863c7895526 
+Asset Pipeline Refresh (id=25f03af791268c548b1b52b8fbfdeee4): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b2d858fda4caba549b0322807651886b - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.004_0_LeafBack.asset' with importer (NativeFormatImporter)
+Imported 'GUID: b2d858fda4caba549b0322807651886b' -> (Import Result ID: 'e7613acbee3f92ef5f82f2a0c54326e5') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cc8e5c618eb40222983e2492f3dc88da DependenciesID=257636588c7232aa8ca10b7fe06f093c StaticDependenciesID=593abe2f3f3927dcccca856bf9ce6c21 
+Asset Pipeline Refresh (id=dd951106e2206fd46aed16e9d267b5ec): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 10fd99c3626fc3e4a9af41335e08f89d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.004_0_Shell.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 10fd99c3626fc3e4a9af41335e08f89d' -> (Import Result ID: 'd82b3b3734e5b348ac3bc6d136e72e1d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=ed03c94e44dc9fd4751c48e84860daa0 DependenciesID=c3cbd3dc2b85338d9175495c7710c15d StaticDependenciesID=ce760bea9a06eac3eb2c2701c8c17a51 
+Asset Pipeline Refresh (id=da551eb3863ce29498e6d723fd5ecf32): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fc371f55a9048b74f86ab214621d3dba - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A69E73.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fc371f55a9048b74f86ab214621d3dba' -> (Import Result ID: 'd2fe41cd8a01ae01b012bb9996af986d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=300d2dff702b86a0654d837dc9a43a1d DependenciesID=f5e69098e0817e6c97e1368301c0c0a7 StaticDependenciesID=9069e2e3c0f327d531f6335317fb0b85 
+Asset Pipeline Refresh (id=049d1ad5681a419448b57e5a1269d773): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: cd769ece664adfa4d9f8fa6fdc4b65ef - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_667D3D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cd769ece664adfa4d9f8fa6fdc4b65ef' -> (Import Result ID: '15b54734962b23d27d124342647ad90d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cbe52e524a537281183d3f5648075ddb DependenciesID=98a5e1a6162ff66d688ad999f17ff619 StaticDependenciesID=3bb788dc227909dc16ac19c9b5811cda 
+Asset Pipeline Refresh (id=73576ab0f9c412c40a53fac4d601ac34): Total: 0.047 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 3fa79611ebde65b46ad21943afcc9abf - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_63696B.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3fa79611ebde65b46ad21943afcc9abf' -> (Import Result ID: '85a7162616685956e31be954471e0290') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b957080dbfd4f9f4f79f6b733ae9b743 DependenciesID=c9a58d3bcde5b6e6306a717b79522940 StaticDependenciesID=04aa4b638c71a3a99cc81cb1f38e9934 
+Asset Pipeline Refresh (id=ae77ff2318159e74c850979acac4dd77): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e6cef97216102a040ab2ad42939c7aa2 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FF6B1C.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e6cef97216102a040ab2ad42939c7aa2' -> (Import Result ID: '285d2e2807f96b248ce4c80d50100ad7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f93a4a6690f4537e439be1a83b02beb0 DependenciesID=4dbe52113cbc44fa2cc85d9dea690d92 StaticDependenciesID=4e0dd6011267dac691852180e415ad38 
+Asset Pipeline Refresh (id=3c507b92afc22ee42b93b70eb9d5740d): Total: 0.045 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 52c0bc741add96b48855ff0c428c9659 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFD6A7.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 52c0bc741add96b48855ff0c428c9659' -> (Import Result ID: '851c563394a796dcdbc4d4918b08ec8e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6e09f734a80cd708e131139ad09ae9a8 DependenciesID=e0901defe6ac1ede1ca95e7846960031 StaticDependenciesID=8dc5c0d7122ec01043d17d371f68f85a 
+Asset Pipeline Refresh (id=de300f0f2b1fdb841bee6f8bf60e9042): Total: 0.043 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0dcb230a581df044580eeb9aa174dc0d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/GardenHouseC.prefab' with importer (PrefabImporter)
+Imported 'GUID: 0dcb230a581df044580eeb9aa174dc0d' -> (Import Result ID: '102a6af784d521da2b963afaf16dec29') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9bd494dc64d5a729ed11fc637a274b53 DependenciesID=625bac76cde509dfb8402eb4cbc87e1a StaticDependenciesID=b08bf5d03c0bf7dfeb2d136bef2b87a5 
+Asset Pipeline Refresh (id=ad10a4a9471796d42861c93614722aa7): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[MatDebug] asset=assets/art/vegetation/palms/palmtree_1.fbx, go=Cọ ven vườn, slot=0, mName='palmtree_trunk' => ASSIGNED: M_Palm_Trunk
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:259)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/palms/palmtree_1.fbx, go=Cọ ven vườn, slot=1, mName='palmtree_leaves' => ASSIGNED: M_Palm_Fronds
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:259)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 1, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 2, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 3, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+[MatDebug] asset=assets/art/vegetation/bushes/bush_small.fbx, go=Bụi vườn 4, slot=0, mName='bush_leaves' => ASSIGNED: M_Bush_Foliage
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+IslandSurvival.EditorTools.MaterialSetupHelper:ApplyStylizedMaterials (UnityEngine.GameObject,string) (at Assets/Editor/MaterialSetupHelper.cs:465)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Plant (string,UnityEngine.Transform,string,UnityEngine.Vector2,single,single,bool) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:294)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools/<>c__DisplayClass18_0:<Vegetation>b__0 (UnityEngine.Vector2,int) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+System.Linq.Enumerable/<SelectIterator>d__154`2<UnityEngine.Vector2, UnityEngine.Transform>:MoveNext ()
+System.Collections.Generic.LargeArrayBuilder`1<UnityEngine.Transform>:AddRange (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Collections.Generic.EnumerableHelpers:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+System.Linq.Enumerable:ToArray<UnityEngine.Transform> (System.Collections.Generic.IEnumerable`1<UnityEngine.Transform>)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Vegetation (IslandLife.GardenHamletLayout) (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:266)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:105)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/MaterialSetupHelper.cs Line: 465)
+
+Importing 'GUID: 70a5b63b352a79744b5b04afc47b7ed3 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A39E7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 70a5b63b352a79744b5b04afc47b7ed3' -> (Import Result ID: '945db04e29ca2bef07d76038ae9e903f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=437e019cd0c958f650f671563e13205d DependenciesID=9ea8deccbeb15921bc633eb45afc77d2 StaticDependenciesID=6bb0a34921144a5cfe56d2ea1a908b5a 
+Importing 'GUID: a0aebe81f0d70b9428c88c82bc4c9e85 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_4A785E.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a0aebe81f0d70b9428c88c82bc4c9e85' -> (Import Result ID: '3f46e18b94826bd219af149d7a5b7156') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bdcabeac968f358b87f3ef724b5e6cfe DependenciesID=fb9a48f0b419140e80da343ee5c44bf4 StaticDependenciesID=b6bbb802937796af17c1635401ab8619 
+Importing 'GUID: 52c0bc741add96b48855ff0c428c9659 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFD6A7.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 52c0bc741add96b48855ff0c428c9659' -> (Import Result ID: '38cf127f674cf2e02c4ca8d9bcc18d2e') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=6e09f734a80cd708e131139ad09ae9a8 DependenciesID=94038def41cc2df62288ed79d9feb46c StaticDependenciesID=2a5740fd8284993173266f9346f2f853 
+Importing 'GUID: 830d0f774056cb14b9abf1987a7588a0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_56351F.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 830d0f774056cb14b9abf1987a7588a0' -> (Import Result ID: '1fd6b974e235b70fa9ea5c44364d44b4') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=6b0219431d1cd529961916a3ba0fc781 DependenciesID=ef698ccff1cbd74a9bdc54d9838fcabd StaticDependenciesID=92542888fb46207511a46e87f564de27 
+Importing 'GUID: 93872c143e642e4448b5f2807ee6937e - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_623C23.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 93872c143e642e4448b5f2807ee6937e' -> (Import Result ID: 'bdce288602566c444788325ea1bec04f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1cea4d46baee98bfcabd1df6ec9df743 DependenciesID=9f26b2e3762f0b371c4ceac212195fea StaticDependenciesID=7f8dd20c51910a39184d8e07c25e500a 
+Importing 'GUID: e359ba8f768540a4dbc029ed7b2c4382 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFCF96.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e359ba8f768540a4dbc029ed7b2c4382' -> (Import Result ID: '25561d8b5c66716b57fe7c241df9422d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=5b54d20e3e31297d314bf9b7ba6aca50 DependenciesID=9ae7c17c0d593e178728f24236d3388d StaticDependenciesID=8761e3af5e727631cfcca950572117f0 
+Importing 'GUID: 94300d9d41896894b9619eeb7816071a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_AF9B76.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 94300d9d41896894b9619eeb7816071a' -> (Import Result ID: '507a1400fc69a9e3311a7a8ed71a7818') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=17f347b319cf702d2b9d9aab3b86fc6f DependenciesID=f09203e082b29628d6f5aa8a8af3b6a0 StaticDependenciesID=4f29e24537a47c6c3dd24a52f61e3ff0 
+Importing 'GUID: 06cf434adfabcf045b6a6caf4bbde7b0 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_DBC294.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 06cf434adfabcf045b6a6caf4bbde7b0' -> (Import Result ID: '2a53b8b1033969cf9e81fd38742605c5') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1b988b57c1a61139525a908b6925bf7a DependenciesID=3067493e6f4c116440c74dfdbde80189 StaticDependenciesID=a264ec19a6f400f7ff2be913e845a725 
+Importing 'GUID: 1600030a7a75e3840b2827c5bb582f91 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_2B363D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1600030a7a75e3840b2827c5bb582f91' -> (Import Result ID: 'ebb1ef4baec347b07441318f086dfa78') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=eb3f134c36dbb902efd989a703a554dc DependenciesID=3eebf24ea9ca6af45291e870293b5496 StaticDependenciesID=56fd4650188500557878f997334c17ec 
+Importing 'GUID: 46319b39dd03ba94aaeca615213e238f - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_5C3821.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 46319b39dd03ba94aaeca615213e238f' -> (Import Result ID: '31aa375056930d429e3861ff74f74505') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=93c747ef609f1de13165c66b73f3d5f1 DependenciesID=405e1951588d0600eaa9e1f98aa90d11 StaticDependenciesID=192ef112a6981b63bf28e9b13adbf2c6 
+Importing 'GUID: e6cef97216102a040ab2ad42939c7aa2 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FF6B1C.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e6cef97216102a040ab2ad42939c7aa2' -> (Import Result ID: 'f05acce91868cd849f4c80e87c498b34') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=f93a4a6690f4537e439be1a83b02beb0 DependenciesID=0eb03c1135e5d2b2e985753061cc6ac8 StaticDependenciesID=6a3112d041776a296b1ba3ea44b33317 
+Importing 'GUID: 57d0de59c92469a4bacce9e6b3638673 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_AB6E30.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 57d0de59c92469a4bacce9e6b3638673' -> (Import Result ID: 'ead8f70b5d55fd1929c91ad49441a99a') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=fdc287a001c3b650afac603bec6228c4 DependenciesID=9ec6688cddc887d3eeb8515d9de4b702 StaticDependenciesID=9a08f601f0f6a9cecc2dd72ce0889cb4 
+Importing 'GUID: f72b0b6c745c8114486380a0e2421b8a - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFBF75.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f72b0b6c745c8114486380a0e2421b8a' -> (Import Result ID: '0a4ad97b8bc33d3556c6bfc755ea2631') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=66bda2987c8099b075788e1cabe9493a DependenciesID=4f0c043754c49a2fce758b69de6fa7b2 StaticDependenciesID=93602af85bdb6113ba59810bf1f37188 
+Importing 'GUID: 3b11b710914dfc74c9f7f34a14398237 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A5A083.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3b11b710914dfc74c9f7f34a14398237' -> (Import Result ID: 'e38efffd9d05bf07085a95b9298cdca0') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=017df3fc09d8c1be9e52881a48fdc0c9 DependenciesID=d304a96f5394d123149948b3dc5d57be StaticDependenciesID=bfc21265af88e4a3989cc4ba7f71ece4 
+Importing 'GUID: 1c137fed9f9f2e74ab0f6480ba56dc80 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_50311D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1c137fed9f9f2e74ab0f6480ba56dc80' -> (Import Result ID: '75126297c2061bae7a9eac0a2b167618') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=eb5d717cc630d6fafe73e019a5eb99a7 DependenciesID=23f550355559762357d9b8c0e97847d5 StaticDependenciesID=e091349c25f94982390b1adb23ad8259 
+Importing 'GUID: ac1cc532ab0587f429bafb1aaa6d20fe - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_427A7D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac1cc532ab0587f429bafb1aaa6d20fe' -> (Import Result ID: '90af20c07cb50dda6d05f672a60fd8db') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=8e1706d5479658b242935c71812d9f77 DependenciesID=9f615329bd044eb95b68f09b0eab0ef1 StaticDependenciesID=f9f9089e4cdbdc1c04be4daf69d16c19 
+Importing 'GUID: ac6ef481b3dc5584ab4b6fab98129195 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_301B11.mat' with importer (NativeFormatImporter)
+Imported 'GUID: ac6ef481b3dc5584ab4b6fab98129195' -> (Import Result ID: 'be8f74e4457b937fe239ed401bf87ad8') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=1e97e7339ca71f5038e42027c8c47c02 DependenciesID=d16fa6832cbd52be50525967950dc99d StaticDependenciesID=541a100163eae481454bc8acf8899548 
+Importing 'GUID: fc371f55a9048b74f86ab214621d3dba - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_A69E73.mat' with importer (NativeFormatImporter)
+Imported 'GUID: fc371f55a9048b74f86ab214621d3dba' -> (Import Result ID: 'd49dd23577177b03bb35df0d1f224a3f') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=300d2dff702b86a0654d837dc9a43a1d DependenciesID=2e90bc0e4b87528ff3460424ba10dd27 StaticDependenciesID=79187bcfd745cce30c9c0a268568d579 
+Importing 'GUID: cd769ece664adfa4d9f8fa6fdc4b65ef - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_667D3D.mat' with importer (NativeFormatImporter)
+Imported 'GUID: cd769ece664adfa4d9f8fa6fdc4b65ef' -> (Import Result ID: '993ce52ceb2dc378afe49899c6df634e') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=cbe52e524a537281183d3f5648075ddb DependenciesID=4c4db8a9d4d44f9c7e3a97e65656f419 StaticDependenciesID=8f0be800581abb29cf298671f1521af2 
+Importing 'GUID: 0ed713aa4111e6542960454dfdd4ddf5 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Lantern_FFC786.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0ed713aa4111e6542960454dfdd4ddf5' -> (Import Result ID: 'd30211741e0ba152693e7f79880079f3') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=0e3af9da9daf99eeea4b77835074269f DependenciesID=42735dc958c1858e20733963a895ac86 StaticDependenciesID=8a15f2b82e2451bec0f3c0f71e12bb4f 
+Importing 'GUID: 3fa79611ebde65b46ad21943afcc9abf - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/Color_63696B.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 3fa79611ebde65b46ad21943afcc9abf' -> (Import Result ID: '43461cf22b17a7af9162a006dfab9b88') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=b957080dbfd4f9f4f79f6b733ae9b743 DependenciesID=2ce8f17133faa8e0daf9f894ea84c003 StaticDependenciesID=2e8750763f39b619569539c559dd4d24 
+Importing 'GUID: f32ec6168d76d734dab73b0e74b59c2d - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.003_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.003_0' does not match filename 'House_4_AO.003_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: f32ec6168d76d734dab73b0e74b59c2d' -> (Import Result ID: 'a41db36605ab992399ed4f7782211309') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=100ea23e51ffd2cfb1135001e6e2180b DependenciesID=7071bbfb2092327593912b9020064d6c StaticDependenciesID=f072e3b9071edf345ac4554761e67be3 
+Importing 'GUID: f87ab5e77b261fb49b6733d96a9be321 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.001_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.001_0' does not match filename 'House_4_AO.001_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: f87ab5e77b261fb49b6733d96a9be321' -> (Import Result ID: 'bafa85aaf53831d7775f8b213365d200') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1e8190bd2f6fdce81cba2b01cbd9a0d5 DependenciesID=4a565ffec04403f029a828a41fcac6da StaticDependenciesID=f6b1651e24adb384b2a479c332c5dc1f 
+Importing 'GUID: f978799732f84b14fbe7a59674183351 - Path: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258/House_4_AO.004_0-Normalized.asset' with importer (NativeFormatImporter)
+Main Object Name 'House_4_AO.004_0' does not match filename 'House_4_AO.004_0-Normalized'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:118)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+[Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs line 118]
+
+Imported 'GUID: f978799732f84b14fbe7a59674183351' -> (Import Result ID: '487ee0f95f9b2db56a88d0afcf45fe5b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=25698255bd2c1e109510cbfe0732d0cc DependenciesID=b0dfb897a72c1a215e38200852e8da25 StaticDependenciesID=93094698a97fad7d5e18b867c5845c35 
+Asset Pipeline Refresh (id=cca2c67e7d414704c99db999ab5e72f6): Total: 0.061 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fe9467959cdca79448d00ce0fde314d9 - Path: Assets/Scenes/IslandLifeFinal.unity' with importer (DefaultImporter)
+Imported 'GUID: fe9467959cdca79448d00ce0fde314d9' -> (Import Result ID: 'bc376a3501724588aabaeb984f346f3d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=307c0db8a1a0cae97a49acd6729a0262 DependenciesID=a43a05cb6341ca7e50040f9daaa30f45 StaticDependenciesID=62386991b62a49611c08feee0a31df95 
+Asset Pipeline Refresh (id=33f26098fd0eb514a8b462fb7eb3fea6): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Scene: Assets/Scenes/IslandLifeFinal.unity
+Backup: D:\SQL\DUANLON\Backups\IslandLifeFinal-QA-20261118\Backups\GardenHamlet-20261119_171143_258
+Seed: 191126
+Houses: 3; gardens: 3; trees: 2; bushes: 4; grass clumps: 8
+Generated assets: Assets/IslandLifeFinal/GardenHamlet/Generated/Pass-20261119_171143_258
+Signature: Nhà vườn A:(39.9000, 8.2863, -15.2000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Nhà vườn B:(43.0000, 7.8281, -15.5000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Nhà vườn C:(46.2000, 7.4735, -15.1000):(1.0000, 1.0000, 1.0000):(0.000, 0.000, 0.000)|Luống vườn 1:(42.1000, 8.1520, -9.2500):(1.0000, 1.0000, 1.0000):(3.845, 359.690, 350.781)|Luống vườn 2:(43.2500, 7.9366, -9.2500):(1.0000, 1.0000, 1.0000):(5.183, 359.445, 347.788)|Luống vườn 3:(44.4000, 7.6587, -9.2500):(1.0000, 1.0000, 1.0000):(5.516, 359.283, 345.190)|Cây tán rộng:(40.2000, 7.4687, -17.1000):(0.4000, 0.4000, 0.4000):(0.000, 18.000, 0.000)|Cọ ven vườn:(47.2000, 6.7762, -16.9000):(0.4000, 0.4000, 0.4000):(0.000, 41.000, 0.000)|Bụi vườn 1:(38.7000, 7.7309, -17.2000):(0.3287, 0.3287, 0.3287):(0.000, 267.851, 0.000)|Bụi vườn 2:(42.2000, 7.2111, -17.3000):(0.3047, 0.3047, 0.3047):(0.000, 18.616, 0.000)|Bụi vườn 3:(45.2000, 6.9337, -17.4000):(0.3370, 0.3370, 0.3370):(0.000, 54.391, 0.000)|Bụi vườn 4:(47.4000, 7.0161, -15.9000):(0.2690, 0.2690, 0.2690):(0.000, 135.126, 0.000)|Cỏ mép lối 1:(39.2000, 8.4949, -11.1680):(0.2196, 0.2196, 0.2196):(0.000, 234.284, 0.000)|Cỏ mép lối 2:(40.2500, 8.3797, -11.1967):(0.2404, 0.2404, 0.2404):(0.000, 280.118, 0.000)|Cỏ mép lối 3:(41.3000, 8.2681, -11.1051):(0.2211, 0.2211, 0.2211):(0.000, 147.604, 0.000)|Cỏ mép lối 4:(42.3500, 8.1346, -11.0724):(0.2532, 0.2532, 0.2532):(0.000, 84.581, 0.000)|Cỏ mép lối 5:(43.4000, 7.9571, -11.1004):(0.2070, 0.2070, 0.2070):(0.000, 87.664, 0.000)|Cỏ mép lối 6:(44.4500, 7.7329, -11.2296):(0.2140, 0.2140, 0.2140):(0.000, 188.043, 0.000)|Cỏ mép lối 7:(45.5000, 7.4634, -11.1830):(0.2879, 0.2879, 0.2879):(0.000, 11.480, 0.000)|Cỏ mép lối 8:(46.5500, 7.1855, -11.2071):(0.2652, 0.2652, 0.2652):(0.000, 124.420, 0.000)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+FloatingIslandDefense.EditorTools.IslandLifeGardenHamletTools:Build () (at Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs:126)
+IslandLifeQA.GardenHamletPlayQA:Run () (at Assets/Editor/GardenHamletPlayQA.cs:43)
+
+(Filename: Assets/Editor/SketchfabIslandTools/IslandLifeGardenHamletTools.cs Line: 126)
+
+[Project] Loading completed in 16.734 seconds
+	Project init time: 				9.234 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.181 seconds
+		Asset Database init time: 		0.169 seconds
+		Global illumination init time: 	0.002 seconds
+		Assemblies load time: 			1.033 seconds
+		Unity extensions init time: 	0.020 seconds
+		Asset Database refresh time: 	7.171 seconds
+	Scene opening time: 			7.352 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795108306230,"processId":13520,"projectLoad":16.734340800000002,"projectInit":9.2336176,"templateInit":0.0,"packageManagerInit":0.1813628,"assetDatabaseInit":0.1689105,"globalIlluminationInit":0.0020483,"assembliesLoad":1.0331907,"unityExtensionsInit":0.0199199,"assetDatabaseRefresh":7.1710273,"sceneOpening":7.3524496}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795108306230,"processId":13520,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            102.697 ms
+	Integration:            122.291 ms
+	Integration of assets:  9.289 ms
+	Thread Wait Time:       -0.014 ms
+	Total Operation Time:   234.262 ms
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () [0x00089] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00005] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000a] in <e9ee74dcf85c46469a303ada77c6fec0>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x00029] in <10f329ca493444f3928e8ce715a27e16>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+Created GICache directory at C:/Users/Admin/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.013s, timestamps: [17.139 - 17.152]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2243 ms: Could not connect to server
+Unloading 157 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            58.059 ms
+	Integration:            87.735 ms
+	Integration of assets:  0.014 ms
+	Thread Wait Time:       -0.005 ms
+	Total Operation Time:   145.803 ms
+Unloading 2678 unused Assets / (37.8 MB). Loaded Objects now: 48828.
+Memory consumption went from 0.74 GB to 0.70 GB.
+Total: 27.102300 ms (FindLiveObjects: 4.964600 ms CreateObjectMapping: 1.206500 ms MarkObjects: 17.836300 ms  DeleteObjects: 1.921700 ms)
+
+MonoPathRemapper: Attempts to remap: 43928; Successful remaps: 16
+Serialized file version minimum: 22, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Admin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795108325873,"processId":13520,"allocatedMemory":21911355,"memoryLabels":[{"Default":429816},{"Permanent":15516},{"NewDelete":70783},{"Thread":4205720},{"Manager":827101},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":854944},{"Material":132},{"GfxDevice":60408},{"Animation":1264},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":35248},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1365208},{"BaseObject":51216},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":16300},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":704737},{"StaticString":3808},{"Utility":2675350},{"Curl":2559},{"PoolAlloc":3080},{"AI":80},{"TypeTree":17165},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":7552},{"CloudService":7008},{"WebRequest":9168},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":391658},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9543309},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9778},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":1124},{"AssetReference":32},{"IPCStream":32}]}

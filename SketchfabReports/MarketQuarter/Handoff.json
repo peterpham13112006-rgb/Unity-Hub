@@ -1,0 +1,40 @@
+{
+  "Status": "Chờ người dùng nói đạt",
+  "Scope": "Phố sát chợ: X -27..-8, Z 1.8..14.5; chỉ khu này đã thi công",
+  "BeforeExteriorHouses": 33,
+  "AfterExteriorHouses": 39,
+  "NewHouses": 6,
+  "Trees": 18,
+  "Bushes": 20,
+  "Grass": 32,
+  "Gardens": 4,
+  "Fences": 8,
+  "Seed": 20261120,
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\MarketQuarter-before-20261120_232923",
+  "ChangedProductionFiles": [
+    "Assets/Scenes/IslandLifeFinal.unity",
+    "Assets/Scripts/Environment/MarketQuarterLayout.cs",
+    "Assets/Editor/SketchfabIslandTools/IslandLifeMarketQuarterTools.cs"
+  ],
+  "Tests": [
+    "Cùng seed dựng lại cùng signature, một cụm",
+    "Controller thực với trục input tự động: 160.99m + 90.10m + 92.31m",
+    "6/6 prompt, mở, vào phòng, ra và đóng cửa",
+    "0 lỗi runtime trong lượt kiểm tra",
+    "Nạp lại Scene với controller gốc: 0 missing script/material lỗi trong cụm",
+    "Không xóa object cũ, chỉ 4 tài liệu cũ đổi đúng dự kiến"
+  ],
+  "NotRun": [
+    "Thao tác bàn phím bằng tay",
+    "Benchmark frame time tại chợ/rừng",
+    "Build và chạy standalone",
+    "Kiểm tra lại toàn bộ minimap, nhiệm vụ, NPC bằng thao tác tay"
+  ],
+  "KnownIssue": "Editor Search indexing exception vẫn có, tách khỏi runtime",
+  "PendingQA": "QA-pending-GardenLook.unity và mã tương ứng được giữ trong mốc sao lưu",
+  "Open": "Tools > Island Life > Market Quarter > 0 - Open and view cluster",
+  "Preview": "Tools > Island Life > Market Quarter > 2 - Preview measured footprints",
+  "Rollback": "Dừng Play, giữ thay đổi mới của người dùng rồi phục hồi IslandLifeFinal.unity và .meta từ Backup vào Assets/Scenes. Asset mới có thể giữ vì không còn được tham chiếu.",
+  "ProgressMD": "Chưa ghi, chờ đạt",
+  "Next": "Điểm nối (-17.25,14), dự kiến mở dải Z14..22 sau duyệt kết quả"
+}

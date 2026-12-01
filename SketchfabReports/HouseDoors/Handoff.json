@@ -1,0 +1,14 @@
+{
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "HousesWithDoors": 112,
+  "AddedDoors": 68,
+  "RoomVariants": 16,
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\HouseDoors-before-20261122_220024",
+  "Tests": [
+    "68/68 nhà mới: mở giữa hành trình, mở đủ, đi vào, tới sàn phòng, đi ra và đóng",
+    "43/43 nhà cũ: mở, vào, F ra đúng địa chỉ và đóng",
+    "Vọng Triều và Kho Sao; mái che mưa; Ngày Một 9/9"
+  ],
+  "Limits": "Mở từng cửa bằng cùng lệnh mà F gọi và dùng CharacterController tại ngưỡng. Các nhà có phòng riêng chuyển người chơi qua ngưỡng tới nội thất. Chưa đi bộ liên tục qua toàn bản đồ hoặc chạy bản build Windows.",
+  "Rollback": "Đóng Editor, khôi phục Scene, IssumRoomEntrance.cs và IssumRoomPreview.cs từ mốc sao lưu. Sau khi khôi phục Scene có thể di chuyển nhóm asset HouseDoors và công cụ Editor mới cùng meta ra ngoài Assets."
+}

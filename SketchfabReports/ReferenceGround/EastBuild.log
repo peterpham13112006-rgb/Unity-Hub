@@ -1,0 +1,743 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 15056)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 11936)
+VBCSCompiler prewarm took 11.31 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-11-28T10:51:11.8501686Z"
+OS: 'Windows 11  (10.0.26100) Professional' Language: 'en' Physical Memory: 16124 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-28T10:51:11Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 20880, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              08d4204e9a0a4bcab85e080b189f60b1
+  Correlation Id:          14e1fe36f8d753bf1a4d235f75934f28
+  External correlation Id: 8815646446985966414
+  Machine Id:              y7OEbmLFOYFdlwbbWSe0lhohGfo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-11-28T10:51:11.8999334Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968542257844-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+D:\SQL\UNT2\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-projectPath
+D:\SQL\DUANLON\IslandSurvival3D
+-executeMethod
+IslandEastShoreExpansion.BuildAndVerify
+-logFile
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ReferenceGround\EastBuild.log
+Successfully changed project path to: D:\SQL\DUANLON\IslandSurvival3D
+D:/SQL/DUANLON/IslandSurvival3D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [23016]  Target information:
+
+Player connection [23016]  * "[IP] 192.168.0.100 [Port] 55505 [Flags] 2 [Guid] 4025071682 [EditorId] 4025071682 [Version] 1048832 [Id] WindowsEditor(7,Admin-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23016] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23016] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-15508" after 1.6 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/SQL/UNT2/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/SQL/DUANLON/IslandSurvival3DUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/SQL/UNT2/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/SQL/DUANLON/IslandSurvival3D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 (ID=0x2507)
+    Vendor:          NVIDIA
+    VRAM:            8041 MB
+    App VRAM Budget: 7273 MB
+    Driver:          32.0.15.9186
+Initialize mono
+Mono path[0] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56508
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.042876 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.009 seconds
+Domain Reload Profiling: 3659ms
+	BeginReloadAssembly (115ms)
+		CreateAndSetChildDomain (13ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (427ms)
+		LoadAssemblies (110ms)
+		TypeCache.Refresh (325ms)
+			TypeCache.ScanAssembly (312ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (3010ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (85ms)
+			ProcessInitializeOnLoadAttributes (101ms)
+			ProcessInitializeOnLoadMethodAttributes (2522ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 64 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.assistant@2.21.0-pre.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.assistant@890548b66362)
+    com.unity.ai.inference@2.6.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.ai.navigation@2.0.16 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.cloud.gltfast@6.20.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.cloud.gltfast@11ddc2436f97)
+    com.unity.collab-proxy@2.13.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.dt.app-ui@2.2.4 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.dt.app-ui@8606a9847e5b)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.searcher@4.9.5 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1)
+    com.unity.ugui@2.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.core@13460d8ea9e5)
+    com.unity.shadergraph@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.shadergraph@8b7e693cdbfe)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.burst@2.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.mathematics@1.4.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.2d.sprite@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.graph-authoring@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.ext.nunit@2.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.test-framework.performance@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 90.85 ms, found 5 plugins.
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+DisplayProgressbar: Compiling Scripts
+ExitCode: 4 Duration: 0s930ms
+[1184/1563  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.53 seconds), 1 items updated, 1563 evaluated
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 0 Duration: 1s755ms
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 0 Duration: 4s195ms
+Finished compiling graph: 1567 nodes, 34195 flattened edges (27933 ToBuild, 258 ToUse), maximum node priority 1861
+[ 799/1563  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[1183/1563  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1559/1563  2s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+
+Assets\Editor\IslandEnvironmentExpansion.cs(29,82): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(29,18): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(30,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(30,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(42,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(42,12): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandExpansionQA.cs(50,64): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandExpansionQA.cs(50,18): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandExpansionQA.cs(51,106): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandExpansionQA.cs(51,66): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandExpansionQA.cs(52,78): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandExpansionQA.cs(52,14): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandExpansionQA.cs(65,72): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandExpansionQA.cs(65,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(172,57): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(172,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(172,170): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(172,134): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(183,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(183,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(184,51): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(184,12): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(188,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(188,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(192,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(192,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(194,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(194,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(196,55): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(196,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(232,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(232,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(233,42): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(233,6): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(244,61): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(244,15): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(249,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(249,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(251,50): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(251,11): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(255,60): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(255,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(256,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(256,23): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(258,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(258,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(314,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(314,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(315,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(315,16): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(324,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(324,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(356,132): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(356,93): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(371,132): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(371,93): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(373,47): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\IslandEnvironmentExpansion.cs(373,11): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[1560/1563  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 150 defines and 392 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1561/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1562/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (4.15 seconds), 6 items updated, 1563 evaluated
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+Assets\Editor\IslandEnvironmentExpansion.cs(29,82): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(29,18): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(30,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(30,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(42,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(42,12): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandExpansionQA.cs(50,64): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandExpansionQA.cs(50,18): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandExpansionQA.cs(51,106): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandExpansionQA.cs(51,66): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandExpansionQA.cs(52,78): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandExpansionQA.cs(52,14): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandExpansionQA.cs(65,72): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandExpansionQA.cs(65,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\IslandEnvironmentExpansion.cs(172,57): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(172,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(172,170): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(172,134): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(183,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(183,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(184,51): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(184,12): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(188,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(188,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(192,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(192,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(194,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(194,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(196,55): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(196,19): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(232,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(232,29): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(233,42): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(233,6): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\IslandEnvironmentExpansion.cs(244,61): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(244,15): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(249,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(249,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(251,50): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(251,11): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(255,60): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(255,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(256,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(256,23): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(258,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(258,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(314,49): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(314,10): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(315,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(315,16): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(324,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(324,17): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(356,132): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(356,93): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(371,132): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(371,93): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\IslandEnvironmentExpansion.cs(373,47): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\IslandEnvironmentExpansion.cs(373,11): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 267299916
+Total cache size after purge 267299916, took 00:00:00.4936733
+AssetDatabase: script compilation time: 8.561647s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 154.25 ms, found 5 plugins.
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  6.302 seconds
+Domain Reload Profiling: 10158ms
+	BeginReloadAssembly (203ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (75ms)
+	LoadAllAssembliesAndSetupDomain (3557ms)
+		LoadAssemblies (2946ms)
+		TypeCache.Refresh (292ms)
+			TypeCache.ScanAssembly (272ms)
+		AnalyzeDomain (69ms)
+			BuildScriptInfoCaches (63ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (6302ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (126ms)
+			ProcessInitializeOnLoadAttributes (3622ms)
+			ProcessInitializeOnLoadMethodAttributes (265ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Starting new worker id: 0 with log in D:/SQL/DUANLON/IslandSurvival3D/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: c2212a228fac9a64e9d8df060df59b59 - Path: Assets/IslandLifeFinal/ReferenceGround/Models/EastShoreExtension.fbx' with importer (FBXImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.13 seconds
+Imported 'GUID: c2212a228fac9a64e9d8df060df59b59' -> (Import Result ID: '98d4d6dabd1af83d0c56babace0d835e') in 2.261 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=036747f0efab9251760d0f7f660347b8 DependenciesID=3336083d67a358f9f2f6305206692c95 StaticDependenciesID=e1ebdb07e2f70803c2f156f29d83b559 
+Refreshing native plugins compatible for Editor in 151.14 ms, found 5 plugins.
+Preloading 2 native plugins for Editor in 73.91 ms.
+
+Asset Pipeline Refresh (id=51ff6de1841a50243b30a30a045e96d4): Total: 30.482 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=109 ms, native=16440 ms
+		Asset DB Callback time: managed=1114 ms, native=289 ms
+		Scripting: domain reloads=1, domain reload time=3904 ms, compile time=8563 ms, other=59 ms
+		Project Asset Count: scripts=2082, non-scripts=6522
+		Asset File Changes: new=3, changed=3, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 33.911ms
+	ApplyChangesToAssetFolders: 0.508ms
+	Scan: 2366.352ms
+	Collect global state as custom dependencies: 52.994ms
+	OnSourceAssetsModified: 15.570ms
+	CategorizeScriptCompilationAssets: 1360.728ms
+	ProcessAssetsWithTransientArtifactChanges: 82.228ms
+	CategorizeAssets: 660.311ms
+	CompileScripts: 8563.352ms
+	ImportOutOfDateAssets: 8891.264ms (6361.138ms without children)
+		ImportManagerImport: 2518.686ms (9.183ms without children)
+		UnloadImportedAssets: 1.885ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.900ms
+		ImportSchedulerStart: 8.612ms
+	PostProcessAllAssets: 1127.468ms
+		XRBuildSystem.XRAssetImported 0.422ms
+		VersionControlSettings.HiddenFilePostprocess 0.054ms
+		MonoPostProcessAllAssets: 1113.026ms
+			AssetPostprocessor.OnPostprocessAllAssets 795.845ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 81.686ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 27.122ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.459ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 4.897ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.935ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 1.621ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.405ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.312ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.151ms
+			AssetChangedListener.OnPostprocessAllAssets 1.061ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.038ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.726ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.720ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.641ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.566ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.528ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.428ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.387ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.381ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.379ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.322ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.298ms
+			PostProcessor.OnPostprocessAllAssets 0.293ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.292ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.273ms
+			AssetEvents.OnPostprocessAllAssets 0.235ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.226ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.220ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.214ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.152ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.132ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.121ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.120ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.119ms
+			SyncVS.PostprocessSyncProject 0.117ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.112ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.090ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.088ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 227.750ms
+	UnloadStreamsBegin: 1.766ms
+	PersistCurrentRevisions: 0.269ms
+	GenerateScriptTypeHashes: 1.959ms
+	GenerateScriptTypeSerializationHashes: 3.267ms
+	Untracked: 7058.215ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 2.709ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-IslandSurvival3D
+Unloading 110 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8926 unused Assets / (27.4 MB). Loaded Objects now: 9902.
+Memory consumption went from 0.56 GB to 0.53 GB.
+Total: 106.210800 ms (FindLiveObjects: 0.772600 ms CreateObjectMapping: 0.483800 ms MarkObjects: 72.018200 ms  DeleteObjects: 10.170600 ms)
+
+Opening scene 'Assets/Scenes/IslandLifeFinal.unity'
+Worker ready: AssetImportWorkerHW0 0
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2245 ms: Could not connect to server
+Unloading 21 Unused Serialized files (Serialized files now loaded: 0)
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 31366656.
+d3d12: upload buffer was too small for the requested resource! Size: 31457280. Requested: 32643936.
+Loaded scene 'Assets/Scenes/IslandLifeFinal.unity'
+	Deserialize:            5684.880 ms
+	Integration:            10211.287 ms
+	Integration of assets:  89.481 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   15985.672 ms
+Unloading 101 unused Assets / (39.7 KB). Loaded Objects now: 115705.
+Memory consumption went from 0.84 GB to 0.84 GB.
+Total: 36.307600 ms (FindLiveObjects: 7.780400 ms CreateObjectMapping: 2.739600 ms MarkObjects: 24.297300 ms  DeleteObjects: 0.224000 ms)
+
+Importing 'GUID: 7d6b90f92f51b5349ad0a96b198eb608 - Path: Assets/IslandLifeFinal/ReferenceGround/Textures/East-MetallicSmoothness.png' with importer (TextureImporter)
+Imported 'GUID: 7d6b90f92f51b5349ad0a96b198eb608' -> (Import Result ID: '6bd06a1476a4efb3a5d16e324657b843') in 0.213 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d0d58456510ac1cd2aefbab86c8de9c DependenciesID=ea4c248fa178285fba297bb1b9281739 StaticDependenciesID=a1b2c4adde4171d237e8b7c5b4e9db5d 
+
+Asset Pipeline Refresh (id=c02c7b7e0eb080a4b894f98fa1896573): Total: 0.561 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=11 ms, native=490 ms
+		Asset DB Callback time: managed=53 ms, native=5 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2082, non-scripts=6523
+		Asset File Changes: new=1, changed=1, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.113ms
+	Scan: 159.345ms
+	Collect global state as custom dependencies: 0.309ms
+	OnSourceAssetsModified: 0.590ms
+	ProcessAssetsWithTransientArtifactChanges: 0.203ms
+	CategorizeAssets: 55.345ms
+	ImportOutOfDateAssets: 248.853ms (0.270ms without children)
+		ImportManagerImport: 247.120ms (0.464ms without children)
+		ReloadNativeAssets: 0.307ms
+		UnloadImportedAssets: 0.091ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.672ms
+		ImportSchedulerStart: 0.386ms
+	PostProcessAllAssets: 55.497ms
+		XRBuildSystem.XRAssetImported 2.491ms
+		MonoPostProcessAllAssets: 52.908ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 38.849ms
+			AssetPostprocessor.OnPostprocessAllAssets 11.860ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.035ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.256ms
+			AssetChangedListener.OnPostprocessAllAssets 0.143ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.123ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.095ms
+	PostAssetChangesProfiler: 2.934ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.473ms
+	UnloadStreamsBegin: 4.034ms
+	PersistCurrentRevisions: 0.307ms
+	Untracked: 22.602ms
+
+Importing 'GUID: 7d6b90f92f51b5349ad0a96b198eb608 - Path: Assets/IslandLifeFinal/ReferenceGround/Textures/East-MetallicSmoothness.png' with importer (TextureImporter)
+Imported 'GUID: 7d6b90f92f51b5349ad0a96b198eb608' -> (Import Result ID: '5d7fa5d24b1179f10792f8f958a53399') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b12bdc569d06529bb2104fe27e4e1fea DependenciesID=0af724d843fb5540dcd38d62c1f036e8 StaticDependenciesID=84a21e1d4d1669f1f01fc8c43bdb3d60 
+Asset Pipeline Refresh (id=da9d18bba7dd4a148bfe49336275cdc9): Total: 0.096 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 839e04bf1133c3d41914017638fe15e7 - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Soil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 839e04bf1133c3d41914017638fe15e7' -> (Import Result ID: '88635effb5bb9eba78546dae66fba3f4') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=e5cd4ccabaf226b951868b7750dd9062 DependenciesID=2d295fc11d0d726f78911c4422f5c33d StaticDependenciesID=67ff7e1de17024a718688e46f1a3e007 
+Asset Pipeline Refresh (id=3548826b1470d994ea617796ffdd562f): Total: 0.166 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 1eab96410f642414392a0dfd14e99c7b - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Meadow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1eab96410f642414392a0dfd14e99c7b' -> (Import Result ID: '0c52afc738258ddc68cf6571e74f62a3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e14f289533a8f34ef0f514a894bd9bf1 DependenciesID=afed12f4c3d90e05bb95e2136208d005 StaticDependenciesID=0e6ff2643208579ae393e5d572e2be07 
+Asset Pipeline Refresh (id=1cb3e4fed67b0324cb18e9ee3b4486ec): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: e5cc10cb5ba028b4597e47a896f48f47 - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Beach.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e5cc10cb5ba028b4597e47a896f48f47' -> (Import Result ID: '5b8da51db74d6cf4f1b38836e05051ef') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=670f3d8a628bd3461e59d8a332e180e3 DependenciesID=dc3e32f839a7413cb75e478bbc23f0ea StaticDependenciesID=8e21a3867916045955fb38f29b14b4f4 
+Asset Pipeline Refresh (id=e826733ea2cd7c34eb4220be1f042648): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 4ae78abf67202a34384955ea6415180e - Path: Assets/IslandLifeFinal/ReferenceGround/Meshes/EastShoreCollision.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4ae78abf67202a34384955ea6415180e' -> (Import Result ID: '082b7e85ea04ff938fc7eb173c893a9e') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=29edc24fb5c4da60d8464bf739ac5e6e DependenciesID=e1ba66f83113c8c6f7389d9a0c3ce5b3 StaticDependenciesID=56f4ee43613f139e27baac1cfb616c4b 
+Asset Pipeline Refresh (id=5ad81f5dd5e234941b7ce6edd0894075): Total: 0.116 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 18aadeadea2eece47b790cc50ed4baf2 - Path: Assets/IslandLifeFinal/ReferenceGround/Meshes/EastDetails-0.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 18aadeadea2eece47b790cc50ed4baf2' -> (Import Result ID: 'dbc183bdcd4930ce4ab7a9292b4d3abe') in 0.029 seconds [static dependencies only]. Details - ImportResultOutputID=ee5dbacad73cb4866fb44c19e41a4784 DependenciesID=9d18443ac91d85ff13cf524357eb6ba3 StaticDependenciesID=671c8fdcf96e5e58fd8ab120b6af7644 
+Asset Pipeline Refresh (id=5c25835785bb4d44c948101fa9ef3e8d): Total: 0.120 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 454a81a767108fb4a8c58a0e866491c9 - Path: Assets/IslandLifeFinal/ReferenceGround/Meshes/EastDetails-1.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 454a81a767108fb4a8c58a0e866491c9' -> (Import Result ID: '97cd41d5ce9ea51ddde2889effacd0a0') in 0.028 seconds [static dependencies only]. Details - ImportResultOutputID=96f8a0ae5acf347485661646f6357f00 DependenciesID=86e75c9b374543b4679d2e8a962bc45d StaticDependenciesID=c4aae9efefbe99855fed222abd22471e 
+Asset Pipeline Refresh (id=13f1892e7e837a144891349f6124afbb): Total: 0.099 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: f455422a74af96441b26fab5a2713d39 - Path: Assets/IslandLifeFinal/ReferenceGround/Meshes/EastDetails-2.asset' with importer (NativeFormatImporter)
+Imported 'GUID: f455422a74af96441b26fab5a2713d39' -> (Import Result ID: '33f7b5641f081e6f32b58cb49c0fbd9e') in 0.027 seconds [static dependencies only]. Details - ImportResultOutputID=122e3fe194afd4c3ae2505f7619cae64 DependenciesID=da4c409fa7f0905403040cb8d98c7a88 StaticDependenciesID=aed8001bf3f28837c257e9e621575c7a 
+Asset Pipeline Refresh (id=bfa0ea8ecbbcb3f4d99d2c894e856c2b): Total: 0.100 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 85827754964ed7d448ccda11aaadae03 - Path: Assets/IslandLifeFinal/ReferenceGround/Meshes/EastDetails-3.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 85827754964ed7d448ccda11aaadae03' -> (Import Result ID: '46c733deb1dba1bfd08fd2d4acfa86e2') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=69952e38999a1111454919cf33cc6fd3 DependenciesID=463207901bb93d686a1e2f22ff0642fe StaticDependenciesID=ed47b91f9e96e07409ded05c68c690c0 
+Asset Pipeline Refresh (id=8319f5b78cd024d42a2a75541a6cdae7): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 46f3a6abf45349c46962300e9c8baf8d - Path: Assets/IslandLifeFinal/ReferenceGround/EastExpandedMinimap.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 46f3a6abf45349c46962300e9c8baf8d' -> (Import Result ID: 'b6b803bec9b5c1abf0c05079c1e56c5f') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=6a9390c7efb683ce97b70215b02c73e5 DependenciesID=9a0616ecff2d44ad91519ed5252d4dea StaticDependenciesID=cbab1999636a74aafe687472af59d6d8 
+Asset Pipeline Refresh (id=559189dcbdc117949bc639ed690b50f3): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 108454e49cc134f41bd1b4cf5d48d349 - Path: Assets/IslandLifeFinal/ReferenceGround/Prefabs/EastShoreExtension.prefab' with importer (PrefabImporter)
+Imported 'GUID: 108454e49cc134f41bd1b4cf5d48d349' -> (Import Result ID: '23c9272fd5a9acb4604c68b919daf0b6') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ff5e412d5b7e1aa4ba9669bff29a943 DependenciesID=9a0c62597690047a53dbd3a800cd8f55 StaticDependenciesID=e1a9464f3905de723e0959789c7e4349 
+Asset Pipeline Refresh (id=28c9ee97b968ae04693f909fd98ae22c): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '367cc2684ed4edc089b6b75a1e1982cb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=e8d39ef5c40fd03002e25353e4a1be8e StaticDependenciesID=31f4c3e732efa4a963b3b388de2428d4 
+Importing 'GUID: 839e04bf1133c3d41914017638fe15e7 - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Soil.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 839e04bf1133c3d41914017638fe15e7' -> (Import Result ID: 'b5e12a122b88ab21a20b574febe8e629') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e5cd4ccabaf226b951868b7750dd9062 DependenciesID=51eee877b212d8c286303388a4aadba3 StaticDependenciesID=ae5341291b6db665f3eca666e3e128fa 
+Importing 'GUID: e5cc10cb5ba028b4597e47a896f48f47 - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Beach.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e5cc10cb5ba028b4597e47a896f48f47' -> (Import Result ID: 'd12b7be425354f177fe368ef2bea5bfa') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=670f3d8a628bd3461e59d8a332e180e3 DependenciesID=4943ffc9a95bed391617c393f3dfa6f2 StaticDependenciesID=414aeb1e2083e3c26508d43695570a68 
+Importing 'GUID: 1eab96410f642414392a0dfd14e99c7b - Path: Assets/IslandLifeFinal/ReferenceGround/Materials/East-Meadow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1eab96410f642414392a0dfd14e99c7b' -> (Import Result ID: '24053bf9a81ae765e9229af2977521ca') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e14f289533a8f34ef0f514a894bd9bf1 DependenciesID=b0ce9bef90386a1ed3e9a6e0846ce2df StaticDependenciesID=92f429a9dbb04246899c1714ffa67b36 
+Asset Pipeline Refresh (id=6f03c234a59d64d48bfcf7f17fa6f9ab): Total: 0.157 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: fe9467959cdca79448d00ce0fde314d9 - Path: Assets/Scenes/IslandLifeFinal.unity' with importer (DefaultImporter)
+Imported 'GUID: fe9467959cdca79448d00ce0fde314d9' -> (Import Result ID: '35c620aba3b9e0c7a977575811d85058') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=307c0db8a1a0cae97a49acd6729a0262 DependenciesID=ba0dfe0d2146aa24070aa0edfa30e503 StaticDependenciesID=7fcc9dcb2cea8760b033fb4f2c5ec2b8 
+Asset Pipeline Refresh (id=0e993256564756642892c2d8cf2efe83): Total: 0.085 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Project] Loading completed in 68.357 seconds
+	Project init time: 				45.707 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		1.641 seconds
+		Asset Database init time: 		2.083 seconds
+		Global illumination init time: 	0.015 seconds
+		Assemblies load time: 			4.377 seconds
+		Unity extensions init time: 	0.019 seconds
+		Asset Database refresh time: 	30.482 seconds
+	Scene opening time: 			22.460 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795863140109,"processId":15508,"projectLoad":68.3567202,"projectInit":45.7072736,"templateInit":0.0,"packageManagerInit":1.6412345,"assetDatabaseInit":2.0833508,"globalIlluminationInit":0.0145376,"assembliesLoad":4.3767957,"unityExtensionsInit":0.0192009,"assetDatabaseRefresh":30.4818975,"sceneOpening":22.4603387}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795863140109,"processId":15508,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            5679.047 ms
+	Integration:            689.038 ms
+	Integration of assets:  63.866 ms
+	Thread Wait Time:       -1.436 ms
+	Total Operation Time:   6430.516 ms
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2239 ms: Could not connect to server
+Unloading 475 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            218.868 ms
+	Integration:            394.633 ms
+	Integration of assets:  0.050 ms
+	Thread Wait Time:       -0.040 ms
+	Total Operation Time:   613.511 ms
+Unloading 394 unused Assets / (9.7 MB). Loaded Objects now: 116595.
+Memory consumption went from 0.95 GB to 0.94 GB.
+Total: 51.815000 ms (FindLiveObjects: 10.730600 ms CreateObjectMapping: 2.898700 ms MarkObjects: 21.482700 ms  DeleteObjects: 14.970000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+MonoPathRemapper: Attempts to remap: 43852; Successful remaps: 16
+Serialized file version minimum: 22, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Admin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795863158513,"processId":15508,"allocatedMemory":21424404,"memoryLabels":[{"Default":424476},{"Permanent":15516},{"NewDelete":74607},{"Thread":4205720},{"Manager":40125},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":851424},{"Material":132},{"GfxDevice":58128},{"Animation":79384},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":45936},{"Input":42840},{"JobScheduler":256},{"TextLib":336},{"Mono":48},{"MonoCode":320},{"ScriptingNativeRuntime":1314896},{"BaseObject":54864},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":16300},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":787456},{"StaticString":3808},{"Utility":2675350},{"Curl":2559},{"PoolAlloc":2984},{"AI":80},{"TypeTree":17165},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7008},{"WebRequest":8576},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":654375},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9544581},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9778},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12757},{"AssetReference":32},{"IPCStream":32}]}

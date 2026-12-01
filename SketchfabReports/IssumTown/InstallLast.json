@@ -1,0 +1,526 @@
+{
+    "backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown\\FloatingIslandGameplay.before-20261113_152718_476.unity.bak",
+    "generatedAssets": "Assets/Experiments/FloatingIslandDefense/IssumTown_20261113_152718_476",
+    "error": "",
+    "saved": true,
+    "protectedFilesVerified": true,
+    "doors": 32,
+    "gates": 4,
+    "houses": 28,
+    "entries": 0,
+    "houseEntries": 0,
+    "minimapMarkers": 38,
+    "residents": 6,
+    "audit": [
+        {
+            "mesh": "House_4_AO.001_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": -7.456496238708496,
+                "y": 7.085753440856934,
+                "z": -3.9599969387054443
+            }
+        },
+        {
+            "mesh": "House_3_AO.001_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": -6.105584144592285,
+                "y": 7.021904945373535,
+                "z": -2.9504613876342773
+            }
+        },
+        {
+            "mesh": "House_1_AO.001_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": -8.990236282348633,
+                "y": 6.8192243576049805,
+                "z": -3.8971214294433594
+            }
+        },
+        {
+            "mesh": "House_2_AO.001_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 13.451925277709961,
+                "y": 13.256024360656738,
+                "z": 8.345671653747559
+            }
+        },
+        {
+            "mesh": "House_2_AO.002_0",
+            "status": "Door mask does not meet measured width, height or thickness",
+            "gate": false,
+            "installed": false,
+            "exteriorGround": false,
+            "interiorGround": false,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "House_4_AO.002_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": -6.5395636558532715,
+                "y": 6.934504508972168,
+                "z": 0.43407705426216125
+            }
+        },
+        {
+            "mesh": "House_3_AO.002_0",
+            "status": "Door mask does not meet measured width, height or thickness",
+            "gate": false,
+            "installed": false,
+            "exteriorGround": false,
+            "interiorGround": false,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "House_1_AO.002_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 12.428460121154785,
+                "y": 11.972809791564941,
+                "z": -12.112052917480469
+            }
+        },
+        {
+            "mesh": "Castle-gate-closed.001_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": true,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": false,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 21.820283889770508,
+                "y": 16.389062881469727,
+                "z": 2.3278167247772217
+            }
+        },
+        {
+            "mesh": "Castle-gate-closed.002_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": true,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 27.57976531982422,
+                "y": 15.8655424118042,
+                "z": 3.961459159851074
+            }
+        },
+        {
+            "mesh": "Castle-gate-closed.003_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": true,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": false,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 28.0793399810791,
+                "y": 17.040401458740234,
+                "z": -2.7771058082580566
+            }
+        },
+        {
+            "mesh": "Castle-gate-closed.004_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": true,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": false,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 21.809093475341797,
+                "y": 17.007659912109375,
+                "z": -2.7797961235046387
+            }
+        },
+        {
+            "mesh": "House_1_AO.003_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 26.986339569091797,
+                "y": 15.730330467224121,
+                "z": -7.951826095581055
+            }
+        },
+        {
+            "mesh": "House_2_AO.003_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 26.05824851989746,
+                "y": 15.742815971374512,
+                "z": -9.85584545135498
+            }
+        },
+        {
+            "mesh": "House_4_AO.003_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 27.322973251342773,
+                "y": 15.738219261169434,
+                "z": -6.2553181648254395
+            }
+        },
+        {
+            "mesh": "House_2_AO.004_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 25.138031005859375,
+                "y": 15.71770191192627,
+                "z": -10.835945129394531
+            }
+        },
+        {
+            "mesh": "House_3_AO.003_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 21.774303436279297,
+                "y": 15.634001731872559,
+                "z": -11.557042121887207
+            }
+        },
+        {
+            "mesh": "House_4_AO.004_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 14.630532264709473,
+                "y": 15.255387306213379,
+                "z": -7.955658912658691
+            }
+        },
+        {
+            "mesh": "House_2_AO.005_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 13.056758880615234,
+                "y": 15.40316104888916,
+                "z": -4.485937595367432
+            }
+        },
+        {
+            "mesh": "House_1_AO.004_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 13.70045280456543,
+                "y": 15.43104076385498,
+                "z": -6.503911972045898
+            }
+        },
+        {
+            "mesh": "House_1_AO.005_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 17.449522018432617,
+                "y": 15.329089164733887,
+                "z": -10.07304859161377
+            }
+        },
+        {
+            "mesh": "House_2_AO.006_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 15.668512344360352,
+                "y": 15.228468894958496,
+                "z": -8.659977912902832
+            }
+        },
+        {
+            "mesh": "House_1_AO.006_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 19.615339279174805,
+                "y": 15.504389762878418,
+                "z": -11.069637298583984
+            }
+        },
+        {
+            "mesh": "House_2_AO.007_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 15.513710021972656,
+                "y": 15.297083854675293,
+                "z": -8.153553009033203
+            }
+        },
+        {
+            "mesh": "House_1_AO.007_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 13.475682258605957,
+                "y": 15.411490440368652,
+                "z": -4.160839557647705
+            }
+        },
+        {
+            "mesh": "House_2_AO.008_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 16.59429931640625,
+                "y": 15.371771812438965,
+                "z": -3.3217270374298096
+            }
+        },
+        {
+            "mesh": "House_4_AO.005_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 14.284809112548828,
+                "y": 15.445452690124512,
+                "z": -6.394599437713623
+            }
+        },
+        {
+            "mesh": "House_1_AO.008_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 17.224231719970703,
+                "y": 15.473200798034668,
+                "z": -5.250253677368164
+            }
+        },
+        {
+            "mesh": "House_1_AO.009_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 18.74672508239746,
+                "y": 15.5883207321167,
+                "z": -6.879384994506836
+            }
+        },
+        {
+            "mesh": "House_4_AO.006_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 16.721303939819336,
+                "y": 15.377249717712402,
+                "z": -9.149007797241211
+            }
+        },
+        {
+            "mesh": "House_4_AO.007_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 4.850199222564697,
+                "y": 9.059714317321777,
+                "z": -0.3853779137134552
+            }
+        },
+        {
+            "mesh": "House_3_AO.004_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": false,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 0.48825275897979736,
+                "y": 10.964024543762207,
+                "z": -11.556070327758789
+            }
+        },
+        {
+            "mesh": "House_4_AO.008_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 3.9900519847869873,
+                "y": 10.430802345275879,
+                "z": -10.330939292907715
+            }
+        },
+        {
+            "mesh": "House_2_AO.009_0",
+            "status": "Interactive leaf; interior access unverified or obstructed; original building collision retained",
+            "gate": false,
+            "installed": true,
+            "exteriorGround": true,
+            "interiorGround": true,
+            "apertureClear": false,
+            "usablePassage": false,
+            "testEye": {
+                "x": 5.926953315734863,
+                "y": 11.100506782531738,
+                "z": -13.462059020996094
+            }
+        }
+    ]
+}

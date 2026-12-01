@@ -1,0 +1,41 @@
+BÀN GIAO LƯỢT MỞ RỘNG BỜ ĐÔNG — 28/11/2026
+
+Scene: Assets/Scenes/IslandLifeFinal.unity
+GameObject cha: Island Life • Bờ Đông mở rộng
+Phạm vi: một đoạn bờ Đông, giữ các công trình và gameplay hiện có.
+
+KẾT QUẢ
+- Thêm khoảng 392,22 m² đất khô. Mép đất tại z=-9 vươn từ khoảng x=55 tới x=81,33 (khoảng 26 m).
+- Mesh địa hình và collider riêng được dựng bằng Blender MCP, xuất FBX vào Assets/IslandLifeFinal/ReferenceGround/Models.
+- Đường đất cong, cỏ và cát có lớp chuyển tiếp; nền dùng diffuse, normal, AO và roughness Forest Ground 04 CC0. Nguồn/giấy phép: SOURCES_AND_LICENSES.txt trong thư mục ReferenceGround.
+- Thêm 10 cây tái sử dụng asset thật, 950 cụm cỏ và 45 cụm đá trong các mesh gộp.
+- Cỏ Blender mới: 79.800 đỉnh thay cho 695.400 đỉnh của mẫu ban đầu. Đây là số đỉnh mesh, không phải phép đo FPS.
+- Collider đất mới có tên Coastline East Meadow để hệ thống bơi/thuyền nhận diện.
+- Tạo bản sao minimap EastExpandedMinimap.asset, giữ tâm, tỉ lệ và marker.
+
+MỐC PHỤC HỒI
+Backups/EastShore-before-20261128_175214/IslandLifeFinal.unity và .meta.
+Mốc này đã bao gồm nền Vọng Triều và HUD kính lỏng có trước lượt mở rộng.
+Để hoàn tác: thoát Play, đóng Scene; chép lại đúng Scene và .meta từ mốc trên vào Assets/Scenes; mở lại Scene. Có thể giữ asset bờ Đông để dùng sau. Không xóa toàn bộ ReferenceGround vì chứa cả tài nguyên của lượt Vọng Triều trước đó.
+
+KIỂM TRA ĐÃ CHẠY
+- Unity 6000.6.7f1, batch Editor Play Mode trên chính dự án hiện tại.
+- EastPlay.txt: 100 NPC, 126 cửa, ba góc nhìn hợp lệ, vật liệu hợp lệ, minimap khớp; bơi/thuyền nhận collider mới. RuntimeErrors=0, Passed=True.
+- CharacterController.Move đi qua chỗ nối theo hai chiều: bước cao nhất khoảng 0,014 m, không vượt ngưỡng kiểm tra. Đây là kiểm tra tự động, không giả lập bàn phím.
+- FinalPlayLast.txt lúc 18:03 ngày 28/11: 9/9 bước ngày đầu đạt; kiểm tra 119 coastal agents; 0 runtime errors/navigation warnings. Bao gồm nhận nhiệm vụ, giao hàng, thưởng, lưu/nạp, hoàng hôn, ngày hai, câu cá và khám phá.
+- EastPreservation.json: không mất record cũ; không đổi Transform/collider/NavMeshSettings cũ. Record cũ đổi gồm tham chiếu texture minimap và danh sách Scene roots.
+- EditorBuildSettings được sao lưu và phục hồi sau regression.
+
+CHƯA CHẠY / CÒN LẠI
+- Chưa đo FPS hoặc chơi tay đủ một vòng đảo.
+- Chưa mở rộng NavMesh cho NPC đi vào đất mới; giữ NavMesh cũ.
+- Warning API FindObjectsSortMode đã có trong các công cụ cũ vẫn còn, chưa dọn trong lượt địa hình.
+- Chưa thay vật liệu toàn bộ nhà, chưa chỉnh lại toàn bộ ánh sáng hoặc mở rộng các đảo phụ. Hình ảnh hiện tại chưa đạt mức tương đồng toàn cảnh với ảnh tham chiếu.
+- Chưa ghi PROGRESS.md; chờ người dùng xác nhận “đạt”.
+
+CÁCH TỰ XEM
+1. Mở Assets/Scenes/IslandLifeFinal.unity.
+2. Trong Hierarchy tìm “Bờ Đông mở rộng”, chọn GameObject cha, chuyển tab Scene và nhấn F để lấy khung nhìn khu mới.
+3. Bấm Play, vào game; đi tới bờ Đông, qua đường đất cong ra phần đất mới rồi quay về. Kiểm tra mép nối, xuống nước rồi trở lại bờ; G chuyển các góc nhìn.
+4. So sánh east-before.png, east-after.png và east-walk.png trong thư mục báo cáo này.
+5. Phản hồi “đạt” hoặc “sửa: ...” trước hạng mục tiếp theo.

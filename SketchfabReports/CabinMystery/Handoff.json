@@ -1,0 +1,30 @@
+{
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "UnityVersion": "6000.6.7f1",
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\CabinMystery-before-20261122_010912",
+  "InstalledFiles": 43,
+  "Scope": {
+    "Cabin": "Nhà Gỗ Vọng Triều",
+    "Locations": [
+      "Đá Hát • Đảo Rừng",
+      "Kho Mỏ Mất Dấu • Đảo Mỏ",
+      "Đàn Trăng • Đảo Đồng Cỏ",
+      "Kho Sao • Đảo Bí Ẩn"
+    ],
+    "Reward": 45,
+    "RelocatedTrees": 12
+  },
+  "Verification": {
+    "EditorProject": "Bản QA độc lập, đối chiếu SHA-256 toàn bộ tệp cài vào dự án chính",
+    "Cabin": "CharacterController đi 8,9 m qua hiên, vào nhà, đọc sổ và quay ra. Thử mở và đóng cửa từ hai phía.",
+    "Discovery": "Đi qua dốc đến bốn điểm, lấy ba dấu, thử sai và đúng thứ tự, mở rương, nhận thưởng một lần, tải lại bằng Tiếp tục.",
+    "DayOne": "9/9",
+    "RuntimeErrors": 0,
+    "Limits": "Chưa điều khiển tay trọn tuyến bằng thuyền, đo FPS hoặc chạy bản build Windows."
+  },
+  "Rollback": [
+    "Đóng Editor trước khi khôi phục.",
+    "Di chuyển IssumMysteryTrail.cs và IssumCabinMysteryTools.cs cùng các tệp .meta mới ra ngoài Assets.",
+    "Khôi phục Scene, FirstDay.FinalRoute.cs và IssumDoorInteraction.cs cùng các tệp .meta từ thư mục sao lưu. Thư mục asset CabinMystery sinh riêng có thể di chuyển ra ngoài Assets sau khi khôi phục Scene."
+  ]
+}

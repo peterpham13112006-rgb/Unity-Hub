@@ -1,0 +1,24 @@
+{
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "Scope": "Bảng Đơn Gốm, lấy đất, Lò Gốm, giao bến, bán chợ, mua xẻng và lưu đơn",
+  "Start": "G theo dõi đơn, F thao tác, J xem sổ",
+  "Economy": {
+    "ToolPrice": 22,
+    "RepeatHarbor": 36,
+    "FirstFiring": 8,
+    "RepeatMarket": 32,
+    "FirstOrder": 24
+  },
+  "QA": {
+    "Method": "Play Mode, CharacterController đi theo NavMesh ở tốc độ đi bộ ghi trong Scene. Dùng hàm tương tác của F. Đã tải Scene giữa mẻ và sau đơn thứ hai.",
+    "Orders": 8,
+    "DayOne": "9/9",
+    "CabinQuest": "Đạt",
+    "SimulatedMinutes": 10.3,
+    "SecondsToFirstReward": 35.7,
+    "LongestRepeatGap": "Lò tới sạp chợ",
+    "LongestRepeatGapSeconds": 30.8
+  },
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\PotteryTrade-before-20261122_221308",
+  "Rollback": "Đóng Unity, chuyển hai script mới cùng meta và nhóm tài sản PotteryTrade ra ngoài Assets. Khôi phục Scene, FirstDay.FinalRoute.cs và CoastalFieldNotes.cs cùng meta từ mốc."
+}

@@ -1,0 +1,14 @@
+ĐỊNH HƯỚNG NGƯỜI DÙNG BỔ SUNG — 30/11/2026
+
+Phát triển Island Life hiện tại theo hướng thế giới mở 3D, có nhân vật và nhà cửa sống động. Tiếp tục từng phần, bảo toàn gameplay, nhân vật và dữ liệu đang hoạt động.
+
+Lượt đang bàn giao hoàn thiện mặt đường nâu khu chợ. Chưa thực hiện thay toàn bộ NPC/nhà hoặc tuyên bố đạt đồ họa như game tham chiếu.
+
+THỨ TỰ ĐỀ XUẤT CHO CÁC LƯỢT SAU
+1. Chọn một cụm nhà tại chợ: nâng vật liệu gỗ, tường, mái và độ tiếp đất; giữ nguyên kiểu nhà/cửa và collider đang tốt.
+2. Kiểm tra model/rig/animation hiện tại của người chơi và NPC. Giữ danh tính, lịch sinh hoạt và AI; cải thiện chuyển động công việc ở một điểm nghề đã có, trước khi áp dụng rộng.
+3. Nhà có hoạt động theo ngày đêm: kiểm tra cửa, ánh sáng cửa sổ và điểm làm việc, tránh mưa/cây xuyên nhà; một cụm mỗi lượt.
+4. Liên kết các điểm khám phá với hệ nhiệm vụ, thuyền và lưu/nạp hiện tại; sau đó mới mở thêm khu hoặc đảo.
+5. Đo FPS ở cùng góc nhìn trước/sau khi chỉnh ánh sáng/LOD, thay vì thêm số lượng model mà không kiểm tra.
+
+Không tự đổi rig sang mesh tĩnh, không thay tất cả NPC bằng một mẫu, không viết lại dự án. Ưu tiên asset thật và mô hình Blender đã được nhập trong game. Chỉ tạo model mới khi xác minh thiếu tài nguyên phù hợp.

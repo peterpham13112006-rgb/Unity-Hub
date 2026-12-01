@@ -1,0 +1,47 @@
+{
+  "Status": "Chờ người dùng xác nhận đạt",
+  "Scope": "Một lối nối tại bậc đất phía bắc khu chợ",
+  "CenterX": -17.25,
+  "StartZ": 19,
+  "EndZ": 25.5,
+  "Width": 1.8,
+  "EntryY": 6.035,
+  "ExitY": 6.348,
+  "MaximumLongitudinalSlope": 22,
+  "OriginalMeasuredMaxSlope": 60.57,
+  "BeforeExteriorHouses": 43,
+  "AfterExteriorHouses": 43,
+  "SupportPosts": 4,
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\NorthPassage-before-20261121_001730",
+  "Assets": "Assets/IslandLifeFinal/NorthPassage/Pass-20261120_172303_617",
+  "Tests": [
+    "Dựng lại hai lần: cùng đường tâm và đúng một nhóm",
+    "PlayerController thật, trục input tự động: đi hai chiều giữa sàn và lệch tâm ±0.7 m",
+    "64.03 m +65.63 m +62.62 m; 0 lỗi runtime trong bài kiểm tra",
+    "Mở lại với controller gốc: tham chiếu mesh, collider, mốc, vật liệu và script hợp lệ",
+    "28.237 tài liệu Scene cũ được giữ; chỉ SceneRoots thêm liên kết nhóm mới"
+  ],
+  "WalkedMeters": 192.28,
+  "OriginalControllerRestored": true,
+  "UserFPSReportPreserved": true,
+  "TransferMismatches": 0,
+  "KnownEditorIssue": "Editor Search indexing exception đã ghi riêng trong lượt Play QA",
+  "NotRun": [
+    "Đi thử bằng bàn phím trên Editor chính",
+    "Benchmark frame time",
+    "Standalone build",
+    "Bake hoặc kiểm tra NavMesh/NPC",
+    "Kiểm thử lại toàn bản đồ"
+  ],
+  "Open": "Tools > Island Life > North Passage > 0 - Open and view passage",
+  "Rollback": "Dừng Play, giữ chỉnh sửa mới nếu có; khôi phục IslandLifeFinal.unity và .meta từ Backup về Assets/Scenes. Asset mới có thể giữ vì Scene trước không tham chiếu.",
+  "ProgressMD": "Chưa ghi, chờ đạt",
+  "Next": "Xem đoạn nối trong Editor và đi thử hai chiều trước khi mở rộng khu phía bắc",
+  "MainEditorObservation": "Đã import và nạp lại Scene chính; đã chạy menu 0 - Open and view passage. Inspector hiện đủ script, Coast_0, deck, entry/exit và 53 mốc đường tâm. Console tại thời điểm quan sát: 0 error, 16 warning; warning API cũ, biến không dùng và Account API còn tồn.",
+  "UserChecklist": [
+    "Tools > Island Life > North Passage > 0 - Open and view passage: nhìn ngang và từ trên để kiểm tra hai đầu, mép sàn và trụ đỡ",
+    "Bấm Play, chọn New Game; từ khu chợ đi về phía lâu đài, rẽ trái về phố chợ phía bắc, đi tới lối gỗ tại X=-17.25, Z=19..25.5",
+    "Đi lên và xuống giữa sàn, sát hai mép; kiểm tra không mắc bậc hoặc xuyên nền",
+    "Trả lời đạt hoặc sửa: ...; chưa chuyển sang khu tiếp theo"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+    "unityVersion": "6000.6.7f1",
+    "scenePath": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "timestampUtc": "2026-11-09T15:57:28.9164606Z",
+    "reportFolder": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_155728_916",
+    "actualUnityInspection": true,
+    "structuralChecksPassed": false,
+    "textureBindingsVerified": true,
+    "colliderFeasibilityVerified": true,
+    "visualReviewRequired": true,
+    "visualStatus": "Images must be reviewed by the user; no automatic visual-success claim.",
+    "renderers": 637,
+    "uniqueMeshes": 637,
+    "materials": 48,
+    "matchedSourceImages": 44,
+    "expectedSourceImages": 44,
+    "staticColliders": 25,
+    "skinnedRenderers": 1,
+    "comparedTransforms": 1284,
+    "vertices": 290455,
+    "triangles": 193492,
+    "importedBoundsSize": {
+        "x": 115.4028549194336,
+        "y": 103.62559509277344,
+        "z": 82.46138000488281
+    },
+    "geometryBoundsSize": {
+        "x": 115.4028549194336,
+        "y": 96.49215698242188,
+        "z": 82.46138000488281
+    },
+    "geometryBoundsMeasured": true,
+    "errors": [
+        "NavMesh ground support failed: 13 unsupported out of 362 sampled triangles.",
+        "Navigation route unresolved: mff_island_large_0 -> mff_stone_path_0.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: mff_island_large_0 -> Castle-stairs.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: Castle-stairs.001_0 -> Castle-bridge.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: mff_island_large_0 -> Bridge-wooden-dark.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: Bridge-wooden-dark.001_0 -> mff_island_small_0: No complete connection; review actual geometry. No automatic link was added."
+    ],
+    "warnings": [
+        "Texture color, transparency, all buildings/trees and shader appearance require review of the actual PNG captures. Missing optional texture slots are not treated as missing required textures.",
+        "Baked/static geometry bounds match source; larger Renderer bounds are conservative skin/culling bounds, not proof of shifted geometry.",
+        "FPS controls require Play-mode observation. E only acts on existing interactable components; Sketchfab decorative objects remain decorative.",
+        "Review sampled navigation boundaries for island-edge fall risks. No edge barriers or NPCs were added.",
+        "Fresh navigation/raycast details: NavigationAndColliders.json. Curated surfaces only; no automatic links or NPCs."
+    ],
+    "messagesDuringOperation": [],
+    "captures": [
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_155728_916\\view_1.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.0692402794957161,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_155728_916\\view_2.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.06452430784702301,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_155728_916\\view_3.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.0679124966263771,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_155728_916\\view_4.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.0947909727692604,
+            "magentaLikeFraction": 0.0
+        }
+    ],
+    "colliderProbes": [
+        {
+            "mesh": "mff_island_large_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        },
+        {
+            "mesh": "mff_island_small_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        },
+        {
+            "mesh": "House_3_AO.002_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        }
+    ]
+}

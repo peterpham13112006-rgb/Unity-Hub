@@ -1,0 +1,57 @@
+ISLAND LIFE — LƯỢT ĐẤT ẨM, CỎ VÀ CHI TIẾT NHÂN VẬT
+Thực hiện ngày 30/11/2026 trong Unity Editor 6000.6.7f1 đang mở, URP.
+
+Kết quả thực tế
+- Đổi tham chiếu 54 slot vật liệu ở các tuyến đất đã xác minh và 7 slot đường chính/nền đồng cỏ. Dùng texture đất PBR có sẵn (albedo, normal, roughness, AO) và shader URP viết riêng.
+- Độ ướt tăng khi CoastalAtmosphere báo Mưa, khô dần sau mưa; nền cỏ nhận ít độ bóng hơn đất. Không đổi chu kỳ ngày đêm hoặc xử lý mái che mưa gốc.
+- Tổng 70 vũng nước nhỏ ở nơi nền đủ phẳng, ngoài ngưỡng cửa: viền mềm, phản sáng môi trường, gợn tròn khi mưa. Đây là phản chiếu từ môi trường URP, chưa phải phản chiếu phẳng thời gian thực.
+- Thêm 3.100 cụm cỏ lá cong bằng mesh 3D, có lay gió; nằm cạnh các tuyến đã khảo sát. Seed 301130. Đợt đường chính được chia thành 31 cụm mesh để culling theo vùng.
+- Blender tạo ExplorerMaleDetailed, VillagerFemaleDetailed từ mesh procedural hiện có: chia mịn nhẹ, thêm bàn tay/ngón tay, túi, khuy áo, dây giày/đế giày, chi tiết trang phục và ba lô.
+- Thay phần hiển thị của 105 avatar (100 cư dân, người chơi và 4 nhân vật chức năng). Giữ bộ 17 xương, Animator Controller gốc, clip Idle/Walk/Run/Jump/Swim và liên kết Player/NavMeshAgent gốc.
+- Vật liệu trang phục có vải dệt, kẻ ô hoặc canvas, da và sáu nhóm màu. Giữ model nam/nữ và biến thể mũ hiện có; không biến tất cả NPC thành một nhân vật.
+- 105 nhóm LOD: mesh gần khoảng 11–12 nghìn đỉnh; thân xa khoảng 2,5 nghìn đỉnh. Avatar cũ được giữ ở trạng thái inactive trong Scene để đối chiếu.
+- Không thêm collider; không sửa TerrainData, mesh/collider nền gốc, NavMesh, vị trí công trình, lâu đài, script AI, nhiệm vụ hoặc các phím G/M/Tab và UI Liquid Glass.
+
+Phạm vi và giới hạn cần hiểu đúng
+- Đây là cải thiện chi tiết trên phong cách/model hiện tại, CHƯA phải mức nhân vật chân thực của ảnh tham chiếu. Chưa có bộ mesh khuôn mặt/cơ thể, texture da và quần áo chất lượng tương đương ảnh đó. Đã hỏi người dùng về FBX/GLB phù hợp, chưa nhận thêm tệp trong lượt này.
+- Chưa sửa toàn bộ kiến trúc nhà, ánh sáng hoặc cây lớn theo ảnh. Không tuyên bố tái tạo ảnh mẫu hay đạt tỷ lệ giống hình cụ thể.
+- Chưa đo FPS, chưa kiểm tra trên máy khác hoặc build phát hành. Mesh mới có thêm chi phí; LOD và mesh gộp giúp giới hạn chi tiết khi ở xa.
+- Kiểm tra biến dạng tự động là kiểm tra giới hạn bounds và xương có chuyển động, không thay thế duyệt thẩm mỹ từng khung hình chạy/nhảy.
+
+Kiểm tra đã chạy
+- Khảo sát đầu lượt: 100 cư dân, 126 cửa, missing script=0.
+- Bài Play cuối lúc 22:48:02: Passed=True, RuntimeErrors=0. Xương Thigh_L khi chạy thay đổi 38,9 độ so với Idle ở cả nam và nữ.
+- Bake mesh người chơi ở Idle, Walk, Run, Jump, Swim: không vượt giới hạn biến dạng; đủ bones/material/LOD cho 105 avatar hoạt động.
+- Thời tiết mưa: Rain=1, wetness=1, shader global=1.
+- Bài nhiệm vụ gốc lúc 22:45:52: 9/9, runtime errors/navigation warnings=0, 119 coastal agents. Kiểm tra New Game, giao hàng/lưu-nạp, hoàng hôn, cập bến, tổng kết, ngày hai, câu cá/rương/khám phá. Bài này dịch chuyển người chơi và gọi tương tác bằng công cụ, chưa đi bộ thủ công qua mọi đoạn đường.
+- EditorBuildSettings có hash đúng như trước bài regression. Không đổi package hoặc render pipeline.
+- Các lỗi công cụ lúc chuẩn bị (API GetInstanceID cũ, yêu cầu Build trước khi nạp code, file request bị khóa) đã được sửa; lượt Play cuối không tái hiện. Log dịch vụ Unity có lỗi mạng/tài khoản ngoài gameplay, không dọn toàn bộ Console người dùng.
+- Profile QA riêng .survival-visual-qa và .qa, không ghi đè tiến độ chơi chính.
+
+Ảnh và dữ liệu kiểm chứng
+- after-gameplay.png: Game View sau nâng cấp.
+- after-rain.png: Game View lúc mưa, có vũng nước/gợn.
+- hero-detail.png: ảnh camera cận tạm trong Play để kiểm tra mesh, không phải camera gameplay mới.
+- Play.txt, Build.txt, Survey.json; bài nhiệm vụ tại SketchfabReports/FirstDay/FinalPlayLast.txt.
+
+Cách tự kiểm tra
+1. IslandLifeFinal đang mở; bấm Play rồi Trò chơi mới hoặc Tiếp tục.
+2. Bấm G đến góc thứ ba; nhìn trang phục từ trước/sau, đi/chạy và nhảy. Kiểm tra tay chân và mũ khi đổi lại ba góc nhìn.
+3. Từ bảng tuyển người/chợ cảng đi quanh ngã đường đất, qua Vọng Triều rồi sang các ngõ làng. Nhìn mặt đường ở tầm mắt và mép cỏ. Thử cửa gần đường để kiểm tra phần thêm không chặn lối.
+4. Khi HUD báo Mưa, nhìn vũng nhỏ trên đường: có gợn, đất tối/ẩm hơn; khi trời quang độ ướt giảm dần. Chưa tăng tốc ngày đêm riêng cho người dùng.
+5. Gặp trưởng làng và người bán cá; kiểm tra NPC còn đi làm, nhiệm vụ và bản đồ tương tác còn hoạt động.
+
+File/tài nguyên
+- File hiện có đổi: Assets/Scenes/IslandLifeFinal.unity.
+- Tài nguyên mới: Assets/IslandLifeFinal/SurvivalVisual (Models, Textures, Materials, Meshes, Prefabs, ba shader và SOURCES_AND_LICENSES.txt).
+- Component mới: Assets/Scripts/Environment/SurvivalWetness.cs.
+- Công cụ Editor mới: IslandSurvivalVisualPass.cs, IslandSurvivalVisualBuild.cs, IslandSurvivalStreets.cs, SurvivalVisualQA.cs trong Assets/Editor.
+- Blender source và script: SketchfabReports/SurvivalVisual/SurvivalProduction.blend, BuildAssets.py.
+- Model/material/script gameplay gốc không bị ghi đè. Texture đất CC0 tái sử dụng từ Poly Haven; vải/da/cỏ tạo cục bộ. Không dùng dịch vụ AI tạo model trả phí.
+- Blender MCP không kết nối được (localhost:9876, add-on báo không khớp protocol); dùng Blender 5.3 đã cài qua dòng lệnh, không tự sửa cài đặt add-on.
+
+Mốc quay lại
+D:/SQL/DUANLON/IslandSurvival3D/Backups/SurvivalVisual-before-20261130_222839
+Có IslandLifeFinal.unity và .meta trước thay đổi. Để hoàn tác toàn lượt: dừng Play, đóng Scene đang mở rồi phục hồi hai file đó vào Assets/Scenes và mở lại Scene. Tài nguyên mới có thể giữ lại không dùng; không cần đụng tới nguồn FBX cũ, nhiệm vụ hoặc NPC. Nên sao lưu Scene hiện tại trước khi phục hồi nếu người dùng đã sửa tiếp.
+
+Chưa ghi PROGRESS.md; chờ xác nhận đạt hoặc phản hồi sửa trong phạm vi này.

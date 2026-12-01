@@ -1,0 +1,54 @@
+ISLAND LIFE — GIAO DIỆN KÍNH LỎNG VÀ BẢN ĐỒ TƯƠNG TÁC
+Ngày kiểm tra: 30/11/2026. Unity 6000.6.7f1, URP; dùng phiên Editor hiện tại.
+
+Đã thực hiện
+- Menu tạm dừng ở giữa: nền kính làm mờ cảnh thật, bo góc, viền sáng, bốn nút dạng viên thuốc, tiêu đề trắng căn giữa theo ảnh tham chiếu.
+- Giữ chức năng tiếp tục, lưu tiến độ, cài đặt độ nhạy và về menu chính. Có thông báo lưu thành công trong menu.
+- Đồng bộ banner chế độ, bảng nhiệm vụ và viền minimap bạc; giữ tông tối xanh của nhiệm vụ.
+- Bấm minimap mở bản đồ lớn dùng texture/tọa độ minimap hiện có, không thêm camera bản đồ.
+- Bốn lớp hiển thị: địa điểm, cư dân, bến thuyền, nhiệm vụ. Có zoom, dịch bản đồ, về vị trí người chơi, xem toàn đảo, chọn/xóa mốc và khoảng cách thẳng.
+- Điểm đến nhanh: nhiệm vụ hiện tại, năm bến và nhà Vọng Triều. Chỉ đặt mốc và căn bản đồ, không dịch chuyển nhân vật.
+- Một ảnh nền blur dùng chung ở 1/3 độ phân giải; không dùng dịch vụ trả phí.
+
+Cách thử trong Editor
+1. Scene Assets/Scenes/IslandLifeFinal.unity đang mở. Bấm nút Play ở thanh trên, chọn trò chơi mới hoặc tiếp tục.
+2. Bấm Esc: xem bảng kính, thử Lưu tiến độ và Cài đặt; Lưu và quay lại trở về bảng tạm dừng.
+3. Trong menu tạm dừng, bấm minimap tròn góc phải trên. Khi đang chơi có thể giữ Alt để hiện chuột rồi bấm minimap, hoặc bấm Tab.
+4. Trong bản đồ: bật/tắt bốn lớp, bấm các điểm đến nhanh, bấm một vị trí để đặt mốc; cuộn để zoom, kéo chuột phải để dịch. Thử Về vị trí của tôi, Xem toàn đảo và Xóa điểm đánh dấu.
+5. Esc/Tab hoặc nút × đóng bản đồ, trả đúng trạng thái trước khi mở. Mốc còn hiển thị trên minimap trong phiên chơi hiện tại. Phím M vẫn là Vọng Triều, G vẫn đổi góc nhìn.
+
+Kiểm tra đã chạy
+- Biên dịch và Play trên Editor hiện tại; bài UI cuối: Passed=True, RuntimeErrors=0 (Play.txt).
+- Ảnh thật trong Play: pause.png, settings.png, world-map.png.
+- Bấm chuột trực tiếp: mở Esc, nút lưu, mở/đóng cài đặt, mở minimap, chọn Đảo Rừng thấy mốc/khoảng cách cập nhật, Esc trở về Pause.
+- API kiểm tra: mở/đóng map từ Playing và Paused giữ đúng timescale/cursor; bật lọc, zoom, tọa độ hai chiều, đặt/xóa mốc; đủ 100 NPC, 126 cửa và 5 bến.
+- Kiểm tra nhiệm vụ gốc lúc 22:13:43: 9/9, Runtime errors and navigation warnings=0, 119 coastal agents. Chi tiết ở SketchfabReports/FirstDay/FinalPlayLast.txt. Bài này gọi tương tác và di chuyển nhân vật bằng công cụ, không thay thế đi bộ thử va chạm.
+- Test UI dùng khóa lưu riêng .liquid-ui-qa, bài nhiệm vụ dùng .qa; không ghi đè tiến độ người chơi.
+- Scene SHA256 không đổi: 19CF3EC511B772A9075D44D46A9E9ED7D3C3A69A86ABEE4430C741EF367B2975.
+- EditorBuildSettings phục hồi đúng hash trước regression. Kết thúc ở Edit Mode, Scene Dirty=False.
+
+Chưa kiểm tra
+- Chưa đo FPS hoặc xuất bản build; chưa thử trên điện thoại.
+- Chưa bấm Thoát ứng dụng để tránh đóng Editor người dùng.
+- Mốc bản đồ chỉ tồn tại trong phiên chơi, chưa lưu xuyên phiên; khoảng cách là đường thẳng, chưa có tìm đường tự động.
+- Log có lỗi kết nối dịch vụ thống kê Unity (config.uca.cloud.unity3d.com); không phải lỗi gameplay. Các cảnh báo API cũ ngoài phạm vi chưa dọn.
+
+File đã đổi
+Assets/Scripts/Environment/FirstDay.FinalRoute.cs
+Assets/Scripts/Environment/IslandPlayModes.cs
+Assets/Scripts/Player/IssumFirstPersonView.cs
+Assets/Scripts/UI/IssumMinimap.cs
+Assets/Scripts/UI/QuestLiquidGlass.cs
+
+File mới, kèm .meta do Unity tạo
+Assets/Scripts/Environment/FirstDay.LiquidMenu.cs
+Assets/Scripts/UI/IslandLiquidChrome.cs
+Assets/Scripts/UI/IslandWorldMap.cs
+Assets/Resources/IslandLifeUI/IslandMenuGlass.shader
+Assets/Editor/LiquidUIEditorBridge.cs
+Assets/Editor/LiquidUIReview.cs
+
+Mốc phục hồi
+Backups/LiquidGlassUI-before-20261130_214906 chứa năm script gốc và Scene cùng .meta.
+Khi cần hoàn tác: dừng Play; phục hồi năm script từ mốc; gỡ các file mới nêu trên cùng .meta. Không cần phục hồi Scene vì dữ liệu Scene không đổi trong lượt này.
+Chưa ghi PROGRESS.md; chờ người dùng xác nhận đạt.

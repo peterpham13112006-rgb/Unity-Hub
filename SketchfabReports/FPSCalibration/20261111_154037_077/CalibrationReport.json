@@ -1,0 +1,53 @@
+{
+    "actualUnityInspection": true,
+    "applied": false,
+    "calibrationPassed": false,
+    "overallGameplayStatus": "Play/input and full route validation are separate; no overall PASS is claimed by calibration.",
+    "scene": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "referenceMesh": "",
+    "referenceExclusions": "",
+    "navAsset": "",
+    "error": "System.IO.InvalidDataException: Measured body height did not converge to the NPC reference.\r\n  at FloatingIslandDefense.EditorTools.IssumCalibrationTools.Apply (UnityEngine.SceneManagement.Scene scene, UnityEngine.GameObject map) [0x00450] in D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\Editor\\SketchfabIslandTools\\IssumCalibrationTools.cs:138 \r\n  at FloatingIslandDefense.EditorTools.IssumCalibrationTools.RepairExisting () [0x000c1] in D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\Editor\\SketchfabIslandTools\\IssumCalibrationTools.cs:212 ",
+    "npcBodyHeight": 0.0,
+    "npcWholeMeshHeight": 0.0,
+    "playerBodyBefore": 0.0,
+    "playerBodyAfter": 0.0,
+    "visualFactorBefore": 0.0,
+    "visualFactorAfter": 0.0,
+    "rootScaleBefore": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "rootScaleAfter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "capsuleCenterBefore": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "capsuleCenterAfter": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "eyeLocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "capsuleHeightBefore": 0.0,
+    "capsuleHeightAfter": 0.0,
+    "capsuleRadiusBefore": 0.0,
+    "capsuleRadiusAfter": 0.0,
+    "walkBefore": 0.0,
+    "walkAfter": 0.0,
+    "runAfter": 0.0,
+    "gravityAfter": 0.0,
+    "jumpAfter": 0.0,
+    "interactionAfter": 0.0,
+    "notes": []
+}

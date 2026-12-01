@@ -1,0 +1,34 @@
+{
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "Keys": {
+    "V": "Đơn gốm",
+    "G": "Góc nhìn",
+    "F": "Đèn và giường"
+  },
+  "Clock": {
+    "SleepWake": "06:05",
+    "Dark": "19:00",
+    "DayRealSeconds": 480,
+    "Warn": "16:00",
+    "Threat": "20:30"
+  },
+  "Safety": "Vọng Triều, đèn làng đang bật và 4 cột đèn thắp tay",
+  "Health": {
+    "Soup": 28,
+    "WakePercent": 52,
+    "PerRecruit": 12,
+    "MinimumLossWithCoins": 1,
+    "Base": 100,
+    "CoinLossPercent": 15,
+    "WolfFirstHit": 8
+  },
+  "Scope": "Một loài sói, ngày đêm, đèn, ngủ, phòng trú, huy hiệu 1 và 7 đêm",
+  "Pending": [
+    "Lợn rừng và dơi chủ động về đêm",
+    "Săn và vật phẩm thú rơi",
+    "Nâng cấp nhà và bữa ăn ở cối xay"
+  ],
+  "Verification": "Play Mode tự động với mốc giờ, một sói thật chạy NavMesh, vòng an toàn, hồi máu và tải Scene; test knockout và 7 đêm mô phỏng; hồi quy camera, Ngày Một, Kho Sao và bơi/thuyền",
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\Nightwatch-before-20261122_231321",
+  "Rollback": "Đóng Unity. Đưa Nightwatch và hai script mới cùng meta ra ngoài Assets. Khôi phục Scene và bốn script đã sao lưu."
+}

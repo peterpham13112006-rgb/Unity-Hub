@@ -1,0 +1,59 @@
+ISLAND LIFE — BẦU TRỜI, THÔNG VÀ ĐỘNG VẬT — 30/11/2026
+
+KẾT QUẢ ĐÃ LƯU TRONG SCENE THẬT
+Scene: Assets/Scenes/IslandLifeFinal.unity; Unity 6000.6.7f1, URP 17.6.0, PC_RPAsset.
+Đã chia hai agent phụ trách cây thông và động vật; root phụ trách trời/ánh sáng, sao lưu, tích hợp và kiểm tra chung. Không chạy nhiều Unity Editor đồng thời, không tạo project/scene demo.
+
+1. THÔNG CŨ TRONG ẢNH: 31/31 ĐÃ THAY
+Tìm đủ 31 renderer mff_tree_pine_* đang hoạt động. Dùng ba mẫu spruce có thật từ Assets/low-poly-nature-pack-1000-game-assets/source/Nature_Library_1087.glb.
+Thân/cành/tán 3D có màu đỉnh, vật liệu URP, bóng đổ, gió ngọn và LOD gần/xa. Tạo prefab, mesh và material riêng trong Assets/IslandLifeFinal/PineRefresh. Không ghi đè thư viện GLB.
+30 cây giữ nguyên transform/collider gốc; chỉ ẩn renderer cũ khi thay an toàn.
+Cây đúng trong ảnh cuối, mff_tree_pine_2.005_0, có CapsuleCollider riêng và sát House_4_AO.002. Đã dời cả nhánh cây và collider cùng delta (-0,132852; +0,006345; +0,149501), tổng khoảng 0,200 đơn vị, rồi thay phần nhìn. Không đổi shape collider hoặc di chuyển nhà.
+Vị trí node: từ (-7,30;5,90;2,76) tới khoảng (-7,44;5,91;2,91). Đã bảo vệ 100 tuyến home/work của NPC và 3.999 điểm đường/nhiệm vụ/bến/cổng, khoảng trống theo bounds collider +0,18. Đo cửa, thân, đất và từng lớp tán của cả hai LOD trước khi chấp nhận.
+Chi tiết: SketchfabReports/SkyWildlifeRefresh/Pines.json, Pines.txt, Pines-ColliderRelocation.txt. Cả 31 renderer cũ vẫn tồn tại để phục hồi, được ẩn thay vì xóa.
+
+2. BẦU TRỜI VÀ ÁNH SÁNG
+Skybox riêng Coastal Living Sky: trời xanh, chân trời sáng, mây trôi nhẹ, mặt trời và sao đêm. Dùng đồng hồ/thời tiết hiện có; không thay tốc độ ngày hoặc luật mưa/đêm.
+Ánh sáng nắng ấm nhẹ, ambient xanh tự nhiên, bóng mềm. Mây cũ, kể cả vật liệu unlit, được nhuộm theo giờ để không phát trắng giữa đêm.
+Tài nguyên mới trong Assets/IslandLifeFinal/LivingIsland; runtime IslandSkyAtmosphere.cs. Không thay pipeline, package hoặc material nguồn của nhà/biển/cây khác.
+Nguồn cũ là Skybox/Procedural. Không tìm thấy Volume đang hoạt động trong khảo sát này; lượt này không thêm Global Volume hay SSAO mới.
+
+3. ĐỘNG VẬT CẢNH QUAN
+Thêm 4 thỏ và 6 cua bằng OBJ có sẵn trong Assets/Art/Characters/Creatures, material URP riêng:
+- Đảo chính: 2 thỏ, 2 cua.
+- Đảo Rừng: 1 thỏ, 1 cua.
+- Đảo Mỏ: 1 cua.
+- Đảo Đồng Cỏ: 1 thỏ, 1 cua.
+- Đảo Bí Ẩn: 1 cua.
+Có di chuyển, nghỉ, nhảy nhẹ của thỏ và chuyển động cua, giới hạn theo tuyến đã đo trên mesh thật. Đây là thú cảnh quan, chưa thêm săn bắt hoặc phần thưởng.
+Giữ 19 thú cũ gồm bò/cừu/hươu; không thay sói, không tăng NPC, không thêm collider/NavMeshAgent/sát thương cho thú mới.
+Runtime IslandScenicAnimal.cs; assets riêng WildlifeRefresh. Đã sửa bộ lọc nhận đúng nền đảo phụ và tính quãng đường/rotation cho bước nhỏ ở FPS cao, không nới điều kiện an toàn.
+
+SAO LƯU VÀ HOÀN TÁC
+Mốc trước toàn bộ lượt: Backups/LivingIsland-before-20261130_105225/IslandLifeFinal.unity và .meta.
+Có mốc phụ trước xử lý cây cuối, đường dẫn trong LastPineCheckpoint.txt.
+Hoàn tác đầy đủ: thoát Play, đóng Scene, chép Scene + .meta từ mốc trước lượt về Assets/Scenes, mở lại. Mốc này giữ các lượt đường chợ, cảng, bờ Đông, Tây Nam và Vọng Triều trước đó.
+Không chỉ xóa/tắt root thông để hoàn tác: renderer gốc đã được ẩn, và cây cuối có thay đổi vị trí nhánh/collider. Cần dùng backup hoặc dữ liệu vị trí/renderer trong Pines.json để phục hồi đồng bộ. Skybox cũng có tham chiếu mới trong RenderSettings và CoastalAtmosphere; phục hồi Scene sẽ hoàn tác các tham chiếu này cùng lúc.
+
+KIỂM TRA ĐÃ CHẠY
+- After-Play.txt cuối: Passed=True, RuntimeErrors=0; 100 NPC, 126 cửa, ba góc nhìn giữ nguyên.
+- Đủ 31 LODGroup thông mới; không thêm collider vào thông hoặc thú.
+- Cả 10 thú có chuyển động sau hơn 6 giây mô phỏng; rejectedMoves=0 trong lượt đo. Giữ đủ 19 thú cũ.
+- Shader/material trong các root mới hợp lệ. Đo sky ngày có kênh xanh cao hơn đỏ; luminance ngày khoảng 0,504, đêm khoảng 0,016 trong phép đo cùng camera.
+- Chụp và xem ảnh ngày trước/sau cùng góc và giờ, đêm, thông cận cảnh, thỏ và cua. after-day-before-paired.png là ảnh đối chiếu trước ngay trong cùng phiên kiểm tra, không phải Scene mới.
+- Regression cuối: 9/9 bước ngày đầu đạt; 119 coastal agents; 0 runtime errors/navigation warnings. Gồm giao hàng, thưởng, lưu/nạp, hoàng hôn, ngày hai, câu cá và khám phá.
+- EditorBuildSettings được sao lưu/phục hồi sau regression, hash trùng trước kiểm tra.
+- Preservation.json: không mất record gốc, không đổi dữ liệu shape collider hoặc NavMeshSettings, không thêm collider. Thay đổi prefab town chỉ gồm 31 m_Enabled của renderer thông và XYZ của đúng một node cây cuối. Các thay đổi cũ khác: skybox, tham chiếu sky của CoastalAtmosphere, shadowStrength của đèn nắng và thêm ba root mới.
+
+CHƯA KIỂM TRA / PHẠM VI CÒN LẠI
+Chưa benchmark FPS bản build hoặc đi bằng bàn phím hết tất cả tuyến. Test NPC/NavMesh và nhiệm vụ tự động không thay cho đi thử thực tế.
+Đây là lượt trời–thông–thú, chưa phải toàn bộ dự án đã hoàn tất nâng cấp. Nhà, NPC, vật liệu đất trống ở các khu khác, cỏ/cây khác và chi tiết công trình sẽ cần các lượt riêng.
+Chưa ghi PROGRESS.md vì chưa nhận xác nhận “đạt”.
+
+CÁCH TỰ KIỂM TRA TRONG EDITOR
+1. Mở Assets/Scenes/IslandLifeFinal.unity.
+2. Tìm “Thông cải thiện” trong Hierarchy; chọn một cây con, chuyển tab Scene và nhấn F để xem hình mới. Cây cuối có tên “Thông cải thiện • mff_tree_pine_2.005_0”.
+3. Bấm Play, vào game; từ chợ đi về chân lâu đài/nhà mái đỏ gần cây vừa chỉ, kiểm tra thân cây, cửa và lối đi. Dùng G đổi các góc nhìn.
+4. Tìm root “Động vật cảnh quan” trong Hierarchy để chọn từng con và xem đảo/vị trí/tuyến. Đi hoặc dùng thuyền hiện có tới đảo tương ứng; quan sát di chuyển rồi đứng gần để kiểm tra không bị kẹt.
+5. Quan sát trời sáng, chiều và đêm theo đồng hồ; kiểm tra mưa, trong nhà, HUD và chức năng đang dùng. Mở Console xem có lỗi mới không.
+6. So sánh ảnh trong thư mục báo cáo, phản hồi “đạt” hoặc “sửa: ...”.

@@ -1,0 +1,43 @@
+ISLAND LIFE — NỀN VÀ VƯỜN TÂY NAM — 29/11/2026
+
+PHẠM VI
+Scene chính: Assets/Scenes/IslandLifeFinal.unity.
+GameObject cha: Island Life • Nền và vườn Tây Nam.
+Khảo sát lưới x=-43..-23,5; z=-37..-18. Chỉ tạo bề mặt tại các điểm đất thật hợp lệ, loại phần biển và vách dốc. Không mở rộng đường bờ ở lượt này.
+Tái sử dụng mesh cỏ EastMeadowGrass và đá WaystoneCluster đã tạo bằng Blender; cây/hoa/bụi lấy từ Assets/Art. Blender MCP không kết nối được trong lượt này; không dùng dịch vụ tạo model hoặc tải texture mới.
+
+THAY ĐỔI
+- Lớp nền đất–cỏ PBR bám mesh gốc, nâng 0,018 m; mép pha alpha theo bờ và ranh giới khu.
+- Một lối đất uốn từ (-24;-24,8) qua (-27;-25), (-29;-23) tới (-31;-21,5), tọa độ X/Z. Giữ mặt va chạm/cao độ gốc.
+- 3 cây, 14 bụi, 750 cụm cỏ nhỏ, 65 cụm hoa, 45 cụm sỏi; chi tiết nhỏ gộp thành 4 mesh.
+- Seed 291129 trong Assets/Editor/IslandSouthwestGround.cs; cửa nhà và tuyến NavMesh home/work của NPC được dùng làm vùng chừa trống.
+- Không thêm collider, không đổi nhà/lâu đài/camera/NPC/nhiệm vụ. Cây mới là trang trí không có va chạm thân.
+- Asset riêng trong Assets/IslandLifeFinal/SouthwestGround; prefab SouthwestGround.prefab.
+- Công cụ Editor mới: IslandSouthwestGround.cs, SouthwestGroundCheck.cs và .meta tương ứng.
+
+SAO LƯU VÀ HOÀN TÁC
+Backups/SouthwestGround-before-20261129_232457 chứa Scene và .meta trước lượt này, giữ cả bờ Đông và Vọng Triều đã có.
+Cách hoàn tác nhanh: thoát Play, chọn GameObject cha nêu trên trong Hierarchy, tắt để so sánh hoặc xóa riêng gốc này rồi lưu Scene.
+Phục hồi đầy đủ: đóng Scene, chép Scene và .meta từ backup về Assets/Scenes rồi mở lại. Không xóa ReferenceGround vì chứa tài nguyên của các lượt trước.
+
+KIỂM TRA ĐÃ CHẠY
+Unity Editor 6000.6.7f1 batch Play Mode trên dự án hiện tại.
+Play.txt: Passed=True, RuntimeErrors=0; 100 NPC, 126 cửa; ba camera chuyển được; shader/material hợp lệ; 0 collider mới.
+295 điểm đo trên lớp nền: chênh cao lớn nhất 0,018 m so với mesh thật.
+NavMesh có đường nối hoàn chỉnh giữa hai đầu tuyến được kiểm tra.
+Preservation.json: không mất record cũ; Transform, collider và NavMeshSettings cũ không đổi; chỉ danh sách Scene roots đổi. Có 28 record mới, 0 collider mới.
+Build.log cuối: không có error CS hoặc Shader error. Các cảnh báo API cũ vẫn giữ nguyên.
+Ảnh before.png và after.png chụp cùng camera, giờ 14:54 trong game; đã xem trực quan hai ảnh.
+
+CHƯA KIỂM TRA
+Chưa giả lập bàn phím đi hết đoạn, chưa benchmark FPS, chưa chạy lại chuỗi nhiệm vụ 9 bước trong lượt này. Không tuyên bố toàn bộ đảo đã đạt hình tham chiếu.
+
+CÁCH XEM TRONG EDITOR
+1. Mở Assets/Scenes/IslandLifeFinal.unity.
+2. Trong ô tìm kiếm Hierarchy nhập “Nền và vườn Tây Nam”, chọn gốc, chuyển tab Scene và nhấn F.
+3. Tắt/bật checkbox active của gốc để so sánh trước/sau; bật lại trước khi lưu.
+4. Bấm Play, tới sân nhà Tây Nam và lối xuống vườn dừa; đi hai chiều, thử cửa nhà và đổi góc nhìn bằng G. Quan sát cây có chạm nhà hoặc che lối không.
+5. Phản hồi “đạt” hoặc “sửa: ...”. Chưa ghi PROGRESS.md vì chưa có xác nhận đạt.
+
+LƯỢT SAU ĐỀ XUẤT
+Khảo sát tiếp khu cảng/hải đăng, giữ mỗi lượt một khu và có ảnh so sánh. Cần xác minh Scene hiện tại trước khi thực hiện tiếp.

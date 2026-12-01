@@ -1,0 +1,3826 @@
+{
+  "entries": [
+    {
+      "index": 0,
+      "meshName": "Plane_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 1,
+      "meshName": "Hide.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 2,
+      "meshName": "Sheep-ver1.017_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 3,
+      "meshName": "Sheep-ver1.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 4,
+      "meshName": "Sheep-ver1.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 5,
+      "meshName": "Sheep-ver1.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 6,
+      "meshName": "Sheep-ver1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 7,
+      "meshName": "Sheep-ver1.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 8,
+      "meshName": "Sheep-ver1.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 9,
+      "meshName": "Sheep-ver1.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 10,
+      "meshName": "Sheep-ver1.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 11,
+      "meshName": "Sheep-ver1.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 12,
+      "meshName": "Sheep-ver1.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 13,
+      "meshName": "Sheep-ver1.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 14,
+      "meshName": "Sheep-ver1.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 15,
+      "meshName": "Sheep-ver1.018_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 16,
+      "meshName": "Sheep-ver1.019_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 17,
+      "meshName": "Sheep-ver1.020_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 18,
+      "meshName": "Sheep-ver1.021_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 19,
+      "meshName": "Golem",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 20,
+      "meshName": "mff_island_large_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 21,
+      "meshName": "mff_island_small_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 22,
+      "meshName": "House_4_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 23,
+      "meshName": "House_3_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 24,
+      "meshName": "House_1_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 25,
+      "meshName": "House_2_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 26,
+      "meshName": "Tower_1_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 27,
+      "meshName": "HouseBase_8_AO.003_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 28,
+      "meshName": "HouseBase_7_AO.003_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 29,
+      "meshName": "HouseBase_7_AO.004_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 30,
+      "meshName": "Tower_2_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 31,
+      "meshName": "Tower_2_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 32,
+      "meshName": "House_2_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 33,
+      "meshName": "House_4_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 34,
+      "meshName": "House_3_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 35,
+      "meshName": "Shed_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 36,
+      "meshName": "Mill-wind.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 37,
+      "meshName": "HouseBase_8_AO.004_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 38,
+      "meshName": "Fencing_Wood_Clean_3_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 39,
+      "meshName": "Fencing_Wood_Clean_3_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 40,
+      "meshName": "Fencing_Wood_Green_2_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 41,
+      "meshName": "Fencing_Wood_Green_2_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 42,
+      "meshName": "Fencing_Wood_Green_2_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 43,
+      "meshName": "Fencing_Wood_Green_2_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 44,
+      "meshName": "Fencing_Wood_Green_2_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 45,
+      "meshName": "Fencing_Wood_Green_2_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 46,
+      "meshName": "Fencing_Wood_Green_2_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 47,
+      "meshName": "Fencing_Wood_Green_2_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 48,
+      "meshName": "Fencing_Wood_Green_2_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 49,
+      "meshName": "Fencing_Wood_Green_2_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 50,
+      "meshName": "Fencing_Wood_Clean_8_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 51,
+      "meshName": "Fencing_Wood_Clean_5_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 52,
+      "meshName": "Shed_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 53,
+      "meshName": "House_1_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 54,
+      "meshName": "mff_stone_path_0.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 55,
+      "meshName": "mff_stone_path_1.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 56,
+      "meshName": "mff_stone_path_0.002_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 57,
+      "meshName": "mff_stone_path_1.002_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 58,
+      "meshName": "Paving_1_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 59,
+      "meshName": "Paving_3_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 60,
+      "meshName": "Paving_4_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 61,
+      "meshName": "Paving_4_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 62,
+      "meshName": "Paving_1_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 63,
+      "meshName": "Paving_1_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 64,
+      "meshName": "Paving_1_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 65,
+      "meshName": "Paving_3_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 66,
+      "meshName": "Paving_1_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 67,
+      "meshName": "mff_stone_path_1.003_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 68,
+      "meshName": "Paving_4_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 69,
+      "meshName": "Paving_4_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 70,
+      "meshName": "Paving_1_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 71,
+      "meshName": "Paving_4_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 72,
+      "meshName": "Cylinder.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 73,
+      "meshName": "Cylinder.000_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 74,
+      "meshName": "mff_tree_pine_2.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 75,
+      "meshName": "mff_tree_pine_2.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 76,
+      "meshName": "mff_tree_pine_2.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 77,
+      "meshName": "mff_tree_pine_0.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 78,
+      "meshName": "mff_tree_pine_1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 79,
+      "meshName": "mff_tree_pine_1.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 80,
+      "meshName": "mff_tree_maple.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 81,
+      "meshName": "mff_tree_maple.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 82,
+      "meshName": "mff_tree_maple.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 83,
+      "meshName": "mff_tree_maple.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 84,
+      "meshName": "mff_tree_pine_0.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 85,
+      "meshName": "mff_tree_pine_1.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 86,
+      "meshName": "mff_tree_pine_1.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 87,
+      "meshName": "mff_tree_pine_0.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 88,
+      "meshName": "mff_tree_pine_2.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 89,
+      "meshName": "Sheep-ver1.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 90,
+      "meshName": "Sheep-ver1.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 91,
+      "meshName": "Sheep-ver1.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 92,
+      "meshName": "Sheep-ver1.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 93,
+      "meshName": "TreeTrunk.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 94,
+      "meshName": "TreeTrunk.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 95,
+      "meshName": "Stones_1_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 96,
+      "meshName": "Stones_1_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 97,
+      "meshName": "mff_stone_mossy_0.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 98,
+      "meshName": "mff_stone_mossy_0.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 99,
+      "meshName": "Stones_4_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 100,
+      "meshName": "Stones_4_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 101,
+      "meshName": "Stones_4_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 102,
+      "meshName": "Stones_3_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 103,
+      "meshName": "Stones_3_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 104,
+      "meshName": "Stones_1_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 105,
+      "meshName": "Stones_1_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 106,
+      "meshName": "Stones_1_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 107,
+      "meshName": "Stones_4_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 108,
+      "meshName": "Cube.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 109,
+      "meshName": "Paving_3_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 110,
+      "meshName": "Paving_1_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 111,
+      "meshName": "Stones_1_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 112,
+      "meshName": "Stones_4_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 113,
+      "meshName": "Stones_4_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 114,
+      "meshName": "Stones_1_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 115,
+      "meshName": "Stones_3_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 116,
+      "meshName": "mff_stone_mossy_0.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 117,
+      "meshName": "Stones_1_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 118,
+      "meshName": "mff_stone_0.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 119,
+      "meshName": "mff_stone_0.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 120,
+      "meshName": "Stones_4_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 121,
+      "meshName": "mff_tree_pine_2.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 122,
+      "meshName": "mff_tree_pine_1.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 123,
+      "meshName": "tree9.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 124,
+      "meshName": "tree9.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 125,
+      "meshName": "tree9.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 126,
+      "meshName": "mff_tree_pine_0.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 127,
+      "meshName": "Stones_4_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 128,
+      "meshName": "mff_stone_0.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 129,
+      "meshName": "mff_stone_0.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 130,
+      "meshName": "mff_stone_0.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 131,
+      "meshName": "mff_stone_0.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 132,
+      "meshName": "mff_stone_0.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 133,
+      "meshName": "Rock_1_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 134,
+      "meshName": "Stones_4_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 135,
+      "meshName": "mff_stone_0.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 136,
+      "meshName": "mff_stone_mossy_0.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 137,
+      "meshName": "mff_stone_0.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 138,
+      "meshName": "Stones_1_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 139,
+      "meshName": "Stones_3_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 140,
+      "meshName": "Stones_3_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 141,
+      "meshName": "mff_stone_0.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 142,
+      "meshName": "mff_stone_0.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 143,
+      "meshName": "mff_stone_0.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 144,
+      "meshName": "mff_stone_0.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 145,
+      "meshName": "mff_tree_pine_1.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 146,
+      "meshName": "TreeTrunk.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 147,
+      "meshName": "TreeTrunk.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 148,
+      "meshName": "Deer-ver3.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 149,
+      "meshName": "Keel.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 150,
+      "meshName": "VikingShipObjects.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 151,
+      "meshName": "VikingShipObjects.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 152,
+      "meshName": "VikingShipObjects.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 153,
+      "meshName": "VikingShipObjects.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 154,
+      "meshName": "VikingShipObjects.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 155,
+      "meshName": "VikingShipObjects.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 156,
+      "meshName": "VikingShipObjects.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 157,
+      "meshName": "VikingShipObjects.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 158,
+      "meshName": "VikingShipObjects.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 159,
+      "meshName": "VikingShipObjects.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 160,
+      "meshName": "VikingShipObjects.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 161,
+      "meshName": "VikingShipObjects.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 162,
+      "meshName": "mff_stone_0.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 163,
+      "meshName": "mff_stone_0.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 164,
+      "meshName": "VikingShipObjects.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 165,
+      "meshName": "VikingShipObjects.017_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 166,
+      "meshName": "VikingShipObjects.018_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 167,
+      "meshName": "VikingShipObjects.019_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 168,
+      "meshName": "VikingShipObjects.020_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 169,
+      "meshName": "Stones_1_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 170,
+      "meshName": "Stones_1_AO.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 171,
+      "meshName": "Stones_1_AO.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 172,
+      "meshName": "VikingShipObjects.021_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 173,
+      "meshName": "VikingShipObjects.022_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 174,
+      "meshName": "VikingShipObjects.023_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 175,
+      "meshName": "mff_stone_0.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 176,
+      "meshName": "Stones_3_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 177,
+      "meshName": "VikingShipObjects.024_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 178,
+      "meshName": "VikingShipObjects.025_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 179,
+      "meshName": "Stones_3_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 180,
+      "meshName": "mff_stone_mossy_0.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 181,
+      "meshName": "mff_stone_mossy_0.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 182,
+      "meshName": "mff_stone_mossy_0.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 183,
+      "meshName": "mff_tree_maple.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 184,
+      "meshName": "tree9.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 185,
+      "meshName": "mff_tree_pine_2.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 186,
+      "meshName": "Stones_4_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 187,
+      "meshName": "mff_stone_0.017_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 188,
+      "meshName": "mff_stone_0.018_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 189,
+      "meshName": "mff_stone_0.019_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 190,
+      "meshName": "mff_stone_0.020_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 191,
+      "meshName": "Stones_4_AO.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 192,
+      "meshName": "mff_stone_0.021_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 193,
+      "meshName": "mff_stone_0.022_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 194,
+      "meshName": "mff_stone_0.023_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 195,
+      "meshName": "Stones_4_AO.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 196,
+      "meshName": "mff_stone_0.024_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 197,
+      "meshName": "Stones_3_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 198,
+      "meshName": "Stones_3_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 199,
+      "meshName": "mff_stone_0.025_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 200,
+      "meshName": "mff_stone_0.026_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 201,
+      "meshName": "mff_stone_0.027_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 202,
+      "meshName": "mff_stone_0.028_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 203,
+      "meshName": "Stones_1_AO.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 204,
+      "meshName": "Stones_3_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 205,
+      "meshName": "mff_stone_0.029_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 206,
+      "meshName": "Stone_Circle.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 207,
+      "meshName": "HouseBase_7_AO.019_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 208,
+      "meshName": "Well_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 209,
+      "meshName": "Stones_3_AO.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 210,
+      "meshName": "mff_stone_0.030_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 211,
+      "meshName": "mff_stone_0.031_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 212,
+      "meshName": "mff_stone_0.032_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 213,
+      "meshName": "Tower_3_AO.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 214,
+      "meshName": "VikingShipObjects.026_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 215,
+      "meshName": "VikingShipObjects.027_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 216,
+      "meshName": "Stones_4_AO.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 217,
+      "meshName": "Stones_1_AO.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 218,
+      "meshName": "Stones_4_AO.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 219,
+      "meshName": "Castle-stairs.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 220,
+      "meshName": "Castle-tower-middle-large.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 221,
+      "meshName": "Castle-tower-top-ver1.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 222,
+      "meshName": "HouseBase_3_AO.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 223,
+      "meshName": "Castle-tower-small-ver2.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 224,
+      "meshName": "Castle-tower-small-ver2.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 225,
+      "meshName": "Castle-tower-small-ver2.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 226,
+      "meshName": "Castle-tower-small-ver2.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 227,
+      "meshName": "castle-wall-top-half.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 228,
+      "meshName": "castle-wall-top-half.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 229,
+      "meshName": "castle-wall-top-half.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 230,
+      "meshName": "castle-wall-top-half.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 231,
+      "meshName": "castle-wall-roof.001_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 232,
+      "meshName": "Castle-gate-closed.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 233,
+      "meshName": "castle-wall-roof.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 234,
+      "meshName": "window-stone.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 235,
+      "meshName": "window-stone.001_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 236,
+      "meshName": "window-stone.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 237,
+      "meshName": "window-stone.002_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 238,
+      "meshName": "Castle-window-ver3.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 239,
+      "meshName": "Castle-window-ver3.001_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 240,
+      "meshName": "Castle-window-ver3.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 241,
+      "meshName": "Castle-window-ver3.002_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 242,
+      "meshName": "Castle-window-ver3.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 243,
+      "meshName": "Castle-window-ver3.003_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 244,
+      "meshName": "Castle-window-ver3.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 245,
+      "meshName": "Castle-window-ver3.004_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 246,
+      "meshName": "Castle-window-ver3.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 247,
+      "meshName": "Castle-window-ver3.005_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 248,
+      "meshName": "Castle-window-ver3.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 249,
+      "meshName": "Castle-window-ver3.006_1",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 250,
+      "meshName": "Paving_3_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 251,
+      "meshName": "Stones_1_AO.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 252,
+      "meshName": "Stones_1_AO.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 253,
+      "meshName": "mff_stone_0.033_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 254,
+      "meshName": "Stones_3_AO.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 255,
+      "meshName": "Stones_3_AO.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 256,
+      "meshName": "Stones_1_AO.017_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 257,
+      "meshName": "window-stone.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 258,
+      "meshName": "window-stone.003_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 259,
+      "meshName": "window-stone.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 260,
+      "meshName": "window-stone.004_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 261,
+      "meshName": "window-stone.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 262,
+      "meshName": "window-stone.005_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 263,
+      "meshName": "window-stone.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 264,
+      "meshName": "window-stone.006_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 265,
+      "meshName": "Stones_4_AO.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 266,
+      "meshName": "VikingShipObjects.028_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 267,
+      "meshName": "Castle-wall.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 268,
+      "meshName": "Castle-wall.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 269,
+      "meshName": "Castle-wall.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 270,
+      "meshName": "Castle-wall.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 271,
+      "meshName": "Castle-wall.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 272,
+      "meshName": "Castle-wall.009_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 273,
+      "meshName": "Castle-wall.010_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 274,
+      "meshName": "Castle-wall.011_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 275,
+      "meshName": "Castle-wall.012_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 276,
+      "meshName": "Castle-wall.013_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 277,
+      "meshName": "Castle-wall.014_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 278,
+      "meshName": "Castle-wall.015_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 279,
+      "meshName": "Castle-wall.016_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 280,
+      "meshName": "Castle-wall.017_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 281,
+      "meshName": "Castle-wall.018_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 282,
+      "meshName": "Castle-wall.019_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 283,
+      "meshName": "Castle-wall.020_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 284,
+      "meshName": "Castle-wall.021_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 285,
+      "meshName": "Castle-wall.022_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 286,
+      "meshName": "Castle-wall.023_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 287,
+      "meshName": "Castle-wall.024_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 288,
+      "meshName": "mff_stone_0.034_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 289,
+      "meshName": "Castle-tower-top-ver1.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 290,
+      "meshName": "Castle-tower-middle-large.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 291,
+      "meshName": "Castle-tower-middle-large.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 292,
+      "meshName": "Castle-tower-top-ver1.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 293,
+      "meshName": "Castle-tower-top-ver1.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 294,
+      "meshName": "Castle-tower-middle-large.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 295,
+      "meshName": "Castle-tower-middle-large.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 296,
+      "meshName": "Castle-tower-top-ver1.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 297,
+      "meshName": "Castle-tower-top-ver1.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 298,
+      "meshName": "Castle-tower-middle-large.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 299,
+      "meshName": "Castle-tower-middle-large.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 300,
+      "meshName": "Castle-tower-top-ver1.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 301,
+      "meshName": "Castle-tower-top-ver1.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 302,
+      "meshName": "Castle-tower-middle-large.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 303,
+      "meshName": "Castle-tower-top-ver1.009_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 304,
+      "meshName": "Castle-tower-middle-large.009_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 305,
+      "meshName": "castle-wall-top-half.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 306,
+      "meshName": "Castle-gate.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 307,
+      "meshName": "Castle-lattice-small.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 308,
+      "meshName": "Castle-gate-closed.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 309,
+      "meshName": "Castle-stairs.002_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 310,
+      "meshName": "Castle-gate-closed.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 311,
+      "meshName": "Castle-gate-closed.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 312,
+      "meshName": "Castle-stairs.003_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 313,
+      "meshName": "Shelter-half.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 314,
+      "meshName": "Shelter-half.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 315,
+      "meshName": "Shelter-half.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 316,
+      "meshName": "Cube.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 317,
+      "meshName": "House_1_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 318,
+      "meshName": "House_2_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 319,
+      "meshName": "House_4_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 320,
+      "meshName": "House_2_AO.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 321,
+      "meshName": "Tower_3_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 322,
+      "meshName": "House_3_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 323,
+      "meshName": "House_4_AO.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 324,
+      "meshName": "House_2_AO.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 325,
+      "meshName": "House_1_AO.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 326,
+      "meshName": "House_1_AO.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 327,
+      "meshName": "House_2_AO.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 328,
+      "meshName": "House_1_AO.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 329,
+      "meshName": "House_2_AO.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 330,
+      "meshName": "House_1_AO.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 331,
+      "meshName": "House_2_AO.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 332,
+      "meshName": "House_4_AO.005_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 333,
+      "meshName": "House_1_AO.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 334,
+      "meshName": "House_1_AO.009_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 335,
+      "meshName": "Tower_3_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 336,
+      "meshName": "House_4_AO.006_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 337,
+      "meshName": "Well_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 338,
+      "meshName": "HouseBase_7_AO.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 339,
+      "meshName": "Stone_Circle.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 340,
+      "meshName": "WodenSet_1_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 341,
+      "meshName": "HouseBase_5_AO.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 342,
+      "meshName": "Bridge-wooden-dark.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 343,
+      "meshName": "Stones_3_AO.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 344,
+      "meshName": "mff_stone_0.035_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 345,
+      "meshName": "Stones_4_AO.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 346,
+      "meshName": "mff_tree_pine_2.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 347,
+      "meshName": "mff_tree_pine_2.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 348,
+      "meshName": "Castle-bridge.001_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 349,
+      "meshName": "Castle-wall.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 350,
+      "meshName": "Castle-bridge.003_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 351,
+      "meshName": "Castle-wall.025_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 352,
+      "meshName": "mff_stone_0.036_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 353,
+      "meshName": "mff_stone_0.037_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 354,
+      "meshName": "Tower_1_AO.002_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 355,
+      "meshName": "Tower_2_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 356,
+      "meshName": "mff_tree_pine_0.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 357,
+      "meshName": "mff_tree_pine_0.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 358,
+      "meshName": "mff_tree_maple.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 359,
+      "meshName": "Shelter-half.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 360,
+      "meshName": "Shelter-half.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 361,
+      "meshName": "Tower_1_AO.003_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 362,
+      "meshName": "Shelter.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 363,
+      "meshName": "Shelter.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 364,
+      "meshName": "Fencing_Wood_Clean_3_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 365,
+      "meshName": "Fencing_Wood_Clean_3_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 366,
+      "meshName": "Fencing_Wood_Clean_3_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 367,
+      "meshName": "Fencing_Wood_Clean_3_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 368,
+      "meshName": "Fencing_Wood_Clean_3_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 369,
+      "meshName": "Fencing_Wood_Clean_3_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 370,
+      "meshName": "Fencing_Wood_Clean_3_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 371,
+      "meshName": "Fencing_Wood_Clean_3_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 372,
+      "meshName": "Fencing_Wood_Clean_3_AO.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 373,
+      "meshName": "Fencing_Wood_Clean_3_AO.012_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 374,
+      "meshName": "Fencing_Wood_Clean_3_AO.013_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 375,
+      "meshName": "Fencing_Wood_Clean_3_AO.014_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 376,
+      "meshName": "Fencing_Wood_Clean_3_AO.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 377,
+      "meshName": "Fencing_Wood_Clean_3_AO.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 378,
+      "meshName": "Fencing_Wood_Clean_3_AO.017_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 379,
+      "meshName": "Paving_4_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 380,
+      "meshName": "Fencing_Wood_Clean_3_AO.019_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 381,
+      "meshName": "Fencing_Wood_Clean_3_AO.020_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 382,
+      "meshName": "Fencing_Wood_Clean_3_AO.021_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 383,
+      "meshName": "Fencing_Wood_Clean_3_AO.022_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 384,
+      "meshName": "Fencing_Wood_Clean_3_AO.023_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 385,
+      "meshName": "Fencing_Wood_Clean_3_AO.024_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 386,
+      "meshName": "Fencing_Wood_Clean_3_AO.025_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 387,
+      "meshName": "Fencing_Wood_Clean_3_AO.026_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 388,
+      "meshName": "Fencing_Wood_Clean_3_AO.027_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 389,
+      "meshName": "Fencing_Wood_Clean_3_AO.028_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 390,
+      "meshName": "Fencing_Wood_Clean_3_AO.029_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 391,
+      "meshName": "Fencing_Wood_Clean_3_AO.030_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 392,
+      "meshName": "Fencing_Wood_Clean_3_AO.031_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 393,
+      "meshName": "Fencing_Wood_Clean_3_AO.032_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 394,
+      "meshName": "Fencing_Wood_Clean_3_AO.033_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 395,
+      "meshName": "Fencing_Wood_Clean_3_AO.034_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 396,
+      "meshName": "Fencing_Wood_Clean_3_AO.035_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 397,
+      "meshName": "Fencing_Wood_Clean_3_AO.036_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 398,
+      "meshName": "Fencing_Wood_Clean_3_AO.037_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 399,
+      "meshName": "Fencing_Wood_Clean_3_AO.038_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 400,
+      "meshName": "Fencing_Wood_Clean_3_AO.039_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 401,
+      "meshName": "Fencing_Wood_Clean_3_AO.040_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 402,
+      "meshName": "Fencing_Wood_Clean_3_AO.041_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 403,
+      "meshName": "Fencing_Wood_Clean_3_AO.042_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 404,
+      "meshName": "Fencing_Wood_Clean_3_AO.043_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 405,
+      "meshName": "Fencing_Wood_Clean_3_AO.044_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 406,
+      "meshName": "Fencing_Wood_Clean_3_AO.045_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 407,
+      "meshName": "Fencing_Wood_Clean_3_AO.046_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 408,
+      "meshName": "Fencing_Wood_Clean_3_AO.047_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 409,
+      "meshName": "Fencing_Wood_Clean_3_AO.048_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 410,
+      "meshName": "Fencing_Wood_Clean_3_AO.049_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 411,
+      "meshName": "pCube13.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 412,
+      "meshName": "pCube13.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 413,
+      "meshName": "pCube13.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 414,
+      "meshName": "pCube13.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 415,
+      "meshName": "mff_tree_pine_2.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 416,
+      "meshName": "mff_tree_pine_2.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 417,
+      "meshName": "mff_tree_pine_1.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 418,
+      "meshName": "mff_tree_pine_2.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 419,
+      "meshName": "mff_tree_pine_1.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 420,
+      "meshName": "mff_tree_pine_0.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 421,
+      "meshName": "mff_tree_maple.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 422,
+      "meshName": "mff_tree_maple.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 423,
+      "meshName": "mff_tree_pine_0.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 424,
+      "meshName": "mff_tree_pine_0.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 425,
+      "meshName": "mff_tree_pine_1.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 426,
+      "meshName": "mff_tree_maple.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 427,
+      "meshName": "HouseBase_7_AO.002_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 428,
+      "meshName": "VikingShipObjects.035_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 429,
+      "meshName": "VikingShipObjects.037_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 430,
+      "meshName": "VikingShipObjects.038_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 431,
+      "meshName": "VikingShipObjects.039_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 432,
+      "meshName": "VikingShipObjects.041_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 433,
+      "meshName": "VikingShipObjects.042_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 434,
+      "meshName": "VikingShipObjects.043_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 435,
+      "meshName": "VikingShipObjects.044_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 436,
+      "meshName": "VikingShipObjects.045_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 437,
+      "meshName": "VikingShipObjects.047_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 438,
+      "meshName": "VikingShipObjects.048_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 439,
+      "meshName": "VikingShipObjects.050_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 440,
+      "meshName": "VikingShipObjects.134_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 441,
+      "meshName": "VikingShipObjects.135_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 442,
+      "meshName": "VikingShipObjects.136_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 443,
+      "meshName": "VikingShipObjects.138_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 444,
+      "meshName": "VikingShipObjects.139_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 445,
+      "meshName": "VikingShipObjects.140_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 446,
+      "meshName": "VikingShipObjects.141_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 447,
+      "meshName": "VikingShipObjects.142_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 448,
+      "meshName": "VikingShipObjects.143_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 449,
+      "meshName": "VikingShipObjects.144_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 450,
+      "meshName": "VikingShipObjects.145_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 451,
+      "meshName": "VikingShipObjects.146_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 452,
+      "meshName": "VikingShipObjects.147_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 453,
+      "meshName": "VikingShipObjects.148_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 454,
+      "meshName": "VikingShipObjects.149_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 455,
+      "meshName": "VikingShipObjects.150_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 456,
+      "meshName": "VikingShipObjects.151_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 457,
+      "meshName": "VikingShipObjects.152_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 458,
+      "meshName": "VikingShipObjects.153_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 459,
+      "meshName": "VikingShipObjects.154_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 460,
+      "meshName": "VikingShipObjects.155_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 461,
+      "meshName": "VikingShipObjects.156_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 462,
+      "meshName": "VikingShipObjects.157_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 463,
+      "meshName": "VikingShipObjects.158_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 464,
+      "meshName": "VikingShipObjects.159_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 465,
+      "meshName": "VikingShipObjects.160_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 466,
+      "meshName": "VikingShipObjects.161_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 467,
+      "meshName": "VikingShipObjects.162_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 468,
+      "meshName": "VikingShipObjects.163_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 469,
+      "meshName": "VikingShipObjects.164_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 470,
+      "meshName": "VikingShipObjects.165_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 471,
+      "meshName": "VikingShipObjects.166_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 472,
+      "meshName": "VikingShipObjects.167_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 473,
+      "meshName": "VikingShipObjects.168_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 474,
+      "meshName": "VikingShipObjects.169_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 475,
+      "meshName": "VikingShipObjects.170_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 476,
+      "meshName": "VikingShipObjects.171_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 477,
+      "meshName": "VikingShipObjects.172_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 478,
+      "meshName": "VikingShipObjects.173_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 479,
+      "meshName": "VikingShipObjects.174_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 480,
+      "meshName": "VikingShipObjects.175_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 481,
+      "meshName": "pCube119.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 482,
+      "meshName": "pCube119.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 483,
+      "meshName": "bench.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 484,
+      "meshName": "bench.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 485,
+      "meshName": "bench.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 486,
+      "meshName": "bench.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 487,
+      "meshName": "bench.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 488,
+      "meshName": "bench.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 489,
+      "meshName": "bench.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 490,
+      "meshName": "bench.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 491,
+      "meshName": "bench.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 492,
+      "meshName": "bench.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 493,
+      "meshName": "bench.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 494,
+      "meshName": "archer_m_easy.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 495,
+      "meshName": "Guest_m_3.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 496,
+      "meshName": "Guest_m_4.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 497,
+      "meshName": "Fireplace.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 498,
+      "meshName": "VikingShipObjects.176_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 499,
+      "meshName": "stall2.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 500,
+      "meshName": "Throne_king.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 501,
+      "meshName": "Throne_princess.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 502,
+      "meshName": "Throne_queen.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 503,
+      "meshName": "VikingShipObjects.177_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 504,
+      "meshName": "VikingShipObjects.178_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 505,
+      "meshName": "VikingShipObjects.179_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 506,
+      "meshName": "VikingShipObjects.180_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 507,
+      "meshName": "Fencing_Wood_Clean_3_AO.018_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 508,
+      "meshName": "cup004.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 509,
+      "meshName": "SFMC_geo12432 Main_grp.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 510,
+      "meshName": "SFMC_geo12384 Main_grp.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 511,
+      "meshName": "SFMC_geo12434 Main_grp.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 512,
+      "meshName": "SFMC_geo12434 Main_grp.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 513,
+      "meshName": "cup004.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 514,
+      "meshName": "cup004.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 515,
+      "meshName": "cup004.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 516,
+      "meshName": "cup004.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 517,
+      "meshName": "cup004.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 518,
+      "meshName": "cup004.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 519,
+      "meshName": "cup004.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 520,
+      "meshName": "cup004.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 521,
+      "meshName": "cup004.011_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 522,
+      "meshName": "VikingShipObjects.181_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 523,
+      "meshName": "VikingShipObjects.182_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 524,
+      "meshName": "Guest_f_1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 525,
+      "meshName": "queen_posed.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 526,
+      "meshName": "Guest_m_1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 527,
+      "meshName": "Guest_f_2.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 528,
+      "meshName": "Guest_f_4.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 529,
+      "meshName": "Guest_m_4.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 530,
+      "meshName": "House_4_AO.007_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 531,
+      "meshName": "Stones_3_AO.015_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 532,
+      "meshName": "Stones_3_AO.016_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 533,
+      "meshName": "mff_stone_0.038_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 534,
+      "meshName": "mff_stone_0.039_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 535,
+      "meshName": "House_3_AO.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 536,
+      "meshName": "HouseBase_5_AO.002_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 537,
+      "meshName": "Deer-ver1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 538,
+      "meshName": "Deer-ver2.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 539,
+      "meshName": "Sheep-ver3.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 540,
+      "meshName": "Sheep-ver3.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 541,
+      "meshName": "Sheep-ver3.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 542,
+      "meshName": "Sheep-ver3.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 543,
+      "meshName": "Sheep-ver3.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 544,
+      "meshName": "Sheep-ver3.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 545,
+      "meshName": "SFMC_geo12435 Main_grp.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 546,
+      "meshName": "SFMC_geo12435 Main_grp.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 547,
+      "meshName": "SFMC_geo12435 Main_grp.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 548,
+      "meshName": "archer_m_easy.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 549,
+      "meshName": "Guest_m_3.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 550,
+      "meshName": "Plane.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 551,
+      "meshName": "Bull-ver2.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 552,
+      "meshName": "Bull-ver2.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 553,
+      "meshName": "Shed_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 554,
+      "meshName": "Bull-ver1.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 555,
+      "meshName": "Bull-ver3.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 556,
+      "meshName": "pCube13.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 557,
+      "meshName": "pCube13.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 558,
+      "meshName": "Paving_2_AO.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 559,
+      "meshName": "Paving_3_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 560,
+      "meshName": "Paving_1_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 561,
+      "meshName": "Paving_2_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 562,
+      "meshName": "Paving_1_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 563,
+      "meshName": "Paving_4_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 564,
+      "meshName": "mff_stone_path_1.004_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 565,
+      "meshName": "Shed_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 566,
+      "meshName": "Fencing_Wood_Clean_8_AO.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 567,
+      "meshName": "Fencing_Wood_Clean_3_AO.050_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 568,
+      "meshName": "Fencing_Wood_Clean_3_AO.051_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 569,
+      "meshName": "Fencing_Wood_Clean_3_AO.052_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 570,
+      "meshName": "Stones_1_AO.018_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 571,
+      "meshName": "Fencing_Wood_Clean_8_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 572,
+      "meshName": "cup004.001_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 573,
+      "meshName": "Fencing_Wood_Clean_3_AO.053_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 574,
+      "meshName": "Fencing_Wood_Clean_3_AO.054_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 575,
+      "meshName": "mff_tree_maple.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 576,
+      "meshName": "mff_tree_pine_0.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 577,
+      "meshName": "mff_tree_pine_1.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 578,
+      "meshName": "Paving_2_AO.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 579,
+      "meshName": "Paving_2_AO.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 580,
+      "meshName": "Paving_4_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 581,
+      "meshName": "Paving_4_AO.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 582,
+      "meshName": "Paving_2_AO.005_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 583,
+      "meshName": "House_4_AO.008_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 584,
+      "meshName": "Tower_3_AO.004_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 585,
+      "meshName": "House_2_AO.009_0",
+      "role": "Building",
+      "reason": "Building/tower/wall barrier; simplified local bounds BoxCollider and conservative non-walkable volume; roof is not a navigation source."
+    },
+    {
+      "index": 586,
+      "meshName": "Paving_4_AO.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 587,
+      "meshName": "Paving_3_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 588,
+      "meshName": "Paving_2_AO.006_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 589,
+      "meshName": "Paving_2_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 590,
+      "meshName": "Paving_2_AO.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 591,
+      "meshName": "Plane.004_0",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 592,
+      "meshName": "mff_stone_0.040_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 593,
+      "meshName": "mff_stone_0.041_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 594,
+      "meshName": "mff_stone_0.042_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 595,
+      "meshName": "mff_stone_0.043_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 596,
+      "meshName": "mff_stone_0.044_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 597,
+      "meshName": "mff_stone_0.045_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 598,
+      "meshName": "mff_stone_0.046_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 599,
+      "meshName": "mff_stone_0.047_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 600,
+      "meshName": "mff_stone_0.048_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 601,
+      "meshName": "mff_stone_0.049_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 602,
+      "meshName": "mff_stone_0.050_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 603,
+      "meshName": "mff_stone_0.051_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 604,
+      "meshName": "mff_stone_0.052_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 605,
+      "meshName": "mff_stone_0.053_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 606,
+      "meshName": "Sun_0",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 607,
+      "meshName": "Moon_0",
+      "role": "Excluded",
+      "reason": "Celestial decoration, water/glass or skinned Golem. No persistent collider/navigation source."
+    },
+    {
+      "index": 608,
+      "meshName": "Stones_1_AO.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 609,
+      "meshName": "VikingShipObjects.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 610,
+      "meshName": "VikingShipObjects.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 611,
+      "meshName": "SFMC_geo12384 Main_grp.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 612,
+      "meshName": "SFMC_geo12384 Main_grp.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 613,
+      "meshName": "Paving_3_AO.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 614,
+      "meshName": "Paving_3_AO.007_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 615,
+      "meshName": "Paving_1_AO.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 616,
+      "meshName": "Paving_4_AO.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 617,
+      "meshName": "CageMix_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 618,
+      "meshName": "CageMix_1",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 619,
+      "meshName": "mff_stone_path_0.000_0",
+      "role": "Walkable",
+      "reason": "Explicit island terrain, stone path, bridge, stair or foundation platform; navigation uses top-facing triangles above water only."
+    },
+    {
+      "index": 620,
+      "meshName": "pCube13.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 621,
+      "meshName": "pCube13.004_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 622,
+      "meshName": "pCube13.008_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 623,
+      "meshName": "pCube13.009_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 624,
+      "meshName": "mff_stone_0.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 625,
+      "meshName": "mff_stone_0.054_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 626,
+      "meshName": "mff_stone_0.055_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 627,
+      "meshName": "mff_stone_0.056_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 628,
+      "meshName": "mff_stone_0.057_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 629,
+      "meshName": "stall2.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 630,
+      "meshName": "Cube.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 631,
+      "meshName": "bench.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 632,
+      "meshName": "stall2.002_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 633,
+      "meshName": "Cube.003_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 634,
+      "meshName": "pCube13.010_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 635,
+      "meshName": "mff_stone_0.058_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    },
+    {
+      "index": 636,
+      "meshName": "Stones_4_AO.000_0",
+      "role": "Excluded",
+      "reason": "Unclassified decoration, vegetation, animal/prop or rock. Not assumed walkable from a generic mesh name."
+    }
+  ]
+}

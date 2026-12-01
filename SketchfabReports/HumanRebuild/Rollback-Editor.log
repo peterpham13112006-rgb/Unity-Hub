@@ -1,0 +1,687 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 11612)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 7456)
+VBCSCompiler prewarm took 37.45 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-11-24T16:39:48.9681473Z"
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) Professional' Language: 'en' Physical Memory: 16124 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-24T16:39:48Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4688, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              125e09f1b0784c869baf44ed1edfd169
+  Correlation Id:          db425b01fd75639a1f326d8e46163481
+  External correlation Id: 4859875772459207594
+  Machine Id:              y7OEbmLFOYFdlwbbWSe0lhohGfo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.10s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-11-24T16:39:49.0752848Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968542257844-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.12s
+
+COMMAND LINE ARGUMENTS:
+D:\SQL\UNT2\6000.6.7f1\Editor\Unity.exe
+-projectPath
+D:\SQL\DUANLON\IslandSurvival3D
+-logFile
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\HumanRebuild\Rollback-Editor.log
+Successfully changed project path to: D:\SQL\DUANLON\IslandSurvival3D
+D:/SQL/DUANLON/IslandSurvival3D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [10536]  Target information:
+
+Player connection [10536]  * "[IP] 192.168.0.100 [Port] 55504 [Flags] 2 [Guid] 4067688452 [EditorId] 4067688452 [Version] 1048832 [Id] WindowsEditor(7,Admin-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10536] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10536] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-7552" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/SQL/UNT2/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/SQL/DUANLON/IslandSurvival3DUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/SQL/UNT2/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/SQL/DUANLON/IslandSurvival3D/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 3050
+[D3D12 Device Filter] Driver Version: 32.0.15.9186
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 8041 MB
+[D3D12 Device Filter] Processor Count: 20
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 (ID=0x2507)
+    Vendor:          NVIDIA
+    VRAM:            8041 MB
+    App VRAM Budget: 7273 MB
+    Driver:          32.0.15.9186
+Initialize mono
+Mono path[0] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56552
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.009033 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.197 seconds
+Domain Reload Profiling: 2144ms
+	BeginReloadAssembly (206ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (129ms)
+	LoadAllAssembliesAndSetupDomain (579ms)
+		LoadAssemblies (197ms)
+		TypeCache.Refresh (412ms)
+			TypeCache.ScanAssembly (371ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (1200ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (167ms)
+			ProcessInitializeOnLoadAttributes (238ms)
+			ProcessInitializeOnLoadMethodAttributes (445ms)
+			EditorAssembliesLoaded (3ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 64 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.assistant@2.21.0-pre.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.assistant@890548b66362)
+    com.unity.ai.inference@2.6.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.ai.navigation@2.0.16 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.navigation@d0cf77b009bb)
+    com.unity.cloud.gltfast@6.20.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.cloud.gltfast@11ddc2436f97)
+    com.unity.collab-proxy@2.13.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.dt.app-ui@2.2.4 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.dt.app-ui@8606a9847e5b)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.searcher@4.9.5 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1)
+    com.unity.ugui@2.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.core@13460d8ea9e5)
+    com.unity.shadergraph@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.shadergraph@8b7e693cdbfe)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.burst@2.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.mathematics@1.4.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.2d.sprite@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.graph-authoring@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.ext.nunit@2.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.test-framework.performance@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 7.01 ms, found 5 plugins.
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 4 Duration: 1s94ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[1182/1563  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (1.01 seconds), 2 items updated, 1181 evaluated
+ExitCode: 0 Duration: 2s424ms
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 0 Duration: 6s279ms
+Finished compiling graph: 1567 nodes, 34195 flattened edges (27933 ToBuild, 258 ToUse), maximum node priority 1861
+[ 814/1563  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[ 816/1563  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[1182/1563  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1555/1563  1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Environment\WildlifeHabitat.cs(23,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\WildlifeHabitat.cs(23,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Camera\CanopyVisibility.cs(53,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Camera\CanopyVisibility.cs(53,38): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Player\PlayerController.cs(184,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Scripts\Survival\CraftingSystem.cs(32,29): warning CS0067: The event 'CraftingSystem.OnRecipesUpdated' is never used
+[1556/1563  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 152 defines and 371 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1557/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1558/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1559/1563  1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[1560/1563  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 150 defines and 392 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1561/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1562/1563  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (6.23 seconds), 11 items updated, 1563 evaluated
+Assets\Scripts\Environment\WildlifeHabitat.cs(23,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\WildlifeHabitat.cs(23,20): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Camera\CanopyVisibility.cs(53,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Camera\CanopyVisibility.cs(53,38): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Player\PlayerController.cs(184,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Scripts\Survival\CraftingSystem.cs(32,29): warning CS0067: The event 'CraftingSystem.OnRecipesUpdated' is never used
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(16,24): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(24,35): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,76): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Scripts\Environment\Editor\WildlifeHabitatTools.cs(52,41): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\PlayerCharacterVerifier.cs(205,24): warning CS0219: The variable 'phaseName' is assigned but its value is never used
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(187,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\SketchfabIslandTools\FirstDayTools.cs(363,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Total cache size 267604236
+Total cache size after purge 267604236, took 00:00:00.6756739
+AssetDatabase: script compilation time: 11.799752s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.90 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 5.89 ms, found 5 plugins.
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.381 seconds
+Domain Reload Profiling: 8158ms
+	BeginReloadAssembly (530ms)
+		DisableScriptedObjects (61ms)
+		CreateAndSetChildDomain (147ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (193ms)
+	LoadAllAssembliesAndSetupDomain (2003ms)
+		LoadAssemblies (992ms)
+		TypeCache.Refresh (633ms)
+			TypeCache.ScanAssembly (555ms)
+		AnalyzeDomain (156ms)
+			BuildScriptInfoCaches (139ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (5384ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (242ms)
+			ProcessInitializeOnLoadAttributes (1886ms)
+			ProcessInitializeOnLoadMethodAttributes (480ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (6ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
+Starting new worker id: 0 with log in D:/SQL/DUANLON/IslandSurvival3D/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: fe9467959cdca79448d00ce0fde314d9 - Path: Assets/Scenes/IslandLifeFinal.unity' with importer (DefaultImporter)
+Imported 'GUID: fe9467959cdca79448d00ce0fde314d9' -> (Import Result ID: 'a53db597b9a97c3af247347525c399a4') in 0.018 seconds [static dependencies only]. Details - ImportResultOutputID=307c0db8a1a0cae97a49acd6729a0262 DependenciesID=22e6f046194f52dad9eba0bdd4659bec StaticDependenciesID=3a5fd8bb7c33fc25d48e3b1a59916588 
+Refreshing native plugins compatible for Editor in 4.13 ms, found 5 plugins.
+Preloading 2 native plugins for Editor in 3.08 ms.
+
+Asset Pipeline Refresh (id=c5110cd899050be4fb68274d0ffbd72a): Total: 25.086 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=4 ms, native=8852 ms
+		Asset DB Callback time: managed=1235 ms, native=130 ms
+		Scripting: domain reloads=1, domain reload time=2929 ms, compile time=11805 ms, other=128 ms
+		Project Asset Count: scripts=2070, non-scripts=6422
+		Asset File Changes: new=0, changed=3, moved=0, deleted=146
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.086ms
+	InvokePackagesCallback: 105.983ms
+	ApplyChangesToAssetFolders: 2.702ms
+	Scan: 447.044ms
+	Collect global state as custom dependencies: 73.746ms
+	OnSourceAssetsModified: 7.453ms
+	CategorizeScriptCompilationAssets: 1794.371ms
+	ProcessAssetsWithTransientArtifactChanges: 271.660ms
+	CategorizeAssets: 318.259ms
+	CompileScripts: 11805.351ms
+	ImportOutOfDateAssets: 5467.064ms (5411.421ms without children)
+		ImportManagerImport: 25.412ms (6.578ms without children)
+			UpdateCategorizedAssets: 0.091ms
+		ReloadNativeAssets: 0.364ms
+		UnloadImportedAssets: 8.227ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 4.565ms
+		ImportSchedulerStart: 17.035ms
+	PostProcessAllAssets: 1239.858ms
+		VCAutoAddAssetPostprocess 3.273ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 1.351ms
+		XRBuildSystem.XRAssetImported 1.332ms
+		AssemblyValidation.PostprocessAllAssets 0.556ms
+		PostProcessCallbackCreateDeferredMaterials 0.168ms
+		MonoPostProcessAllAssets: 1228.216ms
+			AssetPostprocessor.OnPostprocessAllAssets 493.449ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 106.772ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 41.527ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 40.852ms
+			AssetChangedListener.OnPostprocessAllAssets 11.178ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.856ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 10.411ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 6.771ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 6.137ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 5.465ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.211ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 4.434ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.232ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.769ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.095ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 1.986ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.850ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.827ms
+			AssetChangeDetector.OnPostprocessAllAssets 1.666ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.612ms
+			AssetEvents.OnPostprocessAllAssets 1.369ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.367ms
+			ModelAssetProcessor.OnPostprocessAllAssets 1.227ms
+			PostProcessor.OnPostprocessAllAssets 1.154ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.114ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.981ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.972ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.962ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.906ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.843ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.737ms
+			SyncVS.PostprocessSyncProject 0.725ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.706ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.697ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.670ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.347ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.227ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.199ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.178ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.167ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.148ms
+	PostAssetChangesProfiler: 17.965ms
+	UnloadStreamsBegin: 9.600ms
+	PersistCurrentRevisions: 3.209ms
+	GenerateScriptTypeHashes: 6.210ms
+	GenerateScriptTypeSerializationHashes: 9.595ms
+	Untracked: 3462.524ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 3.751ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-IslandSurvival3D
+Worker ready: AssetImportWorkerHW0 0
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2263 ms: Could not connect to server
+d3d12: upload buffer was too small for the requested resource! Size: 16777216. Requested: 31366656.
+Unloading 129 Unused Serialized files (Serialized files now loaded: 0)
+d3d12: upload buffer was too small for the requested resource! Size: 31457280. Requested: 32643936.
+Loaded scene 'Assets/Scenes/IslandLifeFinal.unity'
+	Deserialize:            2897.736 ms
+	Integration:            11621.726 ms
+	Integration of assets:  3.911 ms
+	Thread Wait Time:       76.758 ms
+	Total Operation Time:   14600.131 ms
+Unloading 8985 unused Assets / (27.7 MB). Loaded Objects now: 104875.
+Memory consumption went from 0.84 GB to 0.81 GB.
+Total: 163.650600 ms (FindLiveObjects: 44.719000 ms CreateObjectMapping: 15.438700 ms MarkObjects: 60.693800 ms  DeleteObjects: 38.700500 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout D:\SQL\DUANLON\IslandSurvival3D\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Admin/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+XInput1_3.dll not found. Trying XInput9_1_0.dll instead...
+<RI> Input initialized.
+[Project] Loading completed in 50.124 seconds
+	Project init time: 				31.239 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.495 seconds
+		Asset Database init time: 		1.274 seconds
+		Global illumination init time: 	0.006 seconds
+		Assemblies load time: 			2.239 seconds
+		Unity extensions init time: 	0.076 seconds
+		Asset Database refresh time: 	25.087 seconds
+	Scene opening time: 			18.281 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795538439034,"processId":7552,"projectLoad":50.1236765,"projectInit":31.2387113,"templateInit":0.0,"packageManagerInit":0.4951929,"assetDatabaseInit":1.2737825,"globalIlluminationInit":0.0058048,"assembliesLoad":2.238966,"unityExtensionsInit":0.0756746,"assetDatabaseRefresh":25.0865165,"sceneOpening":18.2812148}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795538439034,"processId":7552,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Created GICache directory at C:/Users/Admin/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.031s, timestamps: [57.789 - 57.820]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Unity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState/<WaitForCloudProjectSettings>d__4:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@890548b66362/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs:46)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.AwaitTaskContinuation:InvokeAction (object)
+System.Threading.Tasks.AwaitTaskContinuation:RunCallback (System.Threading.ContextCallback,object,System.Threading.Tasks.Task&)
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run (System.Threading.Tasks.Task,bool)
+System.Threading.Tasks.Task:FinishContinuations ()
+System.Threading.Tasks.Task:FinishStageThree ()
+System.Threading.Tasks.Task`1<bool>:TrySetResult (bool)
+System.Threading.Tasks.TaskCompletionSource`1<bool>:TrySetResult (bool)
+Unity.AI.Toolkit.EditorTask/<>c__DisplayClass22_0:<WaitForCondition>b__0 () (at ./Library/PackageCache/com.unity.ai.assistant@890548b66362/Modules/Unity.AI.Toolkit.Async/EditorTask.cs:420)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.ai.assistant@890548b66362/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs Line: 46)
+
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+Request Asset Garbage Collect because used heap size increased from 0.81 GB to 1.07 GB, exceeding the threshold of 256.0 MB.
+Unloading 506 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 14 unused Assets / (233.9 KB). Loaded Objects now: 106057.
+Memory consumption went from 1.01 GB to 1.01 GB.
+Total: 128.051200 ms (FindLiveObjects: 40.538900 ms CreateObjectMapping: 7.263000 ms MarkObjects: 72.533200 ms  DeleteObjects: 4.329400 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "LGXmIkVi"... (expires: 2026-11-24T18:31:06Z)
+[Licensing::Client] Successfully resolved entitlement details
+Project ID request failed, Reason: The requested URL returned error: 403 (403).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/3474efa2-6dc7-4e35-9c77-11e5939ead00", HTTP error code 403
+.[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+
+Asset Pipeline Refresh (id=e7331d2172d5d614bafc7daf34d2c26a): Total: 0.343 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=342 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=2070, non-scripts=6422
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.365ms
+	ApplyChangesToAssetFolders: 0.483ms
+	Collect global state as custom dependencies: 1.198ms
+	ProcessAssetsWithTransientArtifactChanges: 0.923ms
+	CategorizeAssets: 198.157ms
+	CompileScripts: 0.160ms
+	ImportOutOfDateAssets: 5.215ms (0.936ms without children)
+		ReloadNativeAssets: 1.370ms
+		UnloadImportedAssets: 1.067ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.373ms
+		ImportSchedulerStart: 0.466ms
+	GatherAllCurrentPrimaryImportResultRevisions: 2.038ms
+	UnloadStreamsBegin: 5.803ms
+	PersistCurrentRevisions: 1.252ms
+	Untracked: 76.223ms
+
+Starting new worker id: 1 with log in D:/SQL/DUANLON/IslandSurvival3D/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 84726735aa3f3684f8272f8fd72cf197 - Path: Assets/WolfNew/source/2557eaffc6624bbe92ac201f9ba4953d.fbx.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '846636c66adf120dca640d4821ad8221') in 0.4197399 seconds
+Starting new worker id: 2 with log in D:/SQL/DUANLON/IslandSurvival3D/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 6e1a0c2225587f849ba27d942ff94143 - Path: Assets/Scripts/Environment/IssumWolfVisual.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f6ea33164fa34354c8471979d5894fde') in 0.0653782 seconds
+[Worker0] Imported GUID: 22bfa484399dc7d4fa7175614428b656 - Path: Assets/WolfNew/textures/Fur_Alpha_3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ed0eedf7816ca52c248e87482414413c') in 0.1673954 seconds
+[Worker0] Imported GUID: 09d83402e9dbc5f4292cbc48c286d235 - Path: Assets/Scripts/Environment/CoastalSeafaring.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9b39412e81324a81aeb091392694b065') in 0.0357094 seconds
+[Worker0] Imported GUID: a7c32ae42bc5acd41a84e3256154d6f7 - Path: Assets/blonde-nurse - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8db05b161523e8f9915c8fa146696ab4') in 0.0578035 seconds
+[Worker0] Imported GUID: fe9467959cdca79448d00ce0fde314d9 - Path: Assets/Scenes/IslandLifeFinal.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '05dba2ad6e5d9673530afa5c9ff0b429') in 0.2695812 seconds
+[Worker0] Imported GUID: 9b5f3839cecc13b42abdd9cae5d239fc - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Wolf.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '31fdc4c85a85833fd44d01735936abdd') in 0.1901725 seconds
+[Worker0] Imported GUID: 30601072678731841b60265c0fc82de8 - Path: Assets/Scripts/Environment/IssumNightwatch.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '410dcf55133a4ce74ec011e20a9876e4') in 0.0477339 seconds
+[Worker0] Imported GUID: 84f4d1582691cbe47a5b3e0c0c149b31 - Path: Assets/WolfNew - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '70b1f06b874d6f4119b1ef9fb8b3f2c3') in 0.0485243 seconds
+[Worker0] Imported GUID: 21ba76d6ca36e91419a0d4fad9f6694c - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Attack.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2aa74bf0ba0f76f1cf1b1537411c3c79') in 0.053327 seconds
+[Worker0] Imported GUID: b45848faed5c1f542a40a5435c2b57a5 - Path: Assets/blonde-nurse/textures/Image_0.jpeg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7f3bd96da2118ea12341671ac2d1388a') in 0.0756094 seconds
+[Worker0] Imported GUID: c9d65003001d5694994eef5c7b270c9c - Path: Assets/WolfNew/source - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '510675b80019d5347f19c0aa495f135a') in 0.0448255 seconds
+[Worker0] Imported GUID: 8c303e23446ea484180aa52395b5e06d - Path: Assets/WolfNew/textures/Fur_Col_20.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1a052dc759e86ab83505e7b144d69e11') in 0.0645274 seconds
+[Worker0] Imported GUID: 669f0bf36619cbf43a727e2ad15d8c0e - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/eyes.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7b8d777b7437dd0641fe10a36f55f0c0') in 0.0543122 seconds
+[Worker0] Imported GUID: 3b568c193f8ccb744b42fd4cda7b6040 - Path: Assets/low-poly-nature-pack-1000-game-assets - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f6b3d35f88d33928e4a3fc788ebe6960') in 0.0544285 seconds
+[Worker0] Imported GUID: f862d9500158899498e21d105e9826c6 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/fur__fella3_jpg_001.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fce034e0ab428e6c2af78746fc834008') in 0.0553255 seconds
+[Worker0] Imported GUID: 3504b5bd39cd8e645956c7d5363fc660 - Path: Assets/blonde-nurse/source - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1f35b26c2a8c3709a1f97870837bbfa4') in 0.0456845 seconds
+[Worker0] Imported GUID: 8f18a7b902573fe479596db6d9d4b339 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-4.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ce6cdd94e21ec325eb654353870d7db4') in 0.1395542 seconds
+[Worker0] Imported GUID: 49e2aaee23a917041aed63b431423bbd - Path: Assets/Scripts/UI/IssumMinimap.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'da4a87a04239193784216c1acaa36d6d') in 0.049746 seconds
+[Worker0] Imported GUID: 212c207b63cb9cb49b34afe70bbe3509 - Path: Assets/WolfNew/textures/wolf_col_5.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c6251db08e1827f196dc9dd631bc7d90') in 0.0661789 seconds
+[Worker0] Imported GUID: ba7cb84a5af282d4387cb570aa973072 - Path: Assets/WolfNew/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8158f188a876aa1eea1da0bea8fbc49d') in 0.0482194 seconds
+[Worker0] Imported GUID: b949c2dbe56b8d046a99a95d45df6337 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/teeth__nor2_tga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '97a81b1103ad9edfe204c5b73311968e') in 0.0590145 seconds
+[Worker0] Imported GUID: f3768ec93ba4e3a4c855f866461e28c9 - Path: Assets/blonde-nurse/textures/internal_ground_ao_texture.jpeg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '885a8b9d15e9d14e0fd390c942a66ac3') in 0.0524732 seconds
+[Worker0] Imported GUID: 091de8379feb8c74c99a919956ea5411 - Path: Assets/WolfNew/textures/fella3_Kopie_7.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bc86398fce44503b21bb953f6f129e68') in 0.0540079 seconds
+[Worker0] Imported GUID: 8a1b1b5be09cd554992e08859feac7b0 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/claws.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e8a0731bd9d335d001d1a435f69a4b0d') in 0.065024 seconds
+[Worker0] Imported GUID: c712bf20685f90e4981e905c5112d38e - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-5.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5e78cf6797610d32a0c2cdf9f1932531') in 0.0623258 seconds
+[Worker0] Imported GUID: fd0a1396217b5774fb7e7a62b147ff05 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901 - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dd738cd94cf6e779ff2be54a6f81b70b') in 0.0464845 seconds
+[Worker0] Imported GUID: 02e5d7e66592c8f4baf54968104e1ddd - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-1.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b767ae2dac6c7e91208ecb7c6dcec11e') in 0.0574012 seconds
+[Worker0] Imported GUID: 08d782a5782122a4998a7b6d4f8e9d73 - Path: Assets/WolfNew/textures/eyes_reflection.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4cadbe89c5b7f2f3ce2e85dfd1ab12ca') in 0.0528887 seconds
+[Worker0] Imported GUID: 89b4e3991ceb6ef44af16e7150b660f3 - Path: Assets/blonde-nurse/textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3690dc91e05601f76d09fc3b1faf2952') in 0.0524595 seconds
+[Worker0] Imported GUID: 5e052efeaeeb5cb4ab08e9ace2b3df24 - Path: Assets/Editor/VisualUpgrade.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ce828832f63e103639b97a8ec5567280') in 0.053642 seconds
+[Worker0] Imported GUID: 3cd463f39ea407a48a6eaa3139100942 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Material__wolf_col_tga.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '14c014e2b1c4e6b7d0b147addfb09889') in 0.0593349 seconds
+[Worker0] Imported GUID: e8abc7cd808f5d4429cf3ceeaf931ff2 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-3.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '81ba67d9e08347f9f79b8b9f6549e54b') in 0.0537324 seconds
+[Worker0] Imported GUID: 72b611bbe8355df45aa1ca9792ced505 - Path: Assets/low-poly-nature-pack-1000-game-assets/source - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6f15a18524e63c13fa955330bce6423d') in 0.0523492 seconds
+[Worker0] Imported GUID: df4295bdf8a6d5c42b5a37740a7fd36f - Path: Assets/blonde-nurse/source/Meshy_AI_Nurse_in_White_Unifor_0315131417_texture.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '455a9bd50fffb08a56338416a0f86e55') in 0.1776946 seconds
+[Worker0] Imported GUID: 07c8412475f968b45bc75897608629e7 - Path: Assets/low-poly-nature-pack-1000-game-assets/source/Nature_Library_1087.glb - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d762c19e5b0cbada8e990298fccb7ad') in 1.3742643 seconds
+[Worker0] Imported GUID: d8fc1456b4c1c9d459696c7af2034087 - Path: Assets/Scripts/Environment/FirstDay.FinalRoute.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5295ea78e495ee8b291715a170e1359f') in 0.0508592 seconds
+[Worker0] Imported GUID: 4e290fa84daadcd4d976510f05aea9e0 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-2.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c0f26efe666a4b689b5691e8c09f6a65') in 0.122919 seconds
+[Worker0] Imported GUID: 82743e28cb069ff4b91e7e66466cb239 - Path: Assets/IslandLifeFinal/VisualUpgrade - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd4eed665e6a251e8b2278241f1dcdf13') in 0.0528984 seconds
+[Worker0] Imported GUID: 1042f4201bf7cae45a7b6f0cc0ffaab5 - Path: Assets/IslandLifeFinal/VisualUpgrade/Pass-20261124_152901/Player-0.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7f95bc10a98c7e6eacf446197da7f547') in 0.0398387 seconds
+Worker ready: AssetImportWorkerHW1 1
+Worker ready: AssetImportWorkerHW2 2
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8283.406 ms
+	Integration:            1754.452 ms
+	Integration of assets:  15.368 ms
+	Thread Wait Time:       -9.121 ms
+	Total Operation Time:   10044.104 ms
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+TrimDiskCacheJob: Current cache size 0mb
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2237 ms: Could not connect to server
+Unloading 247 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            686.878 ms
+	Integration:            959.536 ms
+	Integration of assets:  0.569 ms
+	Thread Wait Time:       -0.556 ms
+	Total Operation Time:   1646.428 ms
+Unloading 70 unused Assets / (1.3 MB). Loaded Objects now: 106412.
+Memory consumption went from 1.06 GB to 1.06 GB.
+Total: 158.607700 ms (FindLiveObjects: 57.481100 ms CreateObjectMapping: 9.117500 ms MarkObjects: 82.676500 ms  DeleteObjects: 5.028600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            196.430 ms
+	Integration:            366.818 ms
+	Integration of assets:  0.058 ms
+	Thread Wait Time:       -0.010 ms
+	Total Operation Time:   563.296 ms
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2250 ms: Could not connect to server
+Asset Pipeline Refresh (id=757ba7f732aa01e45b479c726adf86c1): Total: 0.027 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8a84898b60f132b4b98627e5151c9453): Total: 0.002 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            172.285 ms
+	Integration:            327.127 ms
+	Integration of assets:  0.491 ms
+	Thread Wait Time:       -0.484 ms
+	Total Operation Time:   499.420 ms
+Unloading 70 unused Assets / (1.8 MB). Loaded Objects now: 106413.
+Memory consumption went from 1.09 GB to 1.09 GB.
+Total: 43.655300 ms (FindLiveObjects: 9.314700 ms CreateObjectMapping: 1.681900 ms MarkObjects: 30.630400 ms  DeleteObjects: 0.938600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+MonoPathRemapper: Attempts to remap: 89327; Successful remaps: 37740
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout D:\SQL\DUANLON\IslandSurvival3D\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/Admin/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: '367cc2684ed4edc089b6b75a1e1982cb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=e8d39ef5c40fd03002e25353e4a1be8e StaticDependenciesID=31f4c3e732efa4a963b3b388de2428d4 
+Refreshing native plugins compatible for Editor in 2.03 ms, found 5 plugins.
+Asset Pipeline Refresh (id=bd5e2a8c2f1225e4e89779112fca6012): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Admin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795538606656,"processId":7552,"allocatedMemory":29550065,"memoryLabels":[{"Default":441886},{"Permanent":15516},{"NewDelete":75393},{"Thread":4227736},{"Manager":827072},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":867152},{"Material":132},{"GfxDevice":62040},{"GfxThread":66048},{"Animation":1760},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":168336},{"Input":45280},{"JobScheduler":256},{"TextLib":34660},{"Mono":48},{"MonoCode":320},{"ScriptingNativeRuntime":1417960},{"BaseObject":61072},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":7393},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":748357},{"StaticString":3808},{"Utility":2675586},{"Curl":1436},{"PoolAlloc":3080},{"AI":80},{"TypeTree":17165},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":7056},{"CloudService":7296},{"WebRequest":11133},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":6431760},{"EditorUtility":1208716},{"VersionControl":8},{"Undo":931},{"AssetDatabase":9567669},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":37790},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12757},{"AssetReference":32},{"IPCStream":32}]}

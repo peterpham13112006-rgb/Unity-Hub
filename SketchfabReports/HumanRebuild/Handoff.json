@@ -1,0 +1,13 @@
+{
+  "Scene": "IslandLifeFinal",
+  "Player": 1,
+  "Residents": 100,
+  "QuestNPC": 4,
+  "Character": "Procedural original adult woman, crop shirt/shorts, smooth surface, 17 bones, skinned 13657 vertices",
+  "Animation": "Idle/Walk/Run/Jump/Swim with generic Animator and live locomotion parameters",
+  "Buildings": "1174 renderer materials refreshed with plaster/wood/roof normal maps. Existing architecture and collision",
+  "Validation": "105 rig/material checks, finite baked skin, sampled movement poses, 49 residents moved; 112 house doors and night regression passed",
+  "Limitations": "Semi-realistic procedural art. Not photoreal/GTA V quality. Reference TikTok unavailable. No new architecture replacing every house. No FPS benchmark",
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D/Backups/HumanRebuild-before-20261124_230508",
+  "Rollback": "Close Unity, move HumanRebuild asset folder and two new scripts with meta out of Assets, restore Scene and CoastalAtmosphere.cs/CoastalSeafaring.cs from backup."
+}

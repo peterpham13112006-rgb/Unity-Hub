@@ -1,0 +1,43 @@
+ISLAND LIFE — MẶT ĐƯỜNG NÂU KHU CHỢ — 30/11/2026
+
+KẾT QUẢ CUỐI
+Scene: Assets/Scenes/IslandLifeFinal.unity.
+Gốc mới: Island Life • Đường đất chợ có chi tiết.
+Phạm vi khảo sát X=-34..-8, Z=-13..15; chỉ phủ các mặt đường nâu đã xác minh, tổng khoảng 90,57 đơn vị vuông theo thang Unity.
+Nguồn mặt đường: mesh đảo chính GardenRoadGround.asset, hai mesh Ngõ quanh sân và mesh Đường cảng và cờ thành. Không thay luống đất, bậc cửa, hiên nhà, cầu tàu hoặc vật liệu gỗ khác.
+- Mặt đất 3D có vân diffuse, normal, AO, độ nhám; độ gồ hình học nhỏ khoảng vài mm.
+- Tâm đường dùng URP Lit đặc và ghi depth. Dải mép dùng alpha chuyển tiếp rộng khoảng 13–23 cm, tránh nước vẽ xuyên đường.
+- 80 cụm sỏi nhỏ khoảng 0,022 đơn vị cao, không có collider, tránh ngưỡng cửa.
+- Gộp đỉnh: mesh mặt đường còn 59.363 đỉnh. Số này không phải phép đo FPS.
+- Tái sử dụng texture Forest Ground 04 CC0 và mesh đá Blender đã có. Không tải asset mới, không dùng dịch vụ tạo model trả phí.
+- Tài nguyên riêng: Assets/IslandLifeFinal/MarketRoads; prefab MarketRoads.prefab.
+- Công cụ Editor mới: IslandMarketRoadPass.cs, MarketRoadCheck.cs và .meta.
+
+GIỮ NGUYÊN VÀ PHỤC HỒI
+Kết quả cuối chỉ thêm một gốc Scene. Toàn bộ record gốc giữ nguyên, kể cả bốn tham chiếu MeshFilter đã được trả lại nguồn ban đầu. Không giữ bản sao render mesh toàn đảo; không ghi đè mesh hoặc material cũ.
+Preservation.json: không thiếu record cũ; không đổi Transform, collider, NavMeshSettings hoặc component cũ. Chỉ danh sách Scene roots thêm gốc mới; 8 record mới, 0 collider mới.
+Sao lưu trước sửa: Backups/MarketRoads-before-20261130_103202/IslandLifeFinal.unity và .meta. Giữ cả các lượt Vọng Triều, bờ Đông, Tây Nam và cảng đã có.
+Hoàn tác nhanh: thoát Play; tắt gốc mới để đối chiếu, hoặc xóa riêng gốc này và lưu Scene. Mesh gốc vẫn còn nguyên bên dưới.
+Phục hồi đầy đủ: đóng Scene, chép Scene và .meta từ mốc trên về Assets/Scenes, mở lại. Không xóa các thư mục tài nguyên của lượt trước.
+
+KIỂM TRA ĐÃ CHẠY
+Unity Editor 6000.6.7f1 trên dự án thật.
+- Play.txt cuối: Passed=True, RuntimeErrors=0. 100 NPC, 126 cửa và ba góc nhìn hợp lệ; shader/material hợp lệ; không thêm collider.
+- Kiểm tra mặt chính dùng URP Lit, ZWrite bật, alpha chỉ ở dải mép. Đã xem ảnh cuối, không còn mặt nước hiện qua đường ở các góc chụp.
+- NavMesh nối hoàn chỉnh hai đầu tuyến chợ được kiểm tra.
+- Regression lúc 10:36 ngày 30/11: 9/9 bước ngày đầu đạt; 119 coastal agents kiểm tra; 0 runtime errors/navigation warnings. Có giao hàng, thưởng, lưu/nạp, hoàng hôn, ngày hai, câu cá và khám phá. Sau đó chỉ trả lại tham chiếu render mesh gốc; Play/vật liệu/ảnh đã kiểm tra lại.
+- EditorBuildSettings phục hồi trùng hash trước regression.
+- Ảnh before.png, after.png và close.png chụp cùng giờ trong game. Đã xem ảnh cận cảnh cuối.
+- ScopeTrial.log/ScopeTrial-Changes.json lưu lịch sử lần lọc quá rộng đã hoàn tác; không mô tả kết quả hiện tại. FinalOverlay.log và Play.txt là kết quả cuối.
+
+CHƯA CHẠY
+Chưa đo FPS hoặc giả lập bàn phím đi cả tuyến. Test nhiệm vụ di chuyển giữa các điểm và gọi tương tác; không thay cho việc đi thử bằng tay.
+Không đổi model nhân vật, NPC, nhà, ánh sáng toàn bản đồ hoặc mở rộng đảo trong lượt đường này.
+Chưa ghi PROGRESS.md vì chưa nhận xác nhận “đạt”.
+
+CÁCH TỰ KIỂM TRA
+1. Mở Assets/Scenes/IslandLifeFinal.unity.
+2. Tìm “Đường đất chợ có chi tiết” trong Hierarchy, chọn gốc, chuyển Scene rồi nhấn F.
+3. Tắt/bật checkbox active để so sánh đường cũ và mới; bật lại trước khi lưu.
+4. Bấm Play, tới chợ cạnh hải đăng, men theo đường nâu giữa các nhà mái đỏ rồi quay lại. Quan sát mép cỏ, sỏi, chỗ tiếp giáp hiên; thử G chuyển ba góc nhìn và F tương tác cửa gần đường.
+5. Kiểm tra Console và phản hồi “đạt” hoặc “sửa: ...”.

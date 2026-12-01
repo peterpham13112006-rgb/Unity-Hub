@@ -1,0 +1,35 @@
+KHẢO SÁT TĨNH CÂY THÔNG — 30/11/2026
+
+CẬP NHẬT PHẠM VI SAU KHI ROOT TÍCH HỢP
+30 cây đã được thay mà không dịch transform gốc. Cây cuối mff_tree_pine_2.005_0 có một collider riêng, nên RelocateLast không được dời visual riêng lẻ.
+Theo ủy quyền bổ sung, RelocateWithColliderLast được thử dời cả ownNode và collider cùng world delta <=1, giữ shape, bảo vệ 100 tuyến NPC cùng điểm nhiệm vụ/cửa và kiểm tra thân/tán. Không có chỗ an toàn thì tự phục hồi vị trí cũ và giữ renderer cũ. Kết quả thực tế do root chạy xác nhận, xem Pines-ColliderRelocation.txt và Pines.json.
+Nếu lần này đạt, ngoại lệ có đúng một transform cây cũ dịch vị trí; không còn áp dụng tuyên bố “mọi transform gốc giữ nguyên” cho cả 31 cây. JSON ghi originalNodeId, originalNodePosition, newNodePosition, nodeDelta và colliderType để phục hồi/proof.
+
+Agent chưa chạy Unity và chưa ghi Scene. Root agent chịu trách nhiệm sao lưu, tích hợp, SaveScene và Play Mode.
+
+ĐÃ XÁC MINH TỪ TỆP
+- Nature_Library_1087.glb có 95 mesh spruce có màu đỉnh. Dùng 3 mẫu gần thật và 1 mẫu xa nhẹ hơn, không mua/tải model.
+- Báo cáo Scene EnvironmentExpansion/Survey.json trước đây có 31 renderer tên bắt đầu mff_tree_pine_. Chiều cao khoảng 1,29–7,23 đơn vị, đều trên đảo chính theo báo cáo đó; phải đếm lại Scene hiện tại.
+- Các cây thông cũ thuộc nguồn glTF Town, nên không sửa trực tiếp YAML/prefab nhập.
+
+FILE VIẾT
+Assets/Editor/IslandPineRefresh.cs
+Assets/IslandLifeFinal/PineRefresh/PineVertexPBR.shader
+Assets/IslandLifeFinal/PineRefresh/SOURCES.txt
+
+TÍCH HỢP
+Gọi IslandPineRefresh.Apply() khi IslandLifeFinal đang mở ở Edit Mode.
+Tool không SaveScene, không tự sao lưu. Tạo asset mới trong PineRefresh; đặt mô hình vào root Island Life • Thông cải thiện. Giữ renderer gốc nhưng đặt enabled=false khi thay an toàn.
+Giữ nguyên transform/collider/nav của cây gốc. Không thêm collider mới. Đặt chân mô hình theo bề mặt đất xác minh được trong khoảng 0,65 đơn vị so với chân cũ, nếu không có thì giữ cao độ chân cũ.
+Giữ chiều cao cây hiện tại; tán mới thường thon hơn. Nếu giao bounds nhà, thu X/Z từng bước tại chỗ; vẫn giao thì bỏ mẫu mới và giữ cây cũ.
+
+ROOT CẦN KIỂM TRA
+1. GLB đã được Unity importer tạo GameObject; MeshFilter tree_spruce_03/_05/_12/_30 và vertex colors đọc được.
+2. Shader.Find/ShaderUtil không lỗi; không hồng, màu vỏ và lá tách đúng, gió nhẹ ở ngọn, thân đứng yên.
+3. Đọc Pines.json/txt sau Apply: số found/replaced/skipped; không báo tất cả thay nếu có skipped.
+4. Bounds của cây mới không giao nhà; chân chạm đất và chiều cao hợp lý; xem ít nhất một cây gần nhà, một cây trên dốc và một cây xa.
+5. LOD gần/xa/cull hoạt động; bóng đổ đúng, không tăng collider; original Transform/collider/NavMesh unchanged trong preservation.
+6. Play: đếm NPC/cửa giữ nguyên, G ba camera, hành trình nhiệm vụ, không lỗi runtime mới. Chưa có benchmark FPS từ agent.
+
+HOÀN TÁC
+Phục hồi Scene từ mốc root đã lưu là đầy đủ nhất. Chỉ tắt root thông mới sẽ không hiện lại thông cũ vì renderer gốc đã ẩn; cần bật lại các renderer theo originalId trong Pines.json. Không xóa asset gốc hoặc prefab nhập.

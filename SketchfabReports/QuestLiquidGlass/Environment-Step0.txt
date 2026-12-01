@@ -1,0 +1,30 @@
+Khảo sát chỉ đọc; không ghi Scene hoặc asset môi trường.
+Pipeline=PC_RPAsset
+Quality=PC
+Skybox=CoastalSky; Shader=Skybox/Procedural
+Sun=Test Directional Light; intensity=1.58; shadows=Soft; temperatureEnabled=False; temperature=6570
+Volume=Issum • Nghề biển; global=True; priority=30; weight=1; profile=
+  Bloom; active=True
+  ColorAdjustments; active=True
+  Vignette; active=True
+NearbyHouse=Cửa · Nhà Xóm Thợ Gốm 3; door=(-16.73, 6.16, -10.66)
+NearbyHouse=Cửa · Nhà Xóm Thợ Gốm 1; door=(-12.80, 6.14, -17.03)
+CabinMaterial=Sea-stone; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Plank; Universal Render Pipeline/Lit; _BaseMap=WoodPlanks_Stylized_Albedo; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Honey-oak; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Smoked-oak; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Wall-oak; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Font Material; GUI/Text Shader; _BaseMap=unsupported; _BumpMap=unsupported; _MetallicGlossMap=unsupported; _OcclusionMap=unsupported
+CabinMaterial=Amber; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Blue-slate; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Slate-edge; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Moss; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Teal-fabric; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Ivory; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Cinnabar; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=M_Bush_Foliage; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=M_Flowers; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=M_Wood_Weathered; Universal Render Pipeline/Lit; _BaseMap=WoodPlanks_Stylized_Albedo; _BumpMap=WoodPlanks_Stylized_Normal; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=M_Tree_Bark; Universal Render Pipeline/Lit; _BaseMap=NormalTree_Bark; _BumpMap=NormalTree_Bark_Normal; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=Lá hồng; Universal Render Pipeline/Lit; _BaseMap=LeafBrightness; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none
+CabinMaterial=M_Rock_Stylized; Universal Render Pipeline/Lit; _BaseMap=none; _BumpMap=none; _MetallicGlossMap=none; _OcclusionMap=none

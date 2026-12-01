@@ -1,0 +1,77 @@
+ISLAND LIFE — BÀN GIAO NHÂN VẬT, LUẬT CHƠI VÀ MÔI TRƯỜNG
+Ngày: 27/11/2026. Dự án: D:\SQL\DUANLON\IslandSurvival3D
+Scene: Assets/Scenes/IslandLifeFinal.unity. Unity 6000.6.7f1, URP.
+
+ĐỊNH HƯỚNG
+Sunny Island chỉ là nguồn tham khảo về cảm giác khám phá và đời sống trên đảo.
+Giữ bản đồ làng–lâu đài, nhiệm vụ, người dân và các hệ thống sẵn có của Island Life.
+Không dùng dịch vụ AI tạo model trả phí, không tạo project hoặc scene demo.
+
+KHẢO SÁT TRƯỚC THAY ĐỔI
+19.810 transform, 5.770 renderer, 100 IssumResident, 116 cửa, không missing script.
+Địa hình dùng mesh, không có Terrain. Survey.json ghi danh sách tài nguyên và bounds.
+Blender MCP kết nối Blender 5.3.0. Các dịch vụ tạo model trả phí không được sử dụng.
+
+NỘI DUNG ĐÃ LƯU VÀO SCENE THẬT
+1. Nhân vật nam thám hiểm có mũ, khăn, túi; mesh skin theo 17 xương được tạo trong Blender.
+   Có Idle, Walk, Run, Jump và Swim. Dùng Generic rig, không gán Humanoid giả cho mesh tĩnh.
+2. Hai mẫu nam/nữ và sáu bảng màu, thay đổi mũ/túi/chiều cao cho 100 cư dân.
+   Tổng 105 avatar gồm người chơi, cư dân và các nhân vật nhiệm vụ.
+   Chỉ ẩn renderer cũ, giữ các component vận động, AI, NavMesh, lịch và nhận diện NPC.
+3. 10 nhà mới tái sử dụng ba mẫu nhà vườn thật đang có. Mỗi nhà có cửa và phòng riêng.
+   Đảo chính: 4; Đảo Rừng: 2; Đảo Mỏ: 2; Đảo Đồng Cỏ: 1; Đảo Bí Ẩn: 1.
+   Đo lại ngưỡng cửa, hướng vào đất và dốc hiên xuống nền thực; giới hạn dốc 32 độ.
+4. 20 cây xoài/chuối tạo bằng Blender, hai cấp LOD; 129 chi tiết cây nhỏ/hoa/cỏ và đạo cụ tái sử dụng.
+   22 cây cũ được dời khỏi nền nhà, không xóa. 7 đèn khu mới và 10 đoạn hàng rào.
+5. 8 tuyến đường nhánh bằng mesh liên tục, không thêm collider chồng lên nền.
+   Hai vị trí không tìm được tuyến phù hợp không bị ép nối bằng đường xuyên vật cản.
+6. F6 mở bảng chọn Bình yên / Thử thách đảo. Bình yên bỏ sói tấn công, giữ nhiệm vụ và ngày đêm.
+   Thử thách giữ nguy hiểm cũ; có vòng ba trạm đúng thứ tự trong 180 giây.
+   Hết giờ chỉ kết thúc vòng, không xóa xu hoặc nhiệm vụ. Lựa chọn và kỷ lục lưu riêng.
+
+TÀI NGUYÊN / MÃ ĐỔI
+- Assets/Scenes/IslandLifeFinal.unity
+- Assets/Scripts/Environment/FirstDay.FinalRoute.cs: nhường tương tác khi bảng F6 mở.
+- Assets/Scripts/Environment/IssumNightwatch.cs: áp dụng luật Bình yên.
+- Assets/Scripts/Environment/IslandPlayModes.cs: tệp mới.
+- Assets/Scripts/Player/IslandBlenderAvatar.cs: tệp mới, chuyển hoạt ảnh phần hiển thị.
+- Assets/Editor/IslandEnvironmentExpansion.cs và IslandExpansionQA.cs: công cụ dựng/kiểm tra mới.
+- Assets/IslandLifeFinal/EnvironmentExpansion: FBX, controller, URP material, prefab và mesh đường.
+- SketchfabReports/EnvironmentExpansion/IslandLifeProductionAssets.blend: nguồn Blender chỉnh sửa được.
+Không đổi package hoặc phiên bản URP. Không sửa YAML theo phỏng đoán.
+
+KIỂM TRA ĐÃ CHẠY
+Xem Play.txt và Play.log cho lần kiểm tra mở rộng gần nhất.
+- Mở scene thật và vào Play Mode bằng Unity Editor trực tiếp, không qua Hub.
+- 100 cư dân, 105 avatar có mesh/xương/controller/material hợp lệ; không missing script.
+- Clip chạy có keyframe biến đổi, các đường dẫn xương đều tồn tại.
+- Ảnh đứng/chạy/nhảy chụp sau khi Animator cập nhật, đã kiểm tra hình.
+- Vào phòng và tương tác lối ra của cả 10 nhà mới.
+- CharacterController.Move lên và xuống cả 10 dốc hiên; kiểm tra vị trí ngang và cao độ đích.
+- Bình yên tại giờ đêm không có sói hoạt động; vòng thử thách hoàn tất ba mốc đúng thứ tự.
+- Kiểm tra hồi quy ngày đầu: 9/9, 119 coastal agent được kiểm tra, 0 lỗi runtime/điều hướng.
+  Báo cáo: SketchfabReports/FirstDay/FinalPlayLast.txt.
+- EditorBuildSettings.asset đã được khôi phục đúng hash sau kiểm tra hồi quy.
+
+GIỚI HẠN KIỂM TRA
+Kiểm tra nhiệm vụ/thử thách dùng dịch chuyển và gọi tương tác; kiểm tra dốc dùng CharacterController.Move.
+Chưa đi bộ bằng bàn phím một vòng toàn bộ đảo, chưa benchmark FPS/GPU, chưa xác minh mọi đường NPC theo mọi giờ.
+Hai tuyến đường nhánh còn thiếu. Cây ăn quả hiện là môi trường, chưa có cơ chế thu hoạch mới.
+Đây là nhân vật stylized mới, không phải bản sao nhân vật hoặc chất lượng photoreal của game thương mại.
+Chưa chỉnh đồng loạt ánh sáng, shader nước, toàn bộ nhà cũ hoặc các lỗi lịch sử ngoài phạm vi này.
+
+CÁCH KIỂM TRA TRONG GAME
+Mở Assets/Scenes/IslandLifeFinal.unity, bấm Play, vào game.
+Dùng phím đổi góc nhìn G đang có để xem nhân vật, thử đi/chạy/nhảy và xuống nước.
+Bấm F6 chọn hai bộ luật; tại Thử thách chọn bắt đầu vòng 3 phút và đi theo nhãn trạm.
+Kiểm tra các nhà mới dưới root “Island Life • Vườn và khu dân cư bổ sung”.
+Đi lên hiên, mở cửa, vào phòng, trở ra; xem cửa và NPC ở cả đảo chính và bốn đảo phụ.
+
+MỐC PHỤC HỒI
+D:\SQL\DUANLON\IslandSurvival3D\Backups\EnvironmentExpansion-before-20261127_230335
+Mốc này chứa scene và hai tệp runtime có sẵn bị đổi, kèm .meta, trước lượt thực hiện.
+Để hoàn tác trọn lượt: dừng và đóng Editor; khôi phục ba tệp có sẵn cùng .meta từ mốc trên.
+Sau đó chuyển các tệp/runtime/editor mới và thư mục Assets/IslandLifeFinal/EnvironmentExpansion
+cùng .meta ra ngoài Assets để tránh để lại mã tham chiếu. Không cần xóa tài nguyên gốc khác.
+Lưu bản scene hiện tại trước khi hoàn tác nếu đã tự chỉnh thêm sau bàn giao.
+Không có Git trong dự án; không thực hiện reset/clean. PROGRESS.md chưa ghi vì chưa có xác nhận “đạt”.

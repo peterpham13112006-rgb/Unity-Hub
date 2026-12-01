@@ -1,0 +1,22 @@
+ISLAND LIFE — Reference Ground assets
+Date acquired: 2026-11-28
+
+Powered by Poly Haven (https://polyhaven.com)
+Texture: Forest Ground 04
+Source: https://polyhaven.com/a/forest_ground_04
+License: CC0 1.0, https://polyhaven.com/license
+Legal text: https://creativecommons.org/publicdomain/zero/1.0/
+Authors credited by source: Rob Tuytel (photography/processing), Rico Cilliers (minor adjustment).
+Resolution used: 1K JPG. Maps: Diffuse, OpenGL normal, Roughness, AO.
+All four downloads were checked against the MD5 values supplied by Poly Haven's files API.
+API metadata copy: SketchfabReports/ReferenceGround/PolyHaven-files.json
+No paid service, subscription or AI generation credits were used.
+
+The ground blend also reuses TropicalGrass albedo/normal already in Assets/Art/Textures/Terrain.
+CliffRock albedo/normal and Grass_Large_Extruded/Flower_1_Clump were already in this project.
+Those existing files were not overwritten or redistributed separately in this pass.
+
+New Blender production meshes: VongTrieuReferenceSurface.fbx and WaystoneCluster.fbx.
+Created for Island Life from measured scene heights and procedural mesh geometry.
+Editable source: SketchfabReports/ReferenceGround/ReferenceGroundProduction.blend
+Reproduction script: SketchfabReports/ReferenceGround/BuildSurfaceBlender.py

@@ -1,0 +1,474 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 10552)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 3716)
+VBCSCompiler prewarm took 10.07 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin" at "2026-11-04T18:11:32.6750668Z"
+OS: 'Windows 11  (10.0.26100) Professional' Language: 'en' Physical Memory: 16124 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-04T18:11:32Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 7504, path: "D:/SQL/unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              adb46741d2d64da4ad72a90fcb2ba701
+  Correlation Id:          ff9f12f90c1d7394ade92b5fa26db700
+  External correlation Id: 3798695781264028819
+  Machine Id:              y7OEbmLFOYFdlwbbWSe0lhohGfo=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Admin" (connect: 0.00s, validation: 0.00s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Admin-notifications" at "2026-11-04T18:11:32.6963729Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968542257844-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.02s
+
+COMMAND LINE ARGUMENTS:
+D:\SQL\UNT2\6000.6.7f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+D:\SQL\DUANLON\IslandSurvival3D
+-logFile
+D:\SQL\DUANLON\IslandSurvival3D\unity_batch.log
+Successfully changed project path to: D:\SQL\DUANLON\IslandSurvival3D
+D:/SQL/DUANLON/IslandSurvival3D
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [16900]  Target information:
+
+Player connection [16900]  * "[IP] 192.168.1.230 [Port] 55504 [Flags] 2 [Guid] 2407479651 [EditorId] 2407479651 [Version] 1048832 [Id] WindowsEditor(7,Admin-PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [16900] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16900] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-23800" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - D:/SQL/UNT2/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/SQL/DUANLON/IslandSurvival3DUnity Data Store running and initialised
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path D:/SQL/UNT2/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/SQL/DUANLON/IslandSurvival3D/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 (ID=0x2507)
+    Vendor:          NVIDIA
+    VRAM:            8041 MB
+    App VRAM Budget: 7273 MB
+    Driver:          32.0.15.9186
+Initialize mono
+Mono path[0] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/SQL/UNT2/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56800
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: D:/SQL/UNT2/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001239 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.615 seconds
+Domain Reload Profiling: 1050ms
+	BeginReloadAssembly (115ms)
+		CreateAndSetChildDomain (18ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (47ms)
+	LoadAllAssembliesAndSetupDomain (256ms)
+		LoadAssemblies (97ms)
+		TypeCache.Refresh (172ms)
+			TypeCache.ScanAssembly (160ms)
+		AnalyzeDomain (0ms)
+	FinalizeReload (616ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (123ms)
+			ProcessInitializeOnLoadMethodAttributes (193ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 62 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.assistant@2.21.0-pre.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.assistant@890548b66362)
+    com.unity.ai.inference@2.6.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.collab-proxy@2.13.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.dt.app-ui@2.2.4 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.dt.app-ui@8606a9847e5b)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.nuget.mono-cecil@1.11.6 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.searcher@4.9.5 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal@ffe395a3a1d1)
+    com.unity.ugui@2.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ugui@eb824e41fbc7)
+    com.unity.modules.accessibility@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.core@13460d8ea9e5)
+    com.unity.shadergraph@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.shadergraph@8b7e693cdbfe)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.burst@2.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.2d.sprite@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.2d.sprite@752945c75a6f)
+    com.unity.mathematics@1.4.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.graph-authoring@1.0.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.ext.nunit@2.1.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.test-framework.performance@6.6.0 (location: D:\SQL\DUANLON\IslandSurvival3D\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.01 seconds
+AcceleratorClientConnectionCallback - disconnected - :0
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 6.95 ms, found 5 plugins.
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+DisplayProgressbar: Compiling Scripts
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 4 Duration: 0s626ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.60 seconds), 0 items updated, 760 evaluated
+ExitCode: 0 Duration: 1s161ms
+Starting: D:\SQL\UNT2\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/SQL/DUANLON/IslandSurvival3D
+ExitCode: 0 Duration: 1s703ms
+Finished compiling graph: 1453 nodes, 31009 flattened edges (25485 ToBuild, 236 ToUse), maximum node priority 1625
+[ 748/1449  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.rsp
+[1101/1449  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1441/1449  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\Survival\CraftingSystem.cs(32,29): warning CS0067: The event 'CraftingSystem.OnRecipesUpdated' is never used
+[1442/1449  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[1443/1449  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 151 defines and 364 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1444/1449  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1445/1449  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 149 defines and 385 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1446/1449  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1447/1449  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1448/1449  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (1.69 seconds), 10 items updated, 1449 evaluated
+Assets\Scripts\Survival\CraftingSystem.cs(32,29): warning CS0067: The event 'CraftingSystem.OnRecipesUpdated' is never used
+Total cache size 267689840
+Total cache size after purge 267689840, took 00:00:00.1990221
+AssetDatabase: script compilation time: 4.148068s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: 'ef1ad627e324295e26918f74e940751f') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=499376d3dbff71a6860c2f542b59701a StaticDependenciesID=7be8cbecc65531a793e846dd89649d4f 
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 2.29 ms, found 5 plugins.
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.028 seconds
+Domain Reload Profiling: 4174ms
+	BeginReloadAssembly (276ms)
+		DisableScriptedObjects (54ms)
+		CreateAndSetChildDomain (68ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (774ms)
+		LoadAssemblies (350ms)
+		TypeCache.Refresh (279ms)
+			TypeCache.ScanAssembly (262ms)
+		AnalyzeDomain (65ms)
+			BuildScriptInfoCaches (59ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (3029ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (716ms)
+			ProcessInitializeOnLoadMethodAttributes (234ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Starting new worker id: 0 with log in D:/SQL/DUANLON/IslandSurvival3D/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '475244abc15cb4f544706de93cfabe1d') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=45dd6efd7954dab7adde3e92cbee8c9d StaticDependenciesID=862ec76f840dcc1b1ecba934f8099e29 
+Importing 'GUID: 99ae5deb6865fcb4f98f3d6332ca6cc4 - Path: Assets/Scenes/IslandSurvivalMain.unity' with importer (DefaultImporter)
+Imported 'GUID: 99ae5deb6865fcb4f98f3d6332ca6cc4' -> (Import Result ID: '5749cc6f54e55f69896a3726c4741e60') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=27907d860017835dd0b6b9f0be0a0bb8 DependenciesID=587886f56e45a3d39ab1dafd828f0e16 StaticDependenciesID=bfe6a2363bc657530b6bf758de53798c 
+Importing 'GUID: a051b714997168c49aa7d9a14cca5626 - Path: Assets/Art/Materials/M_Animal_Crab.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a051b714997168c49aa7d9a14cca5626' -> (Import Result ID: 'a5383d1a142af2b0c4ed04293234d1e1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=9032388accf11c109ec8847b99261d3a DependenciesID=2dd46e03db378098bc6638d69bd80582 StaticDependenciesID=d4455c36c40560093f4e2197e19b2770 
+Importing 'GUID: 41a4f9e093b9bb248ac2c18766e53721 - Path: Assets/Art/Materials/M_Tree_Leaves.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 41a4f9e093b9bb248ac2c18766e53721' -> (Import Result ID: 'cd478184255dc9a58bbff310e2676f3e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6059cb3f0a2da2e61a1c9a9b89fca43d DependenciesID=65a3f7b0797c466677469a831f4d8647 StaticDependenciesID=0449f567d0aba88bacf66fbd55fc07a0 
+Importing 'GUID: 51084e86d72627d42a1587bc045b9439 - Path: Assets/Art/Materials/M_Coconut.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 51084e86d72627d42a1587bc045b9439' -> (Import Result ID: '303684147438fee9d1ad0c4f6c2e90b6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1d7e1d3f7c218960ef43811995fafeb3 DependenciesID=f5ed9496e1458a8071c145fc54a7984f StaticDependenciesID=65b49ef36681c473797af39bca42e7e0 
+Importing 'GUID: 026239ccf082248489513f239e15efca - Path: Assets/Art/Materials/M_Rock_Stylized.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 026239ccf082248489513f239e15efca' -> (Import Result ID: '2db946b540fd38adfa5c5841b794a65e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e1e0286001eb6afd9e303b35377adcac DependenciesID=833e99c1518bb8f51dcf07c12e09e05a StaticDependenciesID=a6372e6cb361b46ab062499167387817 
+Importing 'GUID: 429a893e22adef046a2ac571c4dfabba - Path: Assets/Art/Materials/M_Ore_Iron.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 429a893e22adef046a2ac571c4dfabba' -> (Import Result ID: 'ce54c6152bc7b63bcd3ed9e3312b4857') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a20f906b60b25b455b26ed8e8e2cf066 DependenciesID=1441d2178b9c6b90cf0ed6d8587114cc StaticDependenciesID=c00c0df042b1931c766ffc2fe6a3367a 
+Importing 'GUID: a279a7e9fae059648b859d38f02121f0 - Path: Assets/Art/Materials/M_Flowers.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a279a7e9fae059648b859d38f02121f0' -> (Import Result ID: 'd3f3baae7d50b70126d97ab9fb8ceb44') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c74b983acbd7031fa9f75e5a7e4fcba1 DependenciesID=cf73bab4f108c18db16f67de696a7c84 StaticDependenciesID=fa887e696d4a22de295ce704a5fab429 
+Importing 'GUID: f2677538e9188ec4aa89c0d4c4b053a5 - Path: Assets/Art/Materials/M_Stone_Altar.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f2677538e9188ec4aa89c0d4c4b053a5' -> (Import Result ID: '37d898f0300239d0eb2b9db96b34f832') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=48759e9053d824e67c75660dd6341467 DependenciesID=f335df0b4b1756f14f8ee15927d74203 StaticDependenciesID=92b946daff2c5a23d2a2cf118deadc44 
+Importing 'GUID: a342ab8053c472544bfea2786047afc9 - Path: Assets/Art/Materials/M_Coral_Cyan.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a342ab8053c472544bfea2786047afc9' -> (Import Result ID: 'e01be0e6df4758682984797cc6b7c90d') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=8719b05a7ae071350ff54b45c5aca41e DependenciesID=35b547afb3d60a9cea7568d6ff61e46b StaticDependenciesID=cf64f5afcba58e64ec513c8b5ef453f9 
+Importing 'GUID: 349dd6e6363e01d47a33d30db6fb569e - Path: Assets/Art/Materials/M_Palm_Trunk.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 349dd6e6363e01d47a33d30db6fb569e' -> (Import Result ID: '03acd70fbe7a01f15785d13e45c4ed0f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=617c8a6de43d39d342199baa690ad68a DependenciesID=52adc6738ea28cdb6d3ba3655b578155 StaticDependenciesID=6dca4f09131529b701fe21e9c4d8531c 
+Importing 'GUID: c4d44f12aba05cf4dada1286905d8660 - Path: Assets/Art/Materials/M_Animal_Boar.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c4d44f12aba05cf4dada1286905d8660' -> (Import Result ID: 'f830668457db63b99c58a6cc3a30b781') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=c27b669cca3a3416de650b04df85e2bc DependenciesID=cd2a46971f11e70d5645d5ac2fb5a916 StaticDependenciesID=62a47cac61c2e1ca5b76a173ea1ac48f 
+Importing 'GUID: e4c0a4c3a9787194fa4f2d37885ce903 - Path: Assets/Art/Materials/M_Crystal_Glowing.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e4c0a4c3a9787194fa4f2d37885ce903' -> (Import Result ID: 'e3cff0279fcac1d0aa1230402ba15f48') in 0.000 seconds [static dependencies only]. Details - ImportResultOutputID=d3fe9dd9f7c5135a0197dec0e5387819 DependenciesID=2ec875fb4d57d3494d0debfd97c75d0e StaticDependenciesID=a8f6099434d28b819aedd19d34376f5e 
+Importing 'GUID: f4cef08bf8547e54d8d4e4b4c1f767be - Path: Assets/Art/Materials/M_Animal_Rabbit.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f4cef08bf8547e54d8d4e4b4c1f767be' -> (Import Result ID: '06173e784b2a58cdd6ba5a4d855b4952') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=17d0a91333f7d4d507835b96695c6309 DependenciesID=a21b5bce1011aae8e1a2e0c2919b0465 StaticDependenciesID=1eb1ddad5c670f43f32d83b792feb12c 
+Importing 'GUID: 06a5168c9cac1bb4699abe73ad08f4d2 - Path: Assets/Art/Materials/M_Coral_Yellow.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 06a5168c9cac1bb4699abe73ad08f4d2' -> (Import Result ID: 'a7bdc4df5fa0f755e8e4ad7f7950df87') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=57eb8b79fc602d85a5ebafabe148c785 DependenciesID=daf60c1397139f0d6fbbf3bda9fa0651 StaticDependenciesID=dcf7bcb45da10a587e004b18664dd18c 
+Importing 'GUID: 268a17750b76f84469603c2632b6de26 - Path: Assets/Art/Materials/M_Palm_Fronds.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 268a17750b76f84469603c2632b6de26' -> (Import Result ID: 'cbee373cfab6fdb9e714edf0518e763e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=753f61c09a0f3f3cbe0554000070bd0c DependenciesID=9d31ece5dce084e1023d7fa7efd02dbe StaticDependenciesID=53cd095bf5d5152ebe0aec5c5b3de2ca 
+Importing 'GUID: a6caab60fc3dd6e408478ceb3c0fc75a - Path: Assets/Art/Materials/M_Ore_Sunstone.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a6caab60fc3dd6e408478ceb3c0fc75a' -> (Import Result ID: '63da4755fb3eb22c6b2e58b5379aa2d0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=481b5e24148c94428559ed3207efda36 DependenciesID=f71faec684e8574b3b0bcc8611e6b1a8 StaticDependenciesID=d8b473f239ab0297684c685aea6be7cf 
+Importing 'GUID: 27e8f9a9c7a07bd40a7463e34fd4e4d0 - Path: Assets/Art/Materials/M_Wood_StiltCabin.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 27e8f9a9c7a07bd40a7463e34fd4e4d0' -> (Import Result ID: '58231d1cc9126e69f87695d7e78ba072') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3923c7b514e3c51e8b789f9d3de30ef9 DependenciesID=5a2aaedca53693ad488ad78b81ed769e StaticDependenciesID=b13ca51b0c98534cf52f4851bea7aebd 
+Importing 'GUID: a7e91b299c609644ea0fe5739510656e - Path: Assets/Art/Materials/M_Wood_Weathered.mat' with importer (NativeFormatImporter)
+Imported 'GUID: a7e91b299c609644ea0fe5739510656e' -> (Import Result ID: '66560d05f4efa2eebd77b861cbe55739') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3b33c9fbf25a14f237c32cbb9a924e00 DependenciesID=0d18883f6a0d9d4063cd9ec58a4aaef1 StaticDependenciesID=766ddd7e7833cf116145241a174fc42b 
+Importing 'GUID: f7107b9f8157d1a4e893b1bb40f012cc - Path: Assets/Art/Materials/M_Cabin_BlueDoor.mat' with importer (NativeFormatImporter)
+Imported 'GUID: f7107b9f8157d1a4e893b1bb40f012cc' -> (Import Result ID: '7c13524b128a4c66f08e3951170b0218') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=643aa0c41a5f6c61736b5c596ef1b953 DependenciesID=175ba37a2b0125c1a00645ee8c66c509 StaticDependenciesID=2eb5f62c98d489f20c7de9612746fdc0 
+Importing 'GUID: 48b7bcc89c8780541ac80d873de8b5b4 - Path: Assets/Art/Materials/M_Animal_Seagull.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 48b7bcc89c8780541ac80d873de8b5b4' -> (Import Result ID: '2cd7d3f5e832611748fb1ee909389a26') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=67e5df084832c147e23b135bf72c7a64 DependenciesID=4a9203fafef7ec81f78627444c1de4b2 StaticDependenciesID=adb613556349b8479396b491dc1dfbef 
+Importing 'GUID: 485bd97f625c8174ab3c9817e21b9258 - Path: Assets/Art/Materials/M_Seaweed.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 485bd97f625c8174ab3c9817e21b9258' -> (Import Result ID: 'a789ed36a375c75c8e1c3ecf04022e48') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0085b0492c6413403cb273fc2babeb9e DependenciesID=885cc61464323aaba7868eeb812f12f2 StaticDependenciesID=70797a3f1730a98f6c60bcf9030b36f7 
+Importing 'GUID: e88010129e6ec19429cd0148423ab0ca - Path: Assets/Art/Materials/M_Tree_Bark.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e88010129e6ec19429cd0148423ab0ca' -> (Import Result ID: '5eb2e035bea378ac6bfa5c5bc4b34a66') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7df6e62169a3d4d33564080d11b4ba39 DependenciesID=8410860121d73d350934613032830c80 StaticDependenciesID=5910b05d9aaeded02922a63a00c15630 
+Importing 'GUID: 1ab7e0523159e0148a4e597926e0baa0 - Path: Assets/Art/Materials/M_Coral_Pink.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1ab7e0523159e0148a4e597926e0baa0' -> (Import Result ID: '1579939f9f82cd6f446ea8017d6b6d17') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a128de68cb3d2b108d391a4b264581ea DependenciesID=1b1920d1f8477c653778052359b3b981 StaticDependenciesID=bdc037a6ac4afedf9dad585ee8ceab7d 
+Importing 'GUID: 4bd88b7447218394db603d430ff79daf - Path: Assets/Art/Materials/M_StrawHat.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 4bd88b7447218394db603d430ff79daf' -> (Import Result ID: '10f14b60ab504dea14980a6493767c10') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=da5d29d0d26b289141d3f4833d755a40 DependenciesID=0e0212ee2b5900b963171641d4637047 StaticDependenciesID=a50a32be6a73e8633a1e44ad71031df8 
+Importing 'GUID: 2c6c876c4d2df08409ea8ffec2e42d30 - Path: Assets/Art/Materials/M_Campfire_Ash.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 2c6c876c4d2df08409ea8ffec2e42d30' -> (Import Result ID: '82c0815da87d27fc5b4db436dc5b944e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b402ccfb0b994949aa8fb60c058564ec DependenciesID=348d145e99211ca3c1cb60697526ae9a StaticDependenciesID=7146dc362527c311f3f89b292b8fec30 
+Importing 'GUID: 7c1017040983c654db02e94b6116fcf3 - Path: Assets/Art/Materials/M_Coral_Purple.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7c1017040983c654db02e94b6116fcf3' -> (Import Result ID: '80358d9877f185da2ced0d1ca1d8f33d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=10cb2eac22421da70a00ca637fa56d8f DependenciesID=26b5744878d276ff946d6434b8e88662 StaticDependenciesID=31e68ccb679c417f7e744ea35e0c4039 
+Importing 'GUID: 7c9b7e00b22493d46b5cbe275971584c - Path: Assets/Art/Materials/M_Animal_Fish.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7c9b7e00b22493d46b5cbe275971584c' -> (Import Result ID: '041e618b95c24fdca7de59254e3d96ba') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8788b3c7b5ce26bec1c8627beba7c5ad DependenciesID=da731aa89e0514d46f24c591c40c2ad7 StaticDependenciesID=1217179f031e6a918bb89fc996b82523 
+Importing 'GUID: 6e2d94bad8b74224c94dfc47536d387e - Path: Assets/Art/Materials/M_Bush_Foliage.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 6e2d94bad8b74224c94dfc47536d387e' -> (Import Result ID: '05350d0c78feb0b1d90f8454ed720a6e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5dedc5c480a7ac3d1536c3b1e4e30bbc DependenciesID=3115b5019811d67489699e52f274e764 StaticDependenciesID=5970c4c6a56d9de51b8652bae57436ba 
+Refreshing native plugins compatible for Editor in 5.52 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=ac829a88b349c334f8c94f1e91b618ab): Total: 9.588 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=30 (actual=30, local cache=0, cache server=0)
+		Asset DB Process Time: managed=3 ms, native=3588 ms
+		Asset DB Callback time: managed=546 ms, native=44 ms
+		Scripting: domain reloads=1, domain reload time=1200 ms, compile time=4150 ms, other=54 ms
+		Project Asset Count: scripts=1931, non-scripts=5374
+		Asset File Changes: new=28, changed=36, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 34.044ms
+	ApplyChangesToAssetFolders: 0.555ms
+	Scan: 126.449ms
+	Collect global state as custom dependencies: 15.301ms
+	OnSourceAssetsModified: 0.679ms
+	CategorizeScriptCompilationAssets: 37.406ms
+	ProcessAssetsWithTransientArtifactChanges: 74.996ms
+	CategorizeAssets: 75.008ms
+	CompileScripts: 4149.706ms
+	ImportOutOfDateAssets: 3091.243ms (3040.459ms without children)
+		ImportManagerImport: 40.086ms (2.121ms without children)
+			UpdateCategorizedAssets: 0.165ms
+		UnloadImportedAssets: 2.015ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.940ms
+		ImportSchedulerStart: 7.705ms
+	PostProcessAllAssets: 546.413ms
+		VCAutoAddAssetPostprocess 0.806ms
+		XRBuildSystem.XRAssetImported 0.389ms
+		VersionControlSettings.HiddenFilePostprocess 0.201ms
+		PostProcessCallbackCreateDeferredMaterials 0.091ms
+		ShaderAssetModifiedCallback 0.052ms
+		MonoPostProcessAllAssets: 544.057ms
+			AssetPostprocessor.OnPostprocessAllAssets 182.283ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 27.348ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.367ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 16.133ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.233ms
+			MaterialPostprocessor.OnPostprocessAllAssets 4.590ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 3.035ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 2.105ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 2.092ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.925ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.902ms
+			AssetChangedListener.OnPostprocessAllAssets 1.700ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.570ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.034ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.858ms
+			AssetChangeDetector.OnPostprocessAllAssets 0.842ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.613ms
+			SyncVS.PostprocessSyncProject 0.593ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.590ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.567ms
+			PostProcessor.OnPostprocessAllAssets 0.524ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.460ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.444ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.432ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.431ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.386ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.355ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.292ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.275ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.250ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.246ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.237ms
+			AssetEvents.OnPostprocessAllAssets 0.234ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.195ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.151ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.151ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.132ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.107ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.097ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.067ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.066ms
+	PostAssetChangesProfiler: 11.050ms
+	UnloadStreamsBegin: 1.663ms
+	PersistCurrentRevisions: 0.419ms
+	GenerateScriptTypeHashes: 1.640ms
+	GenerateScriptTypeSerializationHashes: 2.955ms
+	Untracked: 1403.258ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 2.046ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-IslandSurvival3D
+Unloading 164 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 8540 unused Assets / (28.2 MB). Loaded Objects now: 9421.
+Memory consumption went from 0.53 GB to 0.51 GB.
+Total: 31.882800 ms (FindLiveObjects: 0.823100 ms CreateObjectMapping: 0.453400 ms MarkObjects: 13.863400 ms  DeleteObjects: 16.474500 ms)
+
+Batchmode quit successfully invoked - shutting down!
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: 'ef1ad627e324295e26918f74e940751f') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=499376d3dbff71a6860c2f542b59701a StaticDependenciesID=7be8cbecc65531a793e846dd89649d4f 
+Refreshing native plugins compatible for Editor in 5.38 ms, found 5 plugins.
+Asset Pipeline Refresh (id=b7e9b26cc7e75fe43bd7d8774be6148b): Total: 0.209 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW0 0
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Admin-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Admin channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

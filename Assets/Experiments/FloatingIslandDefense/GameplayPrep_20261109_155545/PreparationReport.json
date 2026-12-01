@@ -1,0 +1,911 @@
+{
+    "sourceScene": "Assets/Scenes/SketchfabIslandTest.unity",
+    "sourceSceneHash": "67f87814e8e6f6100f0c960df8caab3cf449cebd1d87679dbbbb14de6eb4c10f",
+    "scene": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "folder": "Assets/Experiments/FloatingIslandDefense/GameplayPrep_20261109_155545",
+    "navAsset": "Assets/Experiments/FloatingIslandDefense/GameplayPrep_20261109_155545/ResidentWalkableNavigation.asset",
+    "error": "",
+    "actualUnityExecution": true,
+    "sourceSceneUnchanged": true,
+    "navigationAboveWater": true,
+    "allRoutesPassed": false,
+    "groundColliders": 25,
+    "buildingColliders": 92,
+    "skippedMeshes": 519,
+    "navTriangles": 362,
+    "waterLevel": 5.053956508636475,
+    "repairs": [
+        {
+            "name": "Tower_2_AO.001_0",
+            "before": {
+                "x": 0.07999999821186066,
+                "y": 0.0,
+                "z": 0.03999999910593033
+            },
+            "after": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "name": "House_4_AO.002_0",
+            "before": {
+                "x": -5.21999979019165,
+                "y": 0.0,
+                "z": 8.489999771118164
+            },
+            "after": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ],
+    "routes": [
+        {
+            "from": "mff_island_large_0",
+            "to": "mff_stone_path_0.001_0",
+            "status": "No complete connection; review actual geometry. No automatic link was added.",
+            "startSampled": false,
+            "endSampled": true,
+            "complete": false,
+            "start": {
+                "x": Infinity,
+                "y": Infinity,
+                "z": Infinity
+            },
+            "end": {
+                "x": -7.346148490905762,
+                "y": 6.620103359222412,
+                "z": -3.6000003814697266
+            }
+        },
+        {
+            "from": "mff_island_large_0",
+            "to": "Castle-stairs.001_0",
+            "status": "No complete connection; review actual geometry. No automatic link was added.",
+            "startSampled": false,
+            "endSampled": true,
+            "complete": false,
+            "start": {
+                "x": Infinity,
+                "y": Infinity,
+                "z": Infinity
+            },
+            "end": {
+                "x": 21.63985252380371,
+                "y": 15.236041069030762,
+                "z": 1.600000023841858
+            }
+        },
+        {
+            "from": "Castle-stairs.001_0",
+            "to": "Castle-bridge.001_0",
+            "status": "No complete connection; review actual geometry. No automatic link was added.",
+            "startSampled": true,
+            "endSampled": true,
+            "complete": false,
+            "start": {
+                "x": 21.63985252380371,
+                "y": 15.236041069030762,
+                "z": 1.600000023841858
+            },
+            "end": {
+                "x": 8.373335838317871,
+                "y": 11.639333724975586,
+                "z": -3.6066553592681885
+            }
+        },
+        {
+            "from": "mff_island_large_0",
+            "to": "Bridge-wooden-dark.001_0",
+            "status": "No complete connection; review actual geometry. No automatic link was added.",
+            "startSampled": false,
+            "endSampled": false,
+            "complete": false,
+            "start": {
+                "x": Infinity,
+                "y": Infinity,
+                "z": Infinity
+            },
+            "end": {
+                "x": Infinity,
+                "y": Infinity,
+                "z": Infinity
+            }
+        },
+        {
+            "from": "Bridge-wooden-dark.001_0",
+            "to": "mff_island_small_0",
+            "status": "No complete connection; review actual geometry. No automatic link was added.",
+            "startSampled": false,
+            "endSampled": true,
+            "complete": false,
+            "start": {
+                "x": Infinity,
+                "y": Infinity,
+                "z": Infinity
+            },
+            "end": {
+                "x": -8.837260246276855,
+                "y": 6.479590892791748,
+                "z": -3.0
+            }
+        }
+    ],
+    "raycasts": [
+        {
+            "mesh": "mff_island_large_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_island_small_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_8_AO.003_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_7_AO.003_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_7_AO.004_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_8_AO.004_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_0.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_1.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_0.002_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_1.002_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_1.003_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_7_AO.019_0",
+            "hit": true
+        },
+        {
+            "mesh": "Castle-stairs.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_3_AO.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "Castle-stairs.002_0",
+            "hit": true
+        },
+        {
+            "mesh": "Castle-stairs.003_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_7_AO.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_5_AO.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "Bridge-wooden-dark.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "Castle-bridge.001_0",
+            "hit": true
+        },
+        {
+            "mesh": "Castle-bridge.003_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_7_AO.002_0",
+            "hit": true
+        },
+        {
+            "mesh": "HouseBase_5_AO.002_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_1.004_0",
+            "hit": true
+        },
+        {
+            "mesh": "mff_stone_path_0.000_0",
+            "hit": true
+        }
+    ],
+    "messages": [],
+    "spawn": {
+        "actualUnityInspection": true,
+        "found": true,
+        "groundSupported": true,
+        "clearance": true,
+        "onNavigation": true,
+        "edgeMarginPassed": true,
+        "passed": true,
+        "position": {
+            "x": 8.89999771118164,
+            "y": 11.906393051147461,
+            "z": -0.8999972343444824
+        },
+        "forward": {
+            "x": -0.982819676399231,
+            "y": 0.0,
+            "z": -0.18456804752349854
+        },
+        "groundPoint": {
+            "x": 8.899994850158691,
+            "y": 11.826393127441406,
+            "z": -0.8999940156936646
+        },
+        "nearestEdgeDistance": 1.1302398443222046,
+        "groundMesh": "mff_island_large_0",
+        "error": ""
+    },
+    "boundaries": {
+        "boundarySegments": 768,
+        "samplePositions": [
+            {
+                "x": -4.5,
+                "y": 6.789334297180176,
+                "z": 0.0
+            },
+            {
+                "x": -11.40000057220459,
+                "y": 6.189333915710449,
+                "z": -0.14999961853027344
+            },
+            {
+                "x": -7.449999809265137,
+                "y": 6.6143341064453125,
+                "z": -3.450000286102295
+            },
+            {
+                "x": -9.0,
+                "y": 6.4893341064453125,
+                "z": -3.0
+            },
+            {
+                "x": -0.9499998092651367,
+                "y": 7.089334011077881,
+                "z": -0.75
+            },
+            {
+                "x": 7.75,
+                "y": 12.089334487915039,
+                "z": -17.850000381469727
+            },
+            {
+                "x": 4.900000095367432,
+                "y": 11.489334106445313,
+                "z": -16.850000381469727
+            },
+            {
+                "x": 6.350000381469727,
+                "y": 11.31433391571045,
+                "z": -14.100000381469727
+            },
+            {
+                "x": 4.350000381469727,
+                "y": 10.91433334350586,
+                "z": -13.649999618530273
+            },
+            {
+                "x": 6.800000190734863,
+                "y": 9.014333724975586,
+                "z": -6.100000381469727
+            },
+            {
+                "x": 15.950000762939453,
+                "y": 14.589334487915039,
+                "z": 0.0
+            },
+            {
+                "x": 18.200000762939453,
+                "y": 13.164334297180176,
+                "z": -13.600000381469727
+            },
+            {
+                "x": 8.0,
+                "y": 11.364334106445313,
+                "z": -13.100000381469727
+            },
+            {
+                "x": 11.649999618530273,
+                "y": 11.289334297180176,
+                "z": -9.850000381469727
+            },
+            {
+                "x": 8.350000381469727,
+                "y": 11.464334487915039,
+                "z": -7.900000095367432
+            },
+            {
+                "x": 15.75,
+                "y": 12.41433334350586,
+                "z": -12.399999618530273
+            },
+            {
+                "x": 25.600000381469727,
+                "y": 15.389333724975586,
+                "z": -11.350000381469727
+            },
+            {
+                "x": 18.649999618530273,
+                "y": 15.239334106445313,
+                "z": -5.699999809265137
+            },
+            {
+                "x": 19.549999237060547,
+                "y": 15.289334297180176,
+                "z": -5.849999904632568
+            },
+            {
+                "x": 8.25,
+                "y": 11.639333724975586,
+                "z": -3.15000057220459
+            },
+            {
+                "x": 8.550000190734863,
+                "y": 11.664334297180176,
+                "z": -6.699999809265137
+            },
+            {
+                "x": 9.399999618530273,
+                "y": 8.839333534240723,
+                "z": -4.600000381469727
+            },
+            {
+                "x": 7.700000286102295,
+                "y": 8.514333724975586,
+                "z": -4.800000190734863
+            },
+            {
+                "x": 17.700000762939453,
+                "y": 15.089334487915039,
+                "z": -3.450000286102295
+            },
+            {
+                "x": 18.799999237060547,
+                "y": 15.18933391571045,
+                "z": -4.050000190734863
+            },
+            {
+                "x": 7.300000190734863,
+                "y": 8.739334106445313,
+                "z": -3.1999998092651367
+            },
+            {
+                "x": 1.3000000715255737,
+                "y": 7.689333915710449,
+                "z": -2.750000476837158
+            },
+            {
+                "x": 12.300000190734863,
+                "y": 14.639333724975586,
+                "z": -2.3500003814697266
+            },
+            {
+                "x": 19.149999618530273,
+                "y": 15.239334106445313,
+                "z": -1.0500001907348633
+            },
+            {
+                "x": 21.0,
+                "y": 15.289334297180176,
+                "z": -1.6000003814697266
+            },
+            {
+                "x": 8.399999618530273,
+                "y": 11.66433334350586,
+                "z": -2.450000762939453
+            },
+            {
+                "x": 15.899999618530273,
+                "y": 14.914334297180176,
+                "z": -1.0
+            },
+            {
+                "x": 0.0,
+                "y": 7.139333724975586,
+                "z": -0.5500001907348633
+            },
+            {
+                "x": 4.449999809265137,
+                "y": 8.189334869384766,
+                "z": -0.8999996185302734
+            },
+            {
+                "x": 0.6000000238418579,
+                "y": 9.714334487915039,
+                "z": -10.300000190734863
+            },
+            {
+                "x": 26.5,
+                "y": 15.389333724975586,
+                "z": -2.4499998092651367
+            },
+            {
+                "x": 27.400001525878906,
+                "y": 15.389333724975586,
+                "z": -5.150000095367432
+            },
+            {
+                "x": -5.699999809265137,
+                "y": 5.839334011077881,
+                "z": 4.75
+            },
+            {
+                "x": -8.399999618530273,
+                "y": 5.939333915710449,
+                "z": 3.3000001907348633
+            },
+            {
+                "x": 4.600000381469727,
+                "y": 8.014333724975586,
+                "z": 0.3499999940395355
+            },
+            {
+                "x": 12.850000381469727,
+                "y": 13.239334106445313,
+                "z": 1.7000000476837158
+            },
+            {
+                "x": 15.950000762939453,
+                "y": 14.589334487915039,
+                "z": 0.0
+            },
+            {
+                "x": 19.350000381469727,
+                "y": 15.314334869384766,
+                "z": 1.600000023841858
+            },
+            {
+                "x": 6.900000095367432,
+                "y": 8.489334106445313,
+                "z": 1.5
+            },
+            {
+                "x": 14.649999618530273,
+                "y": 8.989334106445313,
+                "z": 10.399999618530273
+            },
+            {
+                "x": 11.800000190734863,
+                "y": 8.639333724975586,
+                "z": 10.0
+            },
+            {
+                "x": 6.400000095367432,
+                "y": 7.814333915710449,
+                "z": 2.75
+            },
+            {
+                "x": 5.150000095367432,
+                "y": 7.8643341064453125,
+                "z": 8.25
+            },
+            {
+                "x": 18.100000381469727,
+                "y": 16.189334869384766,
+                "z": 7.25
+            },
+            {
+                "x": 19.200000762939453,
+                "y": 15.589334487915039,
+                "z": 3.3000001907348633
+            },
+            {
+                "x": 18.5,
+                "y": 16.239334106445313,
+                "z": 7.400000095367432
+            },
+            {
+                "x": 11.800000190734863,
+                "y": 12.639333724975586,
+                "z": 3.0
+            },
+            {
+                "x": 13.0,
+                "y": 12.91433334350586,
+                "z": 8.65000057220459
+            },
+            {
+                "x": 15.300000190734863,
+                "y": 13.28933334350586,
+                "z": 4.099999904632568
+            },
+            {
+                "x": 10.5,
+                "y": 12.864334106445313,
+                "z": 4.050000190734863
+            },
+            {
+                "x": 22.25,
+                "y": 15.414334297180176,
+                "z": 3.8499999046325684
+            },
+            {
+                "x": 24.600000381469727,
+                "y": 15.639333724975586,
+                "z": 4.050000190734863
+            },
+            {
+                "x": 22.799999237060547,
+                "y": 15.539334297180176,
+                "z": 4.099999904632568
+            },
+            {
+                "x": 23.549999237060547,
+                "y": 15.514333724975586,
+                "z": 4.5
+            },
+            {
+                "x": 19.600000381469727,
+                "y": 16.239334106445313,
+                "z": 8.0
+            },
+            {
+                "x": 22.5,
+                "y": 15.764333724975586,
+                "z": 9.40000057220459
+            },
+            {
+                "x": 25.200000762939453,
+                "y": 15.81433391571045,
+                "z": 4.450000286102295
+            },
+            {
+                "x": 27.25,
+                "y": 15.764333724975586,
+                "z": 5.650000095367432
+            },
+            {
+                "x": 26.75,
+                "y": 15.864334106445313,
+                "z": 7.25
+            }
+        ],
+        "explanation": "NavMesh boundaries include island rims, obstacles and disconnected surfaces. These samples are review locations, not proof of a fall. No barriers or links were added."
+    },
+    "navigationSupport": {
+        "testedNavMeshTriangles": 362,
+        "unsupportedSamples": 13,
+        "unsupportedPositions": [
+            {
+                "x": 1.6333333253860474,
+                "y": 8.43933391571045,
+                "z": -5.366666316986084
+            },
+            {
+                "x": 3.6666667461395264,
+                "y": 7.65600061416626,
+                "z": 0.7333333492279053
+            },
+            {
+                "x": 4.266666889190674,
+                "y": 7.689333438873291,
+                "z": 1.2333333492279053
+            },
+            {
+                "x": 23.46666717529297,
+                "y": 15.539334297180176,
+                "z": 1.0666667222976685
+            },
+            {
+                "x": 6.900000095367432,
+                "y": 8.589333534240723,
+                "z": 1.399999976158142
+            },
+            {
+                "x": 3.2666666507720947,
+                "y": 7.3560004234313965,
+                "z": 1.7333332300186157
+            },
+            {
+                "x": 4.866666793823242,
+                "y": 7.539333820343018,
+                "z": 2.566666603088379
+            },
+            {
+                "x": 13.866665840148926,
+                "y": 13.139334678649902,
+                "z": 2.566666603088379
+            },
+            {
+                "x": 13.133334159851074,
+                "y": 12.839335441589355,
+                "z": 3.066666603088379
+            },
+            {
+                "x": 14.233333587646484,
+                "y": 12.989334106445313,
+                "z": 3.3333332538604736
+            },
+            {
+                "x": 13.833333015441895,
+                "y": 13.055999755859375,
+                "z": 4.233333587646484
+            },
+            {
+                "x": 20.433334350585938,
+                "y": 16.006000518798828,
+                "z": 8.5
+            },
+            {
+                "x": 21.233333587646484,
+                "y": 15.839333534240723,
+                "z": 7.933332920074463
+            }
+        ]
+    },
+    "stage1": true,
+    "protectedBaseline": [
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/license.txt",
+            "sha256": "e4b90d7b6afd2c6fd964bad35da4a06404fe6ca862eca1d102d9ba60e8e7b567"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/scene.bin",
+            "sha256": "e5d364b02217a6ace424f56f558254d098e74747b8ab2344960bcd18996413a8"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/scene.gltf",
+            "sha256": "f39a38211c1032fb6f8ce0cd86e7b52d461465cc816cc1735a62fc9d535cb0c9"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/bench_mat_baseColor.png",
+            "sha256": "5ac827455e1a9f3f69e3b3f44c0677fe02db4c76fe3ce0415646aa5d257e6645"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/color.003_baseColor.png",
+            "sha256": "f5aa9007c367ac945c26e85674ba977fdc3f6e83f66752074ae8c8811600f268"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/House_1_AO_tex_baseColor.png",
+            "sha256": "cdd4ef3b7ff87fe33b76e95b5adc287d691ce43b15fe1da0f725e5a01aed618e"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/House_2_AO_tex_baseColor.png",
+            "sha256": "eb6303f582c965919807e9cd929d6a105c91ccb3480dd68273d10c9741e156d9"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/House_3_AO_tex_baseColor.png",
+            "sha256": "f60e1e9cf53d6f4a884452566e6d3d04f344c869141f2c7935aeef8926670a36"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/House_4_AO_tex_baseColor.png",
+            "sha256": "5e92c0b25f557ee62104a9a5d7b7793dcb7ef9b8547a992d6597a81677259c72"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.001_baseColor.jpeg",
+            "sha256": "3318226955f4c10baeed8db2ece83699dc25bcc5ce86893b463042b4d3765fa2"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.003_baseColor.jpeg",
+            "sha256": "50c25d79c93887403586d7d8d91a03868550d914e96ad8f63b6ba1092abe9d5c"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.007_baseColor.jpeg",
+            "sha256": "a46f04eaff1e49c43cb5fc6ab208f8f929876000c42516100c278f70f608295a"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.008_baseColor.png",
+            "sha256": "b0f6c098d43f208e3b168704603c390ae997091b37f57d8d5455ad991e7a632a"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.009_baseColor.png",
+            "sha256": "63f595022d7d566f84fc19b174a4413c1670d514f6f5fd424fab84615e91e183"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.012_baseColor.png",
+            "sha256": "01af56797f280c97506c6af725aef971cd7538872e609d0d30dc3bf37edd0e82"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.013_baseColor.png",
+            "sha256": "848be8b3508d5b8cab2896007f5e974dd70173c9a0296e024bbb1e232bb700f9"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.014_baseColor.png",
+            "sha256": "eb7427141a24248fed964b35f6624421dfb758858f24b52dffa912039cc0464c"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.017_baseColor.jpeg",
+            "sha256": "187b8c158938999255550aef3acc1001903d85b98f1430861889177bd4fd6e2a"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.020_baseColor.png",
+            "sha256": "89fa5c1adedb8594c37436bcd4a4ac67a3836280725566784cad293500990c6d"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.021_baseColor.png",
+            "sha256": "a11efde16c04118eeecfae2a8dea12eab140fb8a70a476cac56992ba8c5a6b52"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.024_baseColor.png",
+            "sha256": "04a0870aea07a645397fe556a60bb4bd37decad6915664a5f0a2ae4b16b6e21c"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.025_baseColor.png",
+            "sha256": "d741da056430ff0ca845bb905387bb1d32fcea5003f1df3cae52b4d735bf8672"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.026_baseColor.png",
+            "sha256": "2d81690fb5f5390a507e8d11f2ee7b14c24a4908c86809a3f161c9fa6642b3d6"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.028_baseColor.png",
+            "sha256": "64773ab2f009f0817243eb3b9b9ca4e233d6df45d8e184ede004d5a2befa86d1"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.029_baseColor.png",
+            "sha256": "9bc539e3da8a34cb4a74e10a90d3dbf5163cadbe02108a91a4efcc1bb78dbdcb"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.031_baseColor.png",
+            "sha256": "3845a7c0332829f356f4fef7c3df9b9bff5e96cdd5eb9587f6a9382daa981f98"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.032_baseColor.png",
+            "sha256": "a6e22c4a80702f1583ea9c190ae5ff2168b3c66e265e4ea184ff579c8a7ee186"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.033_baseColor.png",
+            "sha256": "14a90c3f13397bbf0db1d7f8e9031118210f9bcf2aeba4e8141dffe4b6abb654"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.034_baseColor.png",
+            "sha256": "82396ddda670987764892911a90f28023368f44ad31c2d8fb7583106a986825a"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.035_baseColor.png",
+            "sha256": "0a8dbe46ecd099ddf7d398d6d6207ac33cbb3dfb467adc0540ac92ce9ea005bb"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.036_baseColor.png",
+            "sha256": "85fce3a0895532c4f096b5bd5e42a34e8b5b0bfc158d64a0b794ae41e2256b9f"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.037_baseColor.png",
+            "sha256": "eb28d20613d11a5de48694a2bafb426f21047bbcca339d1684d35f4c61af26f8"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.037_emissive.png",
+            "sha256": "7e6abe3eb8bdd6a98f06a9149a821cf5588b979ecb6dd36a1e5aa1adfc2b27b7"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.037_metallicRoughness.png",
+            "sha256": "fef4f803a3e702f153bbbb3b0ca180799802a403f5cb19f6115f5320ca39a6e4"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material.038_baseColor.png",
+            "sha256": "fa9a37b53c46332f747f2790172e3e582b777cf0499461fe46ddd3d10d6daa8d"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Material_baseColor.png",
+            "sha256": "c29e67b7f97790c719987c699c45a7afcce7489d51026559b6bfe40a7cedbaad"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/medievalfantasyforest_unwrap_baseColor.png",
+            "sha256": "5ea011b17075cd7e1d96133d73ace096dd6217fe2bc061aff2e3b1d2fb6cf667"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Objects_baseColor.png",
+            "sha256": "5485921f4951b1ae98fc19622f58e5e7c88ab0e1e4cdf564308b4249f317d7dc"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/pulley_mat.001_baseColor.png",
+            "sha256": "ef6fa141b437fbb2c21d019713c205cd4e7b4721c7bb711e20b2ec9cfe0c2ce8"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Ravens.001_baseColor.png",
+            "sha256": "f29418bb78e26cd0dc5f1f5359ad1c9ab0c3dd069b0fd6d1b6e9d402a867791f"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/StoneWall_baseColor.png",
+            "sha256": "e72eabfa0e39f5eb08bdfac3ece62a64c88263485b9697d99e272cc29c2b8cb5"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Stone_Circle_Mat_baseColor.png",
+            "sha256": "b9e9c0e01fac0f2545c2fb35ccdd5bb5d68bfb2a7a76bd5ad81405bbf0d7b097"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Tower_tex_1_baseColor.png",
+            "sha256": "9508aea0705fa7f946f958c55a06995fbbf5c38fc877b9486b0e470606a156e8"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Tower_tex_2_baseColor.png",
+            "sha256": "7211cab3cab1f58fa3bf7cb1d0f9a5f9cba74b81a767ac162ab0f62b381ebce7"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Tower_tex_3_baseColor.png",
+            "sha256": "49ff8a428406447fa197ee896e4d8105ab43f087d99f36f6dc15ecc3b4841d11"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/well_material.001_baseColor.png",
+            "sha256": "de3c2cc5510bfb2d5e701ea12c4bc799bcb63932af38d9c67fa8e768a09cc7a8"
+        },
+        {
+            "path": "Assets/ImportedAssets/Sketchfab/issum_the_town_on_capital_isle/textures/Wizard_emissive.png",
+            "sha256": "e002f6319bfee403d4e5e5d1407b066158f33d5d936cac6c6f09db0f489d7ed1"
+        },
+        {
+            "path": "Assets/Art/Characters/IslandSurvivor_Rigged.fbx",
+            "sha256": "93a9ee0a67ae69b2d815050234acad2004c3b8af7d294b916e52609c8195eb71"
+        },
+        {
+            "path": "Assets/Prefabs/Player_IslandSurvivor.prefab",
+            "sha256": "f48ac942335927e684a4889876a645eda265e96b12d87b033a1e4aef6d209d9d"
+        },
+        {
+            "path": "Assets/Scenes/IslandSurvivalMain.unity",
+            "sha256": "77466fcf2446ec24b6caff347aeab37821ae9c2df429a3021b0a64f14fb0d409"
+        },
+        {
+            "path": "Assets/Scenes/SampleScene.unity",
+            "sha256": "3cc181a88b71ff34bedbb462d57fc570bf383efbcc9fbe197173811e56e6f62d"
+        },
+        {
+            "path": "Assets/Scripts/Player/PlayerController.cs",
+            "sha256": "b1b1d036d5b09ae07ef9057e6b4f839183963c5e607378ca8cf13def858313a3"
+        },
+        {
+            "path": "Assets/Settings/Mobile_RPAsset.asset",
+            "sha256": "8d551911e1e411b063203e4ee970b4c1bcc209dc561aa7ecfe8824f85c2498f4"
+        },
+        {
+            "path": "Assets/Settings/Mobile_Renderer.asset",
+            "sha256": "aa93274c9521fa941170becec9e87c5fa36b8587eefd5eeb5c0eed0d1d4b1dbe"
+        },
+        {
+            "path": "Assets/Settings/PC_RPAsset.asset",
+            "sha256": "92cc0975c4ebe398f323d43dc6f68690ae1ae019948bd6491e7542a20f740ace"
+        },
+        {
+            "path": "Assets/Settings/PC_Renderer.asset",
+            "sha256": "3d0b01d8ded3327263b6690be128a3de58d17c514943ae42fe743a3e084a9c79"
+        },
+        {
+            "path": "Packages/manifest.json",
+            "sha256": "c5c6a04f1421e1236faa015e3f7e2f357032ab4707bad4cab14164cba2e20702"
+        },
+        {
+            "path": "ProjectSettings/EditorBuildSettings.asset",
+            "sha256": "2d83068f0385b2e691359abc26c1c04b3c1c517271d9169a9b283310984ca691"
+        },
+        {
+            "path": "ProjectSettings/GraphicsSettings.asset",
+            "sha256": "674353be91a9a32dfa24e4db263f11105ee6c82ff20cc346bc150eb4903b33ff"
+        },
+        {
+            "path": "ProjectSettings/ProjectSettings.asset",
+            "sha256": "52860b0e238a8381ca3f0fc44a5502b403b1b8679c38e4c66a247c1c1c9a6349"
+        },
+        {
+            "path": "ProjectSettings/QualitySettings.asset",
+            "sha256": "7fa3e21095b718cecea9e9befeb6d56aced5eca369a1c5844214fc3e1ed7f415"
+        }
+    ]
+}

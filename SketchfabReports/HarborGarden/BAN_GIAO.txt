@@ -1,0 +1,42 @@
+ISLAND LIFE — VƯỜN VÀ SINH HOẠT CẢNG — 29/11/2026
+
+PHẠM VI VÀ KẾT QUẢ
+Scene: Assets/Scenes/IslandLifeFinal.unity.
+Gốc riêng: Island Life • Vườn và sinh hoạt cảng.
+Khảo sát x=-40..-21, z=-5..16; thêm trang trí trên đất khô, không mở rộng bờ hay thay cao độ trong lượt này.
+- Nền đất–cỏ PBR nâng 0,018 m trên mesh gốc, chuyển tiếp mềm ở mép. Tuyến đất qua X/Z (-29;3), (-27;5), (-26;8), (-24;10).
+- 4 cây, 14 bụi, 750 cụm cỏ, 65 cụm hoa và 45 cụm sỏi. Chi tiết nhỏ gộp 4 mesh.
+- 6 đạo cụ nghề biển: 2 giàn phơi cá, 2 thùng hàng, 2 thùng gỗ. Có 6 BoxCollider riêng, đặt tránh cửa, điểm cập bến và đường home/work của NPC.
+- 2 chim bay cảng dùng mesh và hệ chuyển động CoastalAtmosphere sẵn có. Giữ 6 chim cũ, tổng 8. Không thêm AI hoặc thay NPC.
+- Tái sử dụng mesh Blender EastMeadowGrass/WaystoneCluster, Assets/Art và material hiện có; không tải asset, không dùng dịch vụ tạo model trả phí.
+Asset mới: Assets/IslandLifeFinal/HarborGarden (Meshes, Materials, Prefabs/HarborGarden.prefab).
+Công cụ mới: Assets/Editor/IslandHarborGarden.cs và HarborGardenCheck.cs, kèm .meta. Không sửa script runtime cũ.
+Seed cảnh quan 291130, đạo cụ 291131.
+
+SAO LƯU / PHỤC HỒI
+Backups/HarborGarden-before-20261129_233820/IslandLifeFinal.unity và .meta.
+Mốc này giữ cả Vọng Triều, bờ Đông và Tây Nam của các lượt trước.
+Tắt/bật gốc mới trong Hierarchy để so sánh hình ảnh. Để hoàn tác đầy đủ, thoát Play, đóng Scene, chép Scene và .meta từ mốc trên về Assets/Scenes rồi mở lại.
+Không chỉ xóa riêng gốc khi chưa gỡ hai tham chiếu chim mới trong CoastalAtmosphere: hệ chuyển động đang tham chiếu chúng. Phục hồi Scene từ backup sẽ hoàn tác đồng thời các tham chiếu này.
+
+KIỂM TRA
+Play.txt cuối: Passed=True, RuntimeErrors=0.
+100 NPC, 126 cửa, ba góc nhìn hợp lệ; material/shader được kiểm tra, không có lỗi màu do shader thiếu.
+717 điểm đo nền: độ lệch cao nhất 0,018 m. NavMesh có đường nối hoàn chỉnh giữa hai đầu tuyến cảng.
+2 chim mới được kiểm tra có thay đổi vị trí qua thời gian Play; không chỉ là mô hình đứng yên.
+Regression ngày đầu: 9/9 đạt; 119 coastal agents được kiểm tra; 0 runtime errors/navigation warnings. Bao gồm nhiệm vụ, giao hàng, thưởng, lưu/nạp, hoàng hôn, ngày hai, câu cá và khám phá.
+EditorBuildSettings được sao lưu rồi phục hồi sau regression.
+Preservation.json: không mất record cũ; Transform, collider và NavMeshSettings cũ không đổi. Chỉ đổi danh sách Scene roots và thêm đúng hai Transform vào mảng birds của CoastalAtmosphere. 88 record mới, 6 collider mới cho đạo cụ.
+Đã xem before.png và after.png cùng camera. Finish.log là lượt kiểm tra cuối thành công; Build.log giữ lịch sử lần kiểm tra trước chưa đạt do điều kiện khoảng trống của mesh gộp hoa/cỏ, đã sửa trong cùng phạm vi.
+
+GIỚI HẠN
+Chưa đo FPS, chưa chơi bằng bàn phím đủ vòng cảng hoặc thử thuyền thủ công. Phép kiểm tra NavMesh và nhiệm vụ tự động không thay thế việc đi thử thực tế.
+Không thay nhà, hải đăng, ánh sáng toàn bản đồ, đảo phụ hay giao diện trong lượt này. Các warning API cũ chưa dọn.
+Chưa ghi PROGRESS.md vì chưa có xác nhận “đạt”.
+
+CÁCH XEM
+1. Mở Assets/Scenes/IslandLifeFinal.unity.
+2. Tìm “Vườn và sinh hoạt cảng” trong Hierarchy, chọn gốc, chuyển tab Scene rồi nhấn F.
+3. Bấm Play, đi từ chợ lên khu hải đăng, vòng qua vườn và giàn phơi cá rồi quay về bến. Kiểm tra chỗ hẹp, cửa và khả năng cập thuyền; G đổi góc nhìn.
+4. Quan sát chim bay trên cảng. Đối chiếu before.png / after.png.
+5. Phản hồi “đạt” hoặc “sửa: ...” trước hạng mục kế tiếp.

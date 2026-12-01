@@ -1,0 +1,62 @@
+{
+    "actualUnityInspection": true,
+    "applied": false,
+    "calibrationPassed": true,
+    "rollbackVerified": true,
+    "finalHeightError": 0.0,
+    "relativeHeightError": 0.0,
+    "overallGameplayStatus": "Play/input and full route validation are separate; no overall PASS is claimed by calibration.",
+    "scene": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "referenceMesh": "Cube.000_0",
+    "referenceExclusions": "Connected component 0 wizard hat; 10 staff shaft; 11 staff crystal. Verified in geometry inspection. Body includes head, torso/robe, arms, hands and feet. Map mesh is never modified.",
+    "navAsset": "",
+    "error": "",
+    "npcBodyHeight": 0.46193408966064453,
+    "npcWholeMeshHeight": 0.5730372667312622,
+    "playerBodyBefore": 2.187005043029785,
+    "playerBodyAfter": 0.46193408966064453,
+    "visualFactorBefore": 1.0,
+    "visualFactorAfter": 0.21121765673160553,
+    "rootScaleBefore": {
+        "x": 0.9999999403953552,
+        "y": 1.0,
+        "z": 0.9999999403953552
+    },
+    "rootScaleAfter": {
+        "x": 0.9999999403953552,
+        "y": 1.0,
+        "z": 0.9999999403953552
+    },
+    "capsuleCenterBefore": {
+        "x": 0.0,
+        "y": 0.8999999761581421,
+        "z": 0.0
+    },
+    "capsuleCenterAfter": {
+        "x": 0.0,
+        "y": 0.23096704483032227,
+        "z": 0.0
+    },
+    "eyeLocalPosition": {
+        "x": 0.0,
+        "y": 0.4157406687736511,
+        "z": 0.0
+    },
+    "capsuleHeightBefore": 1.7999999523162842,
+    "capsuleHeightAfter": 0.46193408966064453,
+    "capsuleRadiusBefore": 0.3499999940395355,
+    "capsuleRadiusAfter": 0.08982051908969879,
+    "walkBefore": 3.5999999046325684,
+    "walkAfter": 0.7603835463523865,
+    "runAfter": 1.3517930507659912,
+    "gravityAfter": -4.224353313446045,
+    "jumpAfter": 0.23233942687511444,
+    "interactionAfter": 0.5491659045219421,
+    "notes": [
+        "Unity measurement test: height 2.187005 with oversized hat ignored; at 0.5 × 0.75 expected 0.8201269, measured 0.820127, old BakeMesh overload 0.592517853.",
+        "Rejected missing reference, zero/NaN/infinite height and zero parent scale.",
+        "Measured world-space bounds from body vertices. Wizard hat/staff and separate Player hair, hat, cape, basket and weapons are excluded.",
+        "Animator moved with its original relative child paths; animation events forwarded by IssumAnimationRelay. Existing mesh/material/controller assets retained.",
+        "Unity rollback test passed: forced failure after application, then restored original scene bytes and live Player/capsule/eye/Animator configuration."
+    ]
+}

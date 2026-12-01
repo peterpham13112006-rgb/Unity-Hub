@@ -1,0 +1,12 @@
+NGUỒN CÂY THÔNG
+
+Nguồn đã có trong dự án do người dùng nhập:
+Assets/low-poly-nature-pack-1000-game-assets/source/Nature_Library_1087.glb
+
+Kiểm tra GLB trực tiếp: 95 node tree_spruce_01..95; geometry có POSITION, NORMAL và COLOR_0.
+Các mesh gần được dùng: tree_spruce_03 (4.080 đỉnh), tree_spruce_05 (3.384 đỉnh), tree_spruce_12 (3.672 đỉnh).
+Mesh xa: tree_spruce_30 (1.781 đỉnh), chuẩn hóa chiều cao và bề rộng theo mẫu gần để giảm đổi dáng khi chuyển LOD.
+Material gốc có tên Nature | face colors, roughness 0,95. Material URP mới giữ màu đỉnh, độ bóng thấp, có bóng và gió ngọn nhẹ.
+
+Không tải asset từ bên ngoài và không suy đoán giấy phép CC0 của gói người dùng cung cấp. Giữ thông tin nguồn/giấy phép đi kèm gói nhập ban đầu.
+Shader PineVertexPBR.shader và công cụ Editor là mã tạo trong dự án; không tạo model thử nghiệm hoặc Scene demo.

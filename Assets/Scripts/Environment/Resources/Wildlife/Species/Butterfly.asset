@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468f1316e30f565d81c6eb17f0553d6f, type: 3}
+  m_Name: Butterfly
+  m_EditorClassIdentifier: 
+  habitat: 3
+  speed: 0.6
+  fleeSpeed: 1.1
+  turnSpeed: 8
+  minimumDepth: 0.5
+  swimDepth: 0.8
+  bodyRadius: 0.22
+  halfHeight: 0.12
+  fleeDistance: 5
+  shoreWidth: 9
+  shoreElevation: 3
+  flightHeight: 1.5
+  maximumPopulation: 12
+  viewDistance: 95
+  oceanOnly: 0
+  canBreach: 0
+  kind: 10

@@ -1,0 +1,43 @@
+{
+    "scene": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "actualUnityInspection": true,
+    "passed": false,
+    "errors": [
+        "NavMesh ground support failed: 13 unsupported out of 362 sampled triangles.",
+        "Navigation route unresolved: mff_island_large_0 -> mff_stone_path_0.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: mff_island_large_0 -> Castle-stairs.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: Castle-stairs.001_0 -> Castle-bridge.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: mff_island_large_0 -> Bridge-wooden-dark.001_0: No complete connection; review actual geometry. No automatic link was added.",
+        "Navigation route unresolved: Bridge-wooden-dark.001_0 -> mff_island_small_0: No complete connection; review actual geometry. No automatic link was added."
+    ],
+    "spawn": {
+        "actualUnityInspection": true,
+        "found": true,
+        "groundSupported": true,
+        "clearance": true,
+        "onNavigation": true,
+        "edgeMarginPassed": true,
+        "passed": true,
+        "position": {
+            "x": 8.89999771118164,
+            "y": 11.906393051147461,
+            "z": -0.8999972343444824
+        },
+        "forward": {
+            "x": -0.982819676399231,
+            "y": 0.0,
+            "z": -0.18456804752349854
+        },
+        "groundPoint": {
+            "x": 8.899994850158691,
+            "y": 11.826393127441406,
+            "z": -0.8999940156936646
+        },
+        "nearestEdgeDistance": 1.1302398443222046,
+        "groundMesh": "mff_island_large_0",
+        "error": ""
+    },
+    "groundRaycasts": 25,
+    "routes": 5,
+    "navTriangles": 362
+}

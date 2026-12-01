@@ -1,0 +1,83 @@
+{
+    "unityVersion": "6000.6.7f1",
+    "scenePath": "Assets/Scenes/SketchfabIslandTest.unity",
+    "timestampUtc": "2026-11-09T07:43:17.4705775Z",
+    "reportFolder": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_074317_470",
+    "actualUnityInspection": true,
+    "structuralChecksPassed": false,
+    "textureBindingsVerified": true,
+    "colliderFeasibilityVerified": true,
+    "visualReviewRequired": true,
+    "visualStatus": "Images must be reviewed by the user; no automatic visual-success claim.",
+    "renderers": 637,
+    "uniqueMeshes": 637,
+    "materials": 48,
+    "matchedSourceImages": 44,
+    "expectedSourceImages": 44,
+    "staticColliders": 0,
+    "skinnedRenderers": 1,
+    "comparedTransforms": 1284,
+    "vertices": 290455,
+    "triangles": 193492,
+    "importedBoundsSize": {
+        "x": 115.4028549194336,
+        "y": 103.62559509277344,
+        "z": 82.46138000488281
+    },
+    "errors": [
+        "Local transform differs from the imported prefab: ImportedRoot/0/30/0/Tower_2_AO.001_0",
+        "Local transform differs from the imported prefab: ImportedRoot/0/33/0/House_4_AO.002_0"
+    ],
+    "warnings": [
+        "No persistent walkable colliders have been added. Temporary feasibility probes do not define walkable areas.",
+        "Texture color, transparency, all buildings/trees and shader appearance require review of the actual PNG captures. Missing optional texture slots are not treated as missing required textures.",
+        "Imported bounds differ from source bind-mesh estimates on axis 1. Check transforms and the skinned Golem in the captures."
+    ],
+    "messagesDuringOperation": [],
+    "captures": [
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_074317_470\\view_1.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.049277082085609436,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_074317_470\\view_2.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.04197847098112106,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_074317_470\\view_3.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.042360417544841766,
+            "magentaLikeFraction": 0.0
+        },
+        {
+            "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumTown_20261109_072425\\20261109_074317_470\\view_4.png",
+            "renderersOutsideFrustum": 0,
+            "nonBackgroundFraction": 0.06750833243131638,
+            "magentaLikeFraction": 0.0
+        }
+    ],
+    "colliderProbes": [
+        {
+            "mesh": "Plane.004_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        },
+        {
+            "mesh": "mff_stone_0.000_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        },
+        {
+            "mesh": "mff_island_large_0",
+            "result": "Static collider created; a triangle-targeted ray hit succeeded. Temporary collider removed.",
+            "readable": true,
+            "rayHit": true
+        }
+    ]
+}

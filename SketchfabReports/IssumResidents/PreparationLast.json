@@ -1,0 +1,1174 @@
+{
+    "scene": "Assets/Scenes/FloatingIslandGameplay.unity",
+    "backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\IssumResidents\\FloatingIslandGameplay.before-20261111_164236_199.unity.bak",
+    "generatedMeshes": "Assets/Experiments/FloatingIslandDefense/IssumResidentMeshes_20261111_164236_199",
+    "error": "",
+    "mapRenderers": 637,
+    "nativeSkins": 1,
+    "nativeAnimationClips": 0,
+    "humans": 34,
+    "living": 29,
+    "installed": 6,
+    "unresolved": 23,
+    "fallen": 5,
+    "saved": true,
+    "protectedFilesVerified": true,
+    "figures": [
+        {
+            "mesh": "archer_m_easy.001_0",
+            "classification": "Guard",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Ansel",
+            "job": "Guard",
+            "home": "House_1_AO.001_0",
+            "work": "Bridge-wooden-dark.001_0",
+            "note": "",
+            "bodyHeight": 0.4567227363586426,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": -7.751062393188477,
+                "y": 6.5932536125183105,
+                "z": -2.6302807331085205
+            },
+            "homePoint": {
+                "x": -7.9201741218566895,
+                "y": 6.600615501403809,
+                "z": -4.00958776473999
+            },
+            "workPoint": {
+                "x": -4.471065998077393,
+                "y": 6.739737033843994,
+                "z": -1.1676667928695679
+            },
+            "socialPoint": {
+                "x": -6.672267913818359,
+                "y": 6.655904769897461,
+                "z": -3.486632823944092
+            }
+        },
+        {
+            "mesh": "archer_m_easy.002_0",
+            "classification": "Guard",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Birgit",
+            "job": "Guard",
+            "home": "House_4_AO.008_0",
+            "work": "Khu phố gần nhà",
+            "note": "",
+            "bodyHeight": 0.4567232131958008,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": 8.302906036376953,
+                "y": 11.61135196685791,
+                "z": -5.495401382446289
+            },
+            "homePoint": {
+                "x": 5.963683128356934,
+                "y": 10.00820541381836,
+                "z": -8.628358840942383
+            },
+            "workPoint": {
+                "x": 6.283045291900635,
+                "y": 10.166688919067383,
+                "z": -9.688241004943848
+            },
+            "socialPoint": {
+                "x": 6.337337017059326,
+                "y": 10.31259822845459,
+                "z": -10.489041328430176
+            }
+        },
+        {
+            "mesh": "Guest_m_3.001_0",
+            "classification": "Merchant",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Oskar",
+            "job": "Resident",
+            "home": "House_4_AO.001_0",
+            "work": "Khu phố gần nhà",
+            "note": "",
+            "bodyHeight": 0.474520206451416,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": -7.9201741218566895,
+                "y": 6.600615501403809,
+                "z": -4.00958776473999
+            },
+            "homePoint": {
+                "x": -6.672267913818359,
+                "y": 6.655904769897461,
+                "z": -3.486632823944092
+            },
+            "workPoint": {
+                "x": -7.864285945892334,
+                "y": 6.605005741119385,
+                "z": -2.6546952724456787
+            },
+            "socialPoint": {
+                "x": -6.217576503753662,
+                "y": 6.6898369789123535,
+                "z": -2.6247551441192627
+            }
+        },
+        {
+            "mesh": "Guest_m_3.002_0",
+            "classification": "Resident",
+            "rig": "Static mesh",
+            "disposition": "Static: no distinct supported spawn or complete home/work/social routes",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "Original feet at (11.33, 6.18, 22.60); distinct clear and supported points within 3 m: 0. Closest NavMesh at (11.17, 8.56, 11.29), distance 11.56 m.",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "Guest_m_4.001_0",
+            "classification": "Carrier",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Joren",
+            "job": "Resident",
+            "home": "House_3_AO.001_0",
+            "work": "Khu phố gần nhà",
+            "note": "",
+            "bodyHeight": 0.474520206451416,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": -6.672267913818359,
+                "y": 6.655904769897461,
+                "z": -3.486632823944092
+            },
+            "homePoint": {
+                "x": -5.908194065093994,
+                "y": 6.41039514541626,
+                "z": -5.0199689865112305
+            },
+            "workPoint": {
+                "x": -7.9201741218566895,
+                "y": 6.600615501403809,
+                "z": -4.00958776473999
+            },
+            "socialPoint": {
+                "x": -8.033946990966797,
+                "y": 6.535146236419678,
+                "z": -3.333338975906372
+            }
+        },
+        {
+            "mesh": "Guest_m_4.002_0",
+            "classification": "Farmer",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Edvin",
+            "job": "Farmer",
+            "home": "House_4_AO.008_0",
+            "work": "Mill-wind.001_0",
+            "note": "",
+            "bodyHeight": 0.4745206832885742,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": 6.776459217071533,
+                "y": 11.44034481048584,
+                "z": -9.3712739944458
+            },
+            "homePoint": {
+                "x": 6.05629825592041,
+                "y": 10.05970287322998,
+                "z": -9.327362060546875
+            },
+            "workPoint": {
+                "x": 6.903006076812744,
+                "y": 11.25411605834961,
+                "z": -13.885054588317871
+            },
+            "socialPoint": {
+                "x": 5.882645606994629,
+                "y": 9.8712797164917,
+                "z": -8.044724464416504
+            }
+        },
+        {
+            "mesh": "Guest_m_1.001_0",
+            "classification": "Resident",
+            "rig": "Static mesh",
+            "disposition": "Installed: native appearance, derived foot rig",
+            "name": "Haldor",
+            "job": "Resident",
+            "home": "House_4_AO.008_0",
+            "work": "Khu phố gần nhà",
+            "note": "",
+            "bodyHeight": 0.47037792205810547,
+            "routeVerified": true,
+            "deformationVerified": true,
+            "spawn": {
+                "x": 3.376843214035034,
+                "y": 9.29616928100586,
+                "z": -8.275019645690918
+            },
+            "homePoint": {
+                "x": 3.4930202960968018,
+                "y": 9.963295936584473,
+                "z": -9.540934562683105
+            },
+            "workPoint": {
+                "x": 2.8542966842651367,
+                "y": 10.098027229309082,
+                "z": -10.768482208251953
+            },
+            "socialPoint": {
+                "x": 3.8451168537139893,
+                "y": 10.16928482055664,
+                "z": -10.999220848083496
+            }
+        },
+        {
+            "mesh": "Cube.000_0",
+            "classification": "Living civilian or court figure",
+            "rig": "Static mesh",
+            "disposition": "Static: authored foot, garment and accessory weights plus walking clips required",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "Guest_f_1.001_0",
+            "classification": "Living civilian or court figure",
+            "rig": "Static mesh",
+            "disposition": "Static: authored foot, garment and accessory weights plus walking clips required",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "Guest_f_2.001_0",
+            "classification": "Living civilian or court figure",
+            "rig": "Static mesh",
+            "disposition": "Static: authored foot, garment and accessory weights plus walking clips required",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "Guest_f_4.001_0",
+            "classification": "Living civilian or court figure",
+            "rig": "Static mesh",
+            "disposition": "Static: authored foot, garment and accessory weights plus walking clips required",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "queen_posed.001_0",
+            "classification": "Living civilian or court figure",
+            "rig": "Static mesh",
+            "disposition": "Static: authored foot, garment and accessory weights plus walking clips required",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.028_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.035_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.037_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.039_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.042_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.043_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.044_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.045_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.048_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.050_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.176_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.178_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.179_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.180_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.181_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.182_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.002_0",
+            "classification": "Living-appearing armed figure",
+            "rig": "Static mesh",
+            "disposition": "Static: baked asymmetric pose or equipment; needs an original-character skeleton, skin weights and neutral locomotion",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.038_0",
+            "classification": "Prone / fallen, condition unknown",
+            "rig": "Static mesh",
+            "disposition": "Excluded from autonomous residents",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.041_0",
+            "classification": "Prone / fallen, condition unknown",
+            "rig": "Static mesh",
+            "disposition": "Excluded from autonomous residents",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.047_0",
+            "classification": "Prone / fallen, condition unknown",
+            "rig": "Static mesh",
+            "disposition": "Excluded from autonomous residents",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.177_0",
+            "classification": "Prone / fallen, condition unknown",
+            "rig": "Static mesh",
+            "disposition": "Excluded from autonomous residents",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        },
+        {
+            "mesh": "VikingShipObjects.003_0",
+            "classification": "Prone / fallen, condition unknown",
+            "rig": "Static mesh",
+            "disposition": "Excluded from autonomous residents",
+            "name": "",
+            "job": "",
+            "home": "",
+            "work": "",
+            "note": "",
+            "bodyHeight": 0.0,
+            "routeVerified": false,
+            "deformationVerified": false,
+            "spawn": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "homePoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "workPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "socialPoint": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        }
+    ]
+}

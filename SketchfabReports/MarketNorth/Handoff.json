@@ -1,0 +1,49 @@
+{
+  "Status": "Chờ người dùng xác nhận đạt",
+  "BeforeExteriorHouses": 39,
+  "AfterExteriorHouses": 43,
+  "NewHouses": 4,
+  "NewTrees": 18,
+  "NewBushes": 20,
+  "NewGrass": 32,
+  "NewGardens": 4,
+  "NewFenceSections": 8,
+  "Region": "Phía bắc phố chợ, bốn nhà quanh Z18.5; đường phố Z16",
+  "EndOfWalkableRoute": [
+    -17.25,
+    21.7
+  ],
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\MarketNorth-before-20261120_235551",
+  "Seed": 20261121,
+  "ChangedProductionFiles": [
+    "Assets/Scenes/IslandLifeFinal.unity",
+    "Assets/Scripts/Environment/MarketNorthLayout.cs",
+    "Assets/Editor/SketchfabIslandTools/IslandLifeMarketNorthTools.cs"
+  ],
+  "Tests": [
+    "Cùng seed hai lần, cùng signature và một cụm",
+    "PlayerController thực với trục input tự động: 144.13m +105.50m +107.69m",
+    "4/4 cửa và phòng: tìm prompt, mở, vào, ra, đóng",
+    "0 lỗi runtime trong lượt kiểm tra",
+    "Nạp lại với controller gốc: không missing script/material lỗi trong cụm",
+    "Không xóa object cũ; chỉ 4 tài liệu cũ đổi đúng phạm vi"
+  ],
+  "WalkedMeters": 357.32,
+  "TransferMismatches": 0,
+  "UserFPSReportPreserved": true,
+  "OriginalControllerRestored": true,
+  "KnownTerrainBoundary": "Bậc ở khoảng Z22.48 đã chặn phép đi thử; đường dừng trước bậc, chưa sửa địa hình này",
+  "Protection": "Menu dựng lại Market Quarter cũ được vô hiệu khi MarketNorth tồn tại để tránh mất lớp đường nối",
+  "KnownEditorIssue": "Editor Search indexing exception vẫn được ghi riêng",
+  "NotRun": [
+    "Thao tác bàn phím bằng tay",
+    "Benchmark frame time",
+    "Standalone build",
+    "Bake/kiểm tra đường NPC trên khu mới",
+    "Kiểm thử lại toàn bộ nhiệm vụ/minimap bằng tay"
+  ],
+  "Open": "Tools > Island Life > Market North > 0 - Open and view cluster",
+  "Preview": "Tools > Island Life > Market North > 2 - Preview measured footprints",
+  "Rollback": "Dừng Play, giữ thay đổi mới của người dùng, khôi phục IslandLifeFinal.unity và .meta từ Backup về Assets/Scenes. Asset mới có thể giữ vì Scene cũ không tham chiếu.",
+  "ProgressMD": "Chưa ghi, chờ đạt"
+}

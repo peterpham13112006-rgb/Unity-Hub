@@ -1,0 +1,10 @@
+100 cư dân giữ nguyên component AI/NavMesh; 105 avatar Blender có controller, xương và vật liệu hợp lệ.
+Đã chụp đứng/chạy/nhảy và một biến thể NPC từ model nhập trong Unity.
+Các cửa/phòng đang hoạt động giữ đủ tham chiếu vào và ra.
+Đã gọi vào phòng và tương tác lối ra thành công cho 10 nhà mới; chưa thay thế kiểm tra đi bộ bằng bàn phím.
+CharacterController.Move đi lên và xuống dốc hiên của cả 10 nhà mới thành công.
+Bình yên: kiểm tra ở giờ đêm, sói không hoạt động.
+Thử thách: đủ ba trạm theo thứ tự, còn thời gian; kiểm tra logic bằng dịch chuyển tới mốc.
+Ảnh đứng/chạy/nhảy được chụp sau frame Animator cập nhật.
+RuntimeErrors=0
+Passed=True

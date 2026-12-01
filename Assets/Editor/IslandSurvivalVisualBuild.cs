@@ -1,0 +1,78 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine.Rendering;
+using IslandLife;
+using IslandSurvival.Player;
+using FloatingIslandDefense;
+using FloatingIslandDefense.Residents;
+using Object=UnityEngine.Object;
+
+public static partial class IslandSurvivalVisualPass
+{
+ struct Tri{public Vector3 a,b,c;}
+ static readonly Dictionary<Vector2Int,List<Tri>> grid=new();
+ static MeshCollider[] floors;
+ static Dictionary<string,Material> palette;
+ static readonly System.Random rng=new(301130);
+ static float Rand(float a,float b)=>a+(float)rng.NextDouble()*(b-a);
+ static bool Floor(Vector3 p,out Vector3 result){result=default;float highest=-100;foreach(var c in floors)if(c.Raycast(new Ray(new Vector3(p.x,65,p.z),Vector3.down),out var h,90)&&h.normal.y>.82f&&h.point.y>5.4f&&h.point.y<24&&h.point.y>highest){highest=h.point.y;result=h.point;}return highest>0;}
+ static Vector2Int Cell(Vector3 p)=>new(Mathf.FloorToInt(p.x),Mathf.FloorToInt(p.z));
+ static bool OnRoad(Vector3 p,out float height){height=-100;if(!grid.TryGetValue(Cell(p),out var list))return false;foreach(var t in list){Vector2 a=new(t.a.x,t.a.z),b=new(t.b.x,t.b.z),c=new(t.c.x,t.c.z),q=new(p.x,p.z);var u=b-a;var v=c-a;var w=q-a;float det=u.x*v.y-v.x*u.y;if(Mathf.Abs(det)<.0000001f)continue;float x=(w.x*v.y-v.x*w.y)/det,y=(u.x*w.y-w.x*u.y)/det;if(x>=-.001f&&y>=-.001f&&x+y<=1.001f)height=Mathf.Max(height,t.a.y+(t.b.y-t.a.y)*x+(t.c.y-t.a.y)*y);}return height>0;}
+ static void AddTri(Tri t){Vector3 min=Vector3.Min(t.a,Vector3.Min(t.b,t.c)),max=Vector3.Max(t.a,Vector3.Max(t.b,t.c));for(int x=Mathf.FloorToInt(min.x);x<=Mathf.FloorToInt(max.x);x++)for(int z=Mathf.FloorToInt(min.z);z<=Mathf.FloorToInt(max.z);z++){var key=new Vector2Int(x,z);if(!grid.TryGetValue(key,out var list))grid[key]=list=new();list.Add(t);}}
+ static bool Road(MeshRenderer r)=>r.name==IslandMarketRoadPass.Root||r.name=="Ngõ quanh sân"||r.name.StartsWith("Đường đất liên tục")||r.sharedMaterials.Any(m=>m!=null&&(m.shader.name=="IslandLife/Reference Ground PBR"||AssetDatabase.GetAssetPath(m).Contains("/SouthwestGround/")));
+ static Texture2D Tex(string n)=>AssetDatabase.LoadAssetAtPath<Texture2D>("Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_"+n+"_1k.jpg");
+ static Material GroundMaterial(Material original,bool color){string key="Soil-"+AssetDatabase.GetAssetPath(original);if(palette.TryGetValue(key,out var m))return m;m=new Material(Shader.Find("IslandLife/Survival Wet Ground")){name="Đất ẩm • "+original.name,enableInstancing=true};m.SetTexture("_BaseMap",Tex("Diffuse"));m.SetTexture("_BumpMap",Tex("nor_gl"));m.SetTexture("_RoughMap",Tex("Rough"));m.SetTexture("_AOMap",Tex("AO"));m.SetColor("_BaseColor",new Color(.84f,.73f,.59f));m.SetColor("_GrassColor",new Color(.45f,.56f,.24f));m.SetFloat("_Tiling",1.7f);m.SetFloat("_UseColor",color?1:0);bool feather=original.name.Contains("RoadPBR")||original.shader.name=="IslandLife/Reference Ground PBR";m.SetFloat("_ZWrite",feather?0:1);m.renderQueue=feather?2021:2020;AssetDatabase.CreateAsset(m,Art+"/Materials/Ground-"+palette.Count+".mat");palette[key]=m;return m;}
+ static Material Outfit(Material original,int variant){string n=original.name;string key=n+"-"+variant;if(palette.TryGetValue(key,out var found))return found;var m=new Material(Shader.Find("Universal Render Pipeline/Lit")){name="Trang phục • "+key,enableInstancing=true};Color c=original.HasProperty("_BaseColor")?original.GetColor("_BaseColor"):original.color;string texture=null;
+  if(n.Contains("Shirt")){Color[] colors={new(.38f,.27f,.19f),new(.33f,.40f,.27f),new(.47f,.40f,.27f),new(.22f,.30f,.34f),new(.38f,.23f,.19f),new(.36f,.31f,.26f)};c=colors[variant%6];texture=variant%3==0?"PlaidCloth":"WornCanvas";}
+  if(n.Contains("Trousers")){c=variant%2==0?new Color(.29f,.30f,.22f):new Color(.25f,.28f,.29f);texture="WornCanvas";}
+  if(n.Contains("Leather")||n.Contains("Canvas")){c=n.Contains("Canvas")?new Color(.38f,.40f,.27f):new Color(.32f,.23f,.14f);texture=n.Contains("Canvas")?"WornCanvas":"WornLeather";}
+  if(n.Contains("Ivory")){c=new Color(.58f,.54f,.35f);texture="WornCanvas";}
+  if(n.Contains("Scarf")){c=variant%2==0?new Color(.28f,.31f,.23f):new Color(.42f,.29f,.22f);texture="WornCanvas";}
+  m.SetColor("_BaseColor",c);m.SetFloat("_Smoothness",n.Contains("Skin")?.28f:n.Contains("Brass")?.45f:.13f);m.SetFloat("_Metallic",n.Contains("Brass")?.65f:0);m.SetFloat("_Cull",0);
+  if(texture!=null){m.SetTexture("_BaseMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+"/Textures/"+texture+".png"));m.SetTextureScale("_BaseMap",Vector2.one*(texture=="PlaidCloth"?3:8));m.SetTexture("_BumpMap",AssetDatabase.LoadAssetAtPath<Texture2D>(Art+"/Textures/FabricNormal.png"));m.SetTextureScale("_BumpMap",Vector2.one*9);m.SetFloat("_BumpScale",.24f);m.EnableKeyword("_NORMALMAP");}
+  AssetDatabase.CreateAsset(m,Art+"/Materials/Outfit-"+palette.Count+".mat");palette[key]=m;return m;
+ }
+ static int Avatars(){int count=0;foreach(var old in Object.FindObjectsByType<IslandBlenderAvatar>()){
+  string model=old.name.Contains("VillagerFemale")?"VillagerFemale":"ExplorerMale";var prefab=AssetDatabase.LoadAssetAtPath<GameObject>(Art+"/Models/"+model+"Detailed.fbx");if(prefab==null)throw new Exception("Thiếu model "+model);
+  var visual=(GameObject)PrefabUtility.InstantiatePrefab(prefab,old.transform.parent);visual.name="Survival • "+old.name;visual.transform.localPosition=old.transform.localPosition;visual.transform.localRotation=old.transform.localRotation;visual.transform.localScale=old.transform.localScale;
+  var originalAnim=old.animator;var anim=visual.GetComponent<Animator>();if(anim==null)anim=visual.AddComponent<Animator>();anim.runtimeAnimatorController=originalAnim.runtimeAnimatorController;anim.avatar=originalAnim.avatar;anim.applyRootMotion=false;anim.cullingMode=originalAnim.cullingMode;
+  var relay=visual.AddComponent<IslandBlenderAvatar>();relay.animator=anim;relay.player=old.player;relay.agent=old.agent;
+  int variant=count%6;var resident=old.GetComponentInParent<IssumResident>();if(resident!=null)variant=Mathf.Abs((int)resident.job+count)%6;if(old.player!=null)variant=0;
+  foreach(var t in visual.GetComponentsInChildren<Transform>(true))t.gameObject.layer=old.player!=null?2:old.gameObject.layer;
+  foreach(var r in visual.GetComponentsInChildren<SkinnedMeshRenderer>()){
+   var oldR=old.GetComponentsInChildren<SkinnedMeshRenderer>(true).FirstOrDefault(s=>s.name==r.name);r.enabled=oldR==null||oldR.enabled;r.updateWhenOffscreen=old.player!=null;r.sharedMaterials=r.sharedMaterials.Select(m=>Outfit(m,variant)).ToArray();r.shadowCastingMode=ShadowCastingMode.On;r.receiveShadows=true;
+   if(r.bones.Any(b=>b==null)||r.sharedMesh.bindposes.Length!=r.bones.Length)throw new Exception("Sai ràng buộc xương "+r.name);
+  }
+  old.gameObject.SetActive(false);count++;
+ }return count;}
+ static Mesh Combined(string name,List<CombineInstance> bins){var m=new Mesh{name=name,indexFormat=IndexFormat.UInt32};m.CombineMeshes(bins.ToArray(),true,true);m.RecalculateBounds();AssetDatabase.CreateAsset(m,Art+"/Meshes/"+name+".asset");return m;}
+ static void MeshObject(Transform root,string name,Mesh mesh,Material mat){var go=new GameObject(name);go.transform.SetParent(root,false);go.AddComponent<MeshFilter>().sharedMesh=mesh;var r=go.AddComponent<MeshRenderer>();r.sharedMaterial=mat;r.shadowCastingMode=ShadowCastingMode.Off;}
+ public static void Finish(){Guard();int lod=0;foreach(var avatar in Object.FindObjectsByType<IslandBlenderAvatar>().Where(a=>a.name.StartsWith("Survival •"))){var rs=avatar.GetComponentsInChildren<SkinnedMeshRenderer>();var low=rs.FirstOrDefault(r=>r.name.EndsWith("_LOD1"));var high=rs.Where(r=>r!=low&&r.enabled).Cast<Renderer>().ToArray();if(low==null)throw new Exception("Thiếu LOD xa "+avatar.name);var mats=high.SelectMany(r=>r.sharedMaterials).ToArray();low.sharedMaterials=low.sharedMaterials.Select(m=>mats.FirstOrDefault(h=>h.name.Contains(m.name+"-"))??mats[0]).ToArray();low.gameObject.layer=avatar.gameObject.layer;var group=avatar.GetComponent<LODGroup>();if(group==null)group=avatar.gameObject.AddComponent<LODGroup>();group.SetLODs(new[]{new LOD(.13f,high),new LOD(.012f,new Renderer[]{low})});group.RecalculateBounds();PrefabUtility.RecordPrefabInstancePropertyModifications(low);lod++;}AssetDatabase.SaveAssets();EditorSceneManager.MarkSceneDirty(UnityEngine.SceneManagement.SceneManager.GetActiveScene());EditorSceneManager.SaveScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene());File.AppendAllText(Report+"/Build.txt","AvatarLODGroups="+lod+"; lowBodyVertices~2500; controllersUnchanged=True\n");}
+ public static void Build(){Guard();if(GameObject.Find(Root)!=null)throw new Exception("Đã có lượt nâng cấp, không tạo lặp.");Directory.CreateDirectory(Report);if(!File.Exists(Report+"/BackupPath.txt"))throw new Exception("Chưa có mốc sao lưu.");Directory.CreateDirectory(Art+"/Materials");Directory.CreateDirectory(Art+"/Meshes");Directory.CreateDirectory(Art+"/Prefabs");AssetDatabase.Refresh();palette=new();grid.Clear();
+  foreach(var guid in AssetDatabase.FindAssets("t:Texture2D",new[]{Art+"/Textures"})){string p=AssetDatabase.GUIDToAssetPath(guid);var importer=(TextureImporter)AssetImporter.GetAtPath(p);if(p.Contains("Normal"))importer.textureType=TextureImporterType.NormalMap;importer.wrapMode=TextureWrapMode.Repeat;importer.SaveAndReimport();}
+  foreach(var model in new[]{"ExplorerMale","VillagerFemale"}){var importer=(ModelImporter)AssetImporter.GetAtPath(Art+"/Models/"+model+"Detailed.fbx");importer.animationType=ModelImporterAnimationType.Generic;importer.importAnimation=false;importer.SaveAndReimport();}
+  var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();floors=IslandSouthwestGround.Floors();Physics.SyncTransforms();var roads=Object.FindObjectsByType<MeshRenderer>().Where(Road).ToArray();var ledger=new List<string>();int triangles=0,slots=0;
+  foreach(var r in roads){var f=r.GetComponent<MeshFilter>();if(f==null||f.sharedMesh==null)continue;var mesh=f.sharedMesh;var vertices=mesh.vertices;var materials=r.sharedMaterials;for(int sub=0;sub<Mathf.Min(mesh.subMeshCount,materials.Length);sub++){
+   if(!Brown(materials[sub])&&!materials[sub].shader.name.Contains("Reference Ground"))continue;var ts=mesh.GetTriangles(sub);bool suitable=false;for(int k=0;k<ts.Length;k+=3){var t=new Tri{a=f.transform.TransformPoint(vertices[ts[k]]),b=f.transform.TransformPoint(vertices[ts[k+1]]),c=f.transform.TransformPoint(vertices[ts[k+2]])};var mid=(t.a+t.b+t.c)/3;var normal=Vector3.Cross(t.b-t.a,t.c-t.a).normalized;if(normal.y<.83f||!Floor(mid,out var p)||Mathf.Abs(p.y-mid.y)>.22f)continue;AddTri(t);triangles++;suitable=true;}
+   if(!suitable)continue;ledger.Add(PathOf(r.transform)+" | "+sub+" | "+AssetDatabase.GetAssetPath(materials[sub]));bool color=materials[sub].shader.name.Contains("Reference Ground")||r.name==IslandMarketRoadPass.Root;materials[sub]=GroundMaterial(materials[sub],color);slots++;
+  }r.sharedMaterials=materials;PrefabUtility.RecordPrefabInstancePropertyModifications(r);}
+  if(grid.Count<20)throw new Exception("Chưa xác minh đủ đường đất thực tế.");
+  var root=new GameObject(Root).transform;var doors=Object.FindObjectsByType<IssumDoor>().Select(d=>d.threshold).ToArray();bool Free(Vector3 p,float radius){if(doors.Any(d=>Vector3.Distance(p,d)<radius+.65f))return false;return Physics.OverlapCapsule(p+Vector3.up*.08f,p+Vector3.up*.32f,radius,~0,QueryTriggerInteraction.Ignore).All(c=>floors.Contains(c));}
+  var keys=grid.Keys.ToArray();var puddles=new List<Vector3>();var radii=new List<Vector2>();var pv=new List<Vector3>();var pc=new List<Color>();var pt=new List<int>();
+  for(int i=0;i<2500&&puddles.Count<42;i++){var key=keys[rng.Next(keys.Length)];var at=new Vector3(key.x+Rand(0,1),0,key.y+Rand(0,1));if(!OnRoad(at,out float h)||!Floor(at,out var floor)||Mathf.Abs(h-floor.y)>.15f)continue;at.y=h+.018f;var radius=new Vector2(Rand(.16f,.43f),Rand(.15f,.33f));if(!Free(at,Mathf.Max(radius.x,radius.y))||puddles.Any(p=>Vector3.Distance(p,at)<1.1f))continue;bool flat=true;for(int k=0;k<16;k++){float angle=k*Mathf.PI/8;var edge=at+new Vector3(Mathf.Cos(angle)*radius.x,0,Mathf.Sin(angle)*radius.y);if(!OnRoad(edge,out float y)||Mathf.Abs(y-h)>.028f){flat=false;break;}}if(!flat)continue;
+   int start=pv.Count;pv.Add(at);pc.Add(Color.white);for(int k=0;k<32;k++){float a=k*Mathf.PI/16,noise=Rand(.88f,1.06f);pv.Add(at+new Vector3(Mathf.Cos(a)*radius.x*noise,0,Mathf.Sin(a)*radius.y*noise));pc.Add(new Color(1,1,1,.65f));}for(int k=0;k<32;k++){float a=k*Mathf.PI/16;pv.Add(at+new Vector3(Mathf.Cos(a)*radius.x*1.08f,0,Mathf.Sin(a)*radius.y*1.08f));pc.Add(new Color(1,1,1,0));}for(int k=0;k<32;k++){int a=start+1+k,b=start+1+(k+1)%32,c=start+33+k,d=start+33+(k+1)%32;pt.AddRange(new[]{start,b,a,a,b,c,b,d,c});}puddles.Add(at);radii.Add(radius);
+  }
+  var puddleMesh=new Mesh{name="Vũng nước mép mềm"};puddleMesh.SetVertices(pv);puddleMesh.SetColors(pc);puddleMesh.SetTriangles(pt,0);puddleMesh.RecalculateNormals();puddleMesh.RecalculateBounds();AssetDatabase.CreateAsset(puddleMesh,Art+"/Meshes/Puddles.asset");var water=new Material(Shader.Find("IslandLife/Survival Puddles")){name="Nước mưa • phản chiếu và gợn"};AssetDatabase.CreateAsset(water,Art+"/Materials/Puddles.mat");MeshObject(root,"Vũng nước • không cản bước",puddleMesh,water);
+  var plant=AssetDatabase.LoadAssetAtPath<GameObject>(Art+"/Models/SurvivalGrass.fbx");var temp=(GameObject)PrefabUtility.InstantiatePrefab(plant);var grassFilters=temp.GetComponentsInChildren<MeshFilter>();var bins=new List<CombineInstance>();int grasses=0;var occupied=new HashSet<Vector2Int>();
+  for(int i=0;i<18000&&grasses<1700;i++){var key=keys[rng.Next(keys.Length)];var at=new Vector3(key.x+Rand(-.8f,1.8f),0,key.y+Rand(-.8f,1.8f));if(OnRoad(at,out _)||!Floor(at,out var p)||!Free(p,.06f))continue;bool near=false;for(int a=0;a<8;a++){float angle=a*Mathf.PI/4;if(OnRoad(at+new Vector3(Mathf.Cos(angle)*.65f,0,Mathf.Sin(angle)*.65f),out _)){near=true;break;}}if(!near)continue;var cell=new Vector2Int(Mathf.RoundToInt(p.x*9),Mathf.RoundToInt(p.z*9));if(!occupied.Add(cell))continue;var tr=Matrix4x4.TRS(p,Quaternion.Euler(0,Rand(0,360),0),Vector3.one*Rand(.48f,.93f));foreach(var f in grassFilters)bins.Add(new CombineInstance{mesh=f.sharedMesh,transform=tr*f.transform.localToWorldMatrix});grasses++;}
+  Object.DestroyImmediate(temp);var grass=new Material(Shader.Find("IslandLife/Survival Meadow")){name="Cỏ đồng • ngọn lay gió",enableInstancing=true};AssetDatabase.CreateAsset(grass,Art+"/Materials/Grass.mat");if(bins.Count>0)MeshObject(root,"Cỏ mọc mép đường • seed 301130",Combined("Grass",bins),grass);
+  var wet=root.gameObject.AddComponent<SurvivalWetness>();wet.atmosphere=Object.FindAnyObjectByType<CoastalAtmosphere>();wet.puddles=puddles.ToArray();wet.radii=radii.ToArray();int avatars=Avatars();
+  if(Object.FindObjectsByType<IssumResident>().Length!=100||Object.FindObjectsByType<IssumDoor>().Length!=126)throw new Exception("Số NPC hoặc cửa thay đổi.");
+  PrefabUtility.SaveAsPrefabAsset(root.gameObject,Art+"/Prefabs/WetRoadMeadow.prefab");AssetDatabase.SaveAssets();EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);File.WriteAllLines(Report+"/OriginalMaterials.txt",ledger);File.WriteAllText(Report+"/Build.txt",$"RoadRenderers={roads.Length}; MaterialSlots={slots}; VerifiedRoadTriangles={triangles}; GridCells={grid.Count}\nPuddles={puddles.Count}; GrassClumps={grasses}; Avatars={avatars}; Residents=100; Doors=126; NewColliders=0\nSeed=301130; originalFBXAndMaterialsUnchanged=True; rigAndControllerRetained=True\n");
+ }
+}

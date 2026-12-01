@@ -1,0 +1,16 @@
+ISLAND LIFE — Survival Visual, 30/11/2026
+
+Tài nguyên tạo cục bộ bằng Blender 5.3:
+- ExplorerMaleDetailed.fbx, VillagerFemaleDetailed.fbx: cải thiện mesh từ model procedural sẵn có của chính dự án, giữ bộ 17 xương. Không lấy nhân vật từ ảnh chụp hoặc dịch vụ tạo model trả phí.
+- SurvivalGrass.fbx: mesh lá cong có seed.
+- PlaidCloth.png, WornCanvas.png, WornLeather.png, FabricNormal.png: texture procedural tạo cục bộ bằng script Blender/Numpy, không dùng ảnh khuôn mặt hoặc atlas nhân vật khác.
+- Script tái tạo và tệp Blender: SketchfabReports/SurvivalVisual/BuildAssets.py và SurvivalProduction.blend.
+
+Texture đất được tái sử dụng nguyên bản trong dự án:
+Forest Ground 04 — Poly Haven, CC0 1.0.
+Nguồn: https://polyhaven.com/a/forest_ground_04
+Giấy phép: https://polyhaven.com/license
+Chi tiết tải và xác minh đã có ở Assets/IslandLifeFinal/ReferenceGround/SOURCES_AND_LICENSES.txt.
+
+Shader đất ẩm, vũng nước và cỏ: viết riêng cho URP của dự án.
+Không phát sinh dịch vụ trả phí hoặc quota tạo model AI.

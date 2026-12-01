@@ -1,0 +1,6 @@
+Nguồn: Assets/low-poly-nature-pack-1000-game-assets/source/Nature_Library_1087.glb
+Found=31; Replaced=31; Kept=0
+Cây cuối: dời cả nhánh và collider nếu đạt kiểm tra, xem Pines-ColliderRelocation.txt.
+Đã thay cây cuối và dời cả nhánh/collider cùng delta=(-0.13, 0.01, 0.15); độ dài=0.200; collider=CapsuleCollider; widthScale=0.444
+NodeId=GlobalObjectId_V1-2-fe9467959cdca79448d00ce0fde314d9-6337226282178176882-7104579166082850512; originalPosition=(-7.30, 5.90, 2.76); newPosition=(-7.44, 5.91, 2.91)
+Bảo vệ 100 tuyến NPC và 3999 điểm; clearance bán kính bounds collider +0,18; không đổi shape collider, nhà hoặc NavMesh.

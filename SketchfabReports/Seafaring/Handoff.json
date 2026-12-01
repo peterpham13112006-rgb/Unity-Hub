@@ -1,0 +1,26 @@
+{
+  "Scene": "IslandLifeFinal",
+  "Unity": "6000.6.7f1",
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\Seafaring-before-20261122_002054",
+  "InstalledFiles": 21,
+  "Changes": [
+    "Cửa giữ khung xem trước đã render, bỏ quét Scene và ghi báo cáo FPS theo chu kỳ trong bản Final.",
+    "F hoặc đi về cửa để ra ngoài. Giữ ngưỡng ra riêng cho từng cửa vào đại sảnh.",
+    "Nội thất đang chơi được có thêm rèm, kệ và vật dụng theo địa chỉ; cửa sổ lấy một ảnh từ cảnh thật bên ngoài.",
+    "Bơi và lặn, sóng nhỏ, gợn và màu nước khi chìm. Một thuyền lái được, năm thuyền nghề biển, câu biển và bán ở chợ.",
+    "HUD nhiệm vụ có tiêu đề, tiến độ và chỉ dẫn; nước sâu đậm hơn, bọt ở sát bờ; đường đất và 8 cờ cổng."
+  ],
+  "Play": [
+    "Hai nhà thử có cửa sổ và trang trí khác nhau; đã đi vào rồi thoát bằng F và hướng di chuyển.",
+    "Lên thuyền từ mặt bến có tuyến NavMesh, chèo được 25.2 m, câu rồi xuống thuyền sang trạng thái bơi, bán cá được 6 xu.",
+    "Thuyền nghề biển giao 6 cá trong lượt thử. Bài trực tiếp không ghi nhận lỗi runtime.",
+    "Bài hồi quy Ngày 1 qua 9/9 mốc, kiểm tra Continue, giao hàng, hải đăng và câu cá ở bến.",
+    "Ảnh trước/sau ngoài khơi cho thấy đường trắng đứt đoạn do bọt giả đã biến mất."
+  ],
+  "Limits": [
+    "Ảnh qua cửa sổ được chụp khi mở phòng lần đầu.",
+    "Nhà dùng làm ngoại thất vẫn không có phòng đi vào.",
+    "Chưa đo frame time bằng Profiler, thử toàn đảo bằng tay hoặc đóng gói Windows."
+  ],
+  "Rollback": "Dùng bản sao lưu để khôi phục Scene và các tệp cũ. Trước khi khôi phục mã, chuyển IssumHouseDetails.cs, CoastalSeafaring.cs, IssumHarborTrail.cs và meta của chúng ra ngoài Assets. Bỏ thư mục HarborTrail nếu muốn thu hồi asset mới."
+}

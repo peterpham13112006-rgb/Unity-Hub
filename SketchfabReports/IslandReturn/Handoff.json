@@ -1,0 +1,22 @@
+{
+  "Scene": "IslandLifeFinal",
+  "Unity": "6000.6.7f1",
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\IslandReturn-before-20261122_005307",
+  "FilesVerified": 20,
+  "Exit": "Biển Lối ra và tay nắm. Kiểm tra tâm ngắm hoặc cự ly sát cửa; giữ hướng dẫn trong phòng. Chặn F gây tương tác kép.",
+  "ExitTest": "Đứng cách 1,53 m và chọn cửa chính xác bằng tia nhìn. Nhấn lệnh F trở ra đúng mốc. Nhà thứ hai vượt ngưỡng bằng CharacterController.",
+  "Sea": "Biển giữ Y=5.05. Nhịp bơi thường bằng 66% chạy bộ; bơi nhanh hao thể lực, lên đất khô hồi. Dòng ngoài rìa hướng vào đảo.",
+  "World": "Miếu và ấn cổ Đảo Rừng. Trạm nhìn biển gần hải đăng. Màu cát/đá rêu trên 5 đảo, 68 vỏ nhà bật batching. Tiếng sóng, chim/rừng và gió trên cao phối theo khu vực.",
+  "Expedition": "Giữ Ngày 1 và điểm sinh. Hải đăng bật la bàn; sau khi sang Ngày 2, F lấy ấn, rồi đặt ấn ở bệ cổng để mở cổng thật. Trạng thái thêm vào ô lưu hiện có.",
+  "Validation": [
+    "Play QA 0 lỗi runtime.",
+    "Ngày 1 và Continue 9/9.",
+    "Đã so Scene: không có tài liệu gốc bị xóa.",
+    "Đã xác minh đường NavMesh từ bến Đảo Rừng tới miếu và vị trí bệ trước cổng."
+  ],
+  "Limits": [
+    "Dùng bộ điều khiển/collider trong bài tự động. Chưa thực hiện toàn tuyến bơi bằng bàn phím hoặc đo FPS bản Windows.",
+    "Không chuyển gốc spawn đột ngột, giữ bố cục prefab gốc."
+  ],
+  "Rollback": "Thoát Play, lưu riêng chỉnh sửa mới. Dời hai source mới CoastalExpedition.cs và IslandReviewTools.cs cùng meta ra khỏi Assets. Khôi phục các tệp ở Backup về đúng đường dẫn repo."
+}

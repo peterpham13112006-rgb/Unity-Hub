@@ -1,0 +1,14 @@
+ISLAND LIFE - 2026-11-17
+Scene: Assets/Scenes/IslandLifePlayable.unity
+Runtime changes: early/late fishing failure and retry; clue-only treasure search; oil and evening requirement for lighthouse; persistence migration; resume-safe pending finale save.
+Backups: Backups/FirstDayChallenge_20261117_123009; Backups/FirstDayRelease_20261117_223315.
+Unity Play Mode automated sequence PASS (22:35:28): 3 cargo, 2 fish, save reload during fishing, 3 discoveries, treasure unlock/duplicate checks, daytime wait then beacon, 110 coins, Complete, 0 runtime errors.
+This test moves the player between points and invokes interaction methods. It does not prove manual 15-20 minute pacing or full keyboard/collision coverage.
+Windows build Succeeded: Builds/IslandLifeWindows-20261117_153623_702/IslandLife.exe; 0 errors; 6 warnings.
+Standalone startup observed: FPS view, Vietnamese quest HUD, clock, money and minimap visible. Application closed normally.
+UNRESOLVED standalone log: Failed to create agent because there is no valid NavMesh (NPC initialization); Unity analytics network connection failure; DX12 info queue warning. NPC navigation in standalone is NOT PASS.
+No scene files changed; IslandLifeCoastal and IslandLifePlayable checksums unchanged. No external assets downloaded.
+Manual: Tools > Island Life > First Day > 0 - Open IslandLifePlayable; Play; WASD/mouse, F interaction, J journal. Follow cargo, fishing, sale, discoveries, treasure clue, return to harbor for oil, lighthouse F wait until night then F light.
+Test: Tools > Island Life > First Day > 2 - Test First Day in Play Mode.
+Build: Tools > Island Life > First Day > 3 - Build Windows x64. Ship exe with adjacent data and runtime folders; exclude BackUpThisFolder_ButDontShipItWithYourGame.
+P2 decoration/advanced NPC changes deferred. Full standalone quest completion and interrupted-finale restart need manual verification.

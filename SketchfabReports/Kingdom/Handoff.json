@@ -1,0 +1,29 @@
+{
+  "Status": "Đã lưu Scene chính, chờ xem trong Editor",
+  "Scene": "Assets/Scenes/IslandLifeFinal.unity",
+  "Seed": 241121,
+  "NewHouses": 68,
+  "TotalExteriorHouses": 111,
+  "Districts": 14,
+  "NewTrees": 633,
+  "TotalResidents": 100,
+  "NewResidents": 94,
+  "HousesMadeUpright": 6,
+  "Backup": "D:\\SQL\\DUANLON\\IslandSurvival3D\\Backups\\Kingdom-before-20261121_235226",
+  "Placement": "Cụm quanh sân, nhà xoay theo lối tiếp cận; tán cây xanh, hồng, vàng và cọ. Bổ sung sân đá, ngõ, giếng, ghế và cột đèn.",
+  "Protected": "Bờ cát, sân và đường tiếp cận lâu đài, bến, điểm nhiệm vụ, lối gỗ cũ",
+  "PlayChecks": [
+    "100/100 cư dân trên NavMesh và được đỡ bởi mặt đất",
+    "94/94 cư dân mới có tuyến về nhà, tới chỗ làm và điểm gặp gỡ",
+    "94/94 có di chuyển và chuyển động bước chân trong bài thử",
+    "13/13 cửa cũ mở, vào, trở ra và đóng",
+    "0 lỗi runtime trong bài kiểm tra; lỗi Unity Editor Search được ghi riêng"
+  ],
+  "WalkedMetersApprox": 895.4,
+  "Limitations": [
+    "Nhà mới là ngoại thất, có collider. Cửa và nội thất chơi được ở các nhà cũ đã được kiểm tra.",
+    "Chưa đo hiệu năng standalone, chưa đi tay toàn đảo."
+  ],
+  "Open": "Tools > Island Life > Kingdom > 0 - View kingdom",
+  "Rollback": "Lưu riêng chỉnh sửa mới nếu có, rồi chép Scene và meta từ mốc sao lưu về Assets/Scenes khi Editor dừng Play."
+}
