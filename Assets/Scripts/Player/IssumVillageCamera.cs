@@ -16,19 +16,24 @@ namespace IslandSurvival.Player
         private int originalMask;
         private float boom, swingUntil, impactUntil;
         private Vector3 previousEye;
+        private CharacterController capsule;
+        private float smoothEyeY, stridePhase, gaitBlend;
         private bool snap = true;
-        private readonly RaycastHit[] hits = new RaycastHit[24];
+        private IslandFirstPersonArms riggedHands;
+        private readonly RaycastHit[] hits = new RaycastHit[64];
 
         public Mode Current { get; private set; }
         public bool FollowMovement => Current == Mode.ThirdPerson;
         public string Label => Current == Mode.FirstPerson ? "Thứ nhất" : Current == Mode.Shoulder ? "Qua vai" : "Thứ ba";
         public float CameraDistance => boom;
+        public float HandActionAmount=>Mathf.Sin(Mathf.Clamp01((swingUntil-Time.time)/.33f)*Mathf.PI);
         public bool BodyVisible { get; private set; }
 
         public void AttachHands(Transform model, GameObject heldShovel)
         {
             hands = model;
             shovel = heldShovel;
+            riggedHands = model != null ? model.GetComponent<IslandFirstPersonArms>() : null;
         }
 
         public void SetSceneryBounds(Bounds[] worldBounds) => sceneryBounds = worldBounds;
@@ -37,7 +42,9 @@ namespace IslandSurvival.Player
         {
             source = GetComponent<IssumFirstPersonView>();
             view = GetComponent<UnityEngine.Camera>();
+            capsule = source.player != null ? source.player.GetComponent<CharacterController>() : null;
             originalMask = view.cullingMask;
+            riggedHands = hands != null ? hands.GetComponent<IslandFirstPersonArms>() : null;
         }
 
         public void NextMode() => SetMode(((int)Current + 1) % 3);
@@ -69,6 +76,14 @@ namespace IslandSurvival.Player
             Vector3 eye = source.EyeWorldPosition;
             bool teleported = (eye - previousEye).sqrMagnitude > 1.4f * 1.4f;
             previousEye = eye;
+            if(Current==Mode.FirstPerson&&!snap&&!teleported&&capsule!=null&&capsule.isGrounded&&!actor.IsSwimming&&Mathf.Abs(smoothEyeY-eye.y)<.12f)
+                smoothEyeY=Mathf.Lerp(smoothEyeY,eye.y,1-Mathf.Exp(-elapsed*18));
+            else smoothEyeY=eye.y;
+            if(Current==Mode.FirstPerson)eye.y=smoothEyeY;
+            bool walking=Current==Mode.FirstPerson&&actor.IsMoving&&!actor.IsSwimming&&capsule!=null&&capsule.isGrounded;
+            gaitBlend=Mathf.MoveTowards(gaitBlend,walking?1:0,elapsed*6);
+            if(walking)stridePhase+=actor.CurrentPlanarSpeed*elapsed/.35f*Mathf.PI*2;
+            if(Current==Mode.FirstPerson)eye+=Quaternion.Euler(0,source.LookYaw,0)*new Vector3(Mathf.Sin(stridePhase)*.0012f,Mathf.Cos(stridePhase*2)*(actor.IsRunning?.0028f:.0015f),0)*gaitBlend;
             float pitch = source.LookPitch;
             float yaw = source.LookYaw;
             Vector3 offset = Vector3.zero;
@@ -108,7 +123,22 @@ namespace IslandSurvival.Player
             snap = false;
             float impact=Mathf.Clamp01((impactUntil-Time.time)/.27f);
             float shake=impact*Mathf.Sin(Time.time*58f)*1.25f;
-            transform.SetPositionAndRotation(eye+aim*boom,Quaternion.Euler(pitch+shake,yaw,shake*.35f));
+            Vector3 cameraPosition=eye+aim*boom;
+            if(Current!=Mode.FirstPerson)
+            {
+                // Keep the near plane above steep ground, even when the boom starts in a slope.
+                var origin=new Vector3(cameraPosition.x,eye.y+.15f,cameraPosition.z);
+                int count=Physics.RaycastNonAlloc(origin,Vector3.down,hits,Mathf.Max(.4f,eye.y-cameraPosition.y+.35f),~0,QueryTriggerInteraction.Ignore);
+                float floor=float.NegativeInfinity;
+                for(int i=0;i<count;i++)
+                {
+                    var h=hits[i];
+                    if(h.collider==null||h.transform.IsChildOf(actor.transform)||h.normal.y<.65f||h.point.y>eye.y-.08f)continue;
+                    floor=Mathf.Max(floor,h.point.y);
+                }
+                if(!float.IsNegativeInfinity(floor))cameraPosition.y=Mathf.Max(cameraPosition.y,Mathf.Min(eye.y,floor+Mathf.Max(.065f,view.nearClipPlane+.035f)));
+            }
+            transform.SetPositionAndRotation(cameraPosition,Quaternion.Euler(pitch+shake,yaw,shake*.35f));
             BodyVisible = Current != Mode.FirstPerson && boom >= .27f;
             int bit = 1 << source.hiddenPlayerLayer;
             int mask = BodyVisible ? originalMask | bit : originalMask & ~bit;
@@ -121,8 +151,10 @@ namespace IslandSurvival.Player
             float bob = Mathf.Sin(Time.time*(actor.IsRunning?12f:7f))*moving;
             float hand = Mathf.Clamp01((swingUntil-Time.time)/.33f);
             float lift = Mathf.Sin(hand*Mathf.PI);
-            hands.localPosition = new Vector3(bob*.003f,bob*.004f-lift*.033f,lift*.026f);
-            hands.localRotation = Quaternion.Euler(lift*22f,0,bob*1.6f);
+            hands.localPosition = riggedHands != null
+                ? new Vector3(bob*.003f,bob*.004f+lift*.008f,lift*.007f)
+                : new Vector3(bob*.003f,bob*.004f-lift*.033f,lift*.026f);
+            hands.localRotation = Quaternion.Euler(lift*(riggedHands != null ? -8f : 22f),0,bob*(riggedHands!=null?.40f:1.6f));
         }
 
         private void OnDisable()

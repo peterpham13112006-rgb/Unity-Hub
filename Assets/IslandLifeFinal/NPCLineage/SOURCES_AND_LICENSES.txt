@@ -1,0 +1,14 @@
+ISLAND LIFE — NPC cùng nét nhân vật chính
+Nguồn và phạm vi, 02/12/2026
+
+- Khuôn mặt, tai nhọn, mắt, lông mày, mi, tóc và UV: dẫn xuất cục bộ từ model Link do người dùng cung cấp trong Assets/ocarina-of-time-remake-link-adult.
+- Giữ texture nhúng đã được nhập đúng trong Assets/IslandLifeFinal/HeroLink/Textures; dùng lại material URP gốc, giữ alpha cutout tóc/mi.
+- Nguồn và tình trạng giấy phép của model gốc ghi tại Assets/IslandLifeFinal/HeroLink/SOURCE.txt; không gán nhãn CC0 cho model do người dùng cung cấp.
+- Bộ xương NPC, thân và trang phục: các tài nguyên Blender đã tạo riêng cho Island Life trong EnvironmentExpansion, SurvivalVisual và NPCVariety.
+- Mesh mới bỏ mặt lắp ghép cũ, làm mềm thân/quần áo, biến đổi hình mặt/tóc và gắn lại đầu bằng hai xương Head/Neck trên bộ xương NPC cũ. Không thay rig nhân vật chính hoặc tự autorig lại.
+- Hai file FBX ElfMale và ElfFemale: mỗi giới tính tám dạng khuôn mặt, hai LOD, shape key Blink; quần áo lao động phù hợp nghề được giữ.
+- Đây là hướng bán hiện thực đồng bộ với nhân vật có tai nhọn hiện tại, không phải tài nguyên quét người thật.
+- Không tải model/texture mới, không dùng dịch vụ AI tạo model trả phí.
+
+Mã tái tạo: SketchfabReports/NPCLineage/BuildLineage.py.
+File Blender: SketchfabReports/NPCLineage/NPCLineageProduction.blend.

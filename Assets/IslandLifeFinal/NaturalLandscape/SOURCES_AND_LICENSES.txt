@@ -1,0 +1,17 @@
+ISLAND LIFE — Natural archipelago landscape, 2026-12-02
+
+Reused assets; no downloads and no paid model generation:
+- forest_ground_04 diffuse, normal, roughness and AO in ReferenceGround/Textures.
+  Source: https://polyhaven.com/a/forest_ground_04
+  License: CC0 1.0; https://polyhaven.com/license
+  Existing acquisition manifest: Assets/IslandLifeFinal/ReferenceGround/SOURCES_AND_LICENSES.txt
+- TropicalGrass, WarmSand and CliffRock textures already in Assets/Art/Textures/Terrain.
+  Used in place under the existing project asset licenses; original files unchanged.
+- SurvivalGrass.fbx, EastMeadowGrass.fbx and WaystoneCluster.fbx already made in Blender for this project.
+  Geometry is reused, normalized, varied and combined into spatial LOD batches in the real scene.
+- Existing Survival Puddles shader and SurvivalWetness weather/footstep system.
+
+New project-authored code: NaturalGround.shader, NaturalMeadow.shader and the measured path/puddle meshes.
+New geometry serves IslandLifeFinal directly; no demo scene, test project or unused model generation.
+House weathering extends the existing Weathered Architecture shader with subtle gravity-aligned runoff and low-wall damp patina.
+The previous shader, scene and relevant originals are in the backup named by SketchfabReports/NaturalLandscape/BackupPath.txt.

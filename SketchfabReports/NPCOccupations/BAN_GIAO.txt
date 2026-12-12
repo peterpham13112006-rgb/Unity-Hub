@@ -1,0 +1,47 @@
+ISLAND LIFE — SINH HOẠT THEO NGHỀ, 02/12/2026
+
+Các phần mới sử dụng trực tiếp scene IslandLifeFinal hiện tại:
+- 5 nông dân có cuốc, động tác làm đất/chăm sóc/gieo/thu hoạch và 5 luống
+  cây tại các điểm làm việc đã kiểm tra nền. Cây đổi trạng thái theo biến
+  planted của hệ sản xuất ngũ cốc hiện có.
+- 10 người bán có động tác sắp/giao kiện hàng. Bán cho cư dân ở gần sử dụng
+  IssumResident.TrySell nên tiêu thụ tồn kho thật. Khi hết hàng, mỗi đợt bổ
+  sung 4 đơn vị dùng 1 millGoods của làng, không tự sinh hàng vô hạn.
+- 3 quầy chợ ven biển có sẵn được gán cho người bán tại Xóm Thợ Gốm;
+  chỉ đổi điểm làm việc khi kiểm tra đường NavMesh hoàn chỉnh. 7 quầy địa
+  phương tái sử dụng mesh sạp gốm phù hợp nghề thủ công và nông sản.
+- Đội thuyền hiện có giữ hành trình đi biển/bắt cá/trở về; bổ sung động tác
+  chèo và kéo cần trên model NPC mới, mái chèo, cần câu, dây câu mảnh nối
+  từ đầu cần đến phao. Sản lượng DeliveredFish vẫn dùng hệ biển hiện có.
+- Một ParticleSystem chung, tối đa 384 hạt: bụi bước chân, đất bắn khi cuốc,
+  nước bắn ở vùng vũng nước đã có và khi câu cá. Chỉ phát gần người chơi.
+- Không thay model nhân vật chính, không sửa phím G, nhiệm vụ, nhà cửa
+  hay dữ liệu NavMesh. Giữ lịch sinh hoạt ngày/đêm. Đạo cụ/quầy/luống mới
+  không thêm collider cản đường. GameObject cha: Island Life • Sinh hoạt theo nghề.
+
+Kỹ thuật:
+- Động tác tay dùng IK hai đoạn trên bộ xương đang chạy; không gán lại da.
+- NPC đang làm việc cập nhật Animator ngoài camera để tránh tư thế bị
+  thay lại khi camera mới nhìn thấy. Các NPC khác giữ culling cũ.
+- Blender 5.3 cục bộ tạo cuốc và mái chèo, xuất FBX, tạo prefab và vật liệu
+  URP trong Assets/IslandLifeFinal/NPCOccupations. Tái dùng cần câu tre,
+  kiện gỗ, thảm cỏ và mesh quầy có sẵn. Không có dịch vụ AI trả phí.
+- File Blender: SketchfabReports/NPCOccupations/IslandWorkTools.blend.
+
+Kiểm tra:
+- Install.txt: 100 component nghề; 5 nông dân, 10 người bán, 5 luống hợp lệ.
+- ShopsInstalled.txt: số quầy chợ và quầy địa phương.
+- Play.txt: kiểm tra nghề thực tế trong Play, bắt cá/chở cá về, bán trừ kho,
+  mesh/material và pool hiệu ứng. QA dùng profile lưu riêng; một khách được
+  đặt tạm gần quầy để kiểm tra TrySell. Thay đổi thử nghiệm không lưu vào scene.
+- farmer.png, merchant.png, rowing.png, fishing.png: ảnh render trong Unity.
+- GameplayRegression.txt: hồi quy nhiệm vụ ngày đầu sau lượt nâng cấp.
+- Chưa đo FPS hoặc build độc lập; chưa kiểm tra đi bộ thủ công toàn map.
+
+Hoàn tác:
+Đọc BackupPath.txt, dừng Play, phục hồi IslandLifeFinal.unity và .meta về
+Assets/Scenes; phục hồi CoastalSeafaring.cs trong cùng thư mục backup.
+Tài nguyên mới và các script IslandResidentWork/IslandOccupationEffects
+có thể giữ lại mà không tác động scene sau khi đã phục hồi.
+
+KẾT QUẢ CUỐI: Play.txt Passed=True: 30 lần tác động cuốc, tổng thu hoạch 34, 5 giao dịch NPC, 20 cá đưa về bến; 3 điểm bán ở chợ có đường NavMesh hoàn chỉnh; 0 lỗi runtime. GameplayRegression.txt đạt 9/9 ngày 02/12/2026 lúc 00:32, 119 coastal agents, 0 lỗi/cảnh báo điều hướng. Bài kiểm tra Editor được bật runInBackground để tiếp tục tiến thời gian khi công cụ ngoài kiểm tra; không sửa logic hải đăng hoặc tăng thời gian timeout 110 giây. Đã căn gốc nắm và ToolTip trong prefab đạo cụ. Editor kết thúc Edit Mode, Dirty=False; EditorBuildSettings SHA256 giữ nguyên 09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7.

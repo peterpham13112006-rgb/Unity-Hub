@@ -1,0 +1,4 @@
+System.InvalidOperationException: Sequence contains no matching element
+  at System.Linq.Enumerable.Single[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] predicate) [0x00070] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at NPCVarietyPass.Install () [0x00221] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\NPCVarietyPass.cs:45 
+  at NPCVarietyPass.Poll () [0x0004a] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\NPCVarietyPass.cs:18 

@@ -1,0 +1,64 @@
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True;m.diffuse_color=(*color,alpha)
+00:21.954  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_1854fbed3f0f9053f8844cb0b43bc97b.png.png"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:288: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Production Preview World');scene.world.use_nodes=True;next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND').inputs['Color'].default_value=(.38,.47,.48,1);next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND').inputs['Strength'].default_value=.65
+00:27.625  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\MachiyaTeaHouse.png'
+00:36.407  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\MachiyaTeaHouse-interior.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/MachiyaTeaHouse.fbx'
+export finished in 0.0684 sec.
+Info: Saved as "MachiyaTeaHouse.blend"
+PRODUCTION_MODEL MachiyaTeaHouse TRIS 13012 MESHES 24
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:18: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True;m.diffuse_color=(*color,alpha)
+00:51.125  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_ad785819bc52e1d9a2ea1b617dabfc35.png.png"
+00:56.157  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\FisherCottage.png'
+01:04.297  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\FisherCottage-interior.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/FisherCottage.fbx'
+export finished in 0.0602 sec.
+Info: Saved as "FisherCottage.blend"
+PRODUCTION_MODEL FisherCottage TRIS 11924 MESHES 22
+01:28.625  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_ebb4cf782e66f1cda56c1e41d76db531.png.png"
+01:33.860  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\LoftAtelier.png'
+01:41.610  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\LoftAtelier-interior.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/LoftAtelier.fbx'
+export finished in 0.0709 sec.
+Info: Saved as "LoftAtelier.blend"
+PRODUCTION_MODEL LoftAtelier TRIS 15560 MESHES 21
+01:58.516  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_99cb735bbd4860fb19c8bfa308114f21.png.png"
+02:03.750  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\TownGable.png'
+02:12.657  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\TownGable-interior.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/TownGable.fbx'
+export finished in 0.0603 sec.
+Info: Saved as "TownGable.blend"
+PRODUCTION_MODEL TownGable TRIS 13204 MESHES 23
+02:12.891  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_bba3621f5a20e72f6b8cd9da2cc11226.png.png"
+02:16.688  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\StoneLantern.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/StoneLantern.fbx'
+export finished in 0.0232 sec.
+Info: Saved as "StoneLantern.blend"
+PRODUCTION_MODEL StoneLantern TRIS 424 MESHES 3
+02:17.375  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13508_9837f3c613d536fea6c24a6dedc3a169.png.png"
+02:21.016  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BambooClump.png'
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/BambooClump.fbx'
+export finished in 0.0100 sec.
+Info: Saved as "BambooClump.blend"
+PRODUCTION_MODEL BambooClump TRIS 2548 MESHES 2
+KIT_COMPLETE
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,208 @@
+00:01.078  blend            | Read blend: "D:\SQL\DUANLON\IslandSurvival3D\Assets\3d\smg4-character-pack\source\SMG4 Character Pack.blend"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\PrepareCharacters.py:11: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  node=next((n for n in mat.node_tree.nodes if n.type=='TEX_IMAGE' and n.image),None) if mat.use_nodes and 'invis' not in old.lower() else None
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\PrepareCharacters.py:22: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat.use_nodes:
+00:03.922  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_3b4af16392ac6377e57ee7c8fb9b0192.png.png"
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\SMG4.fbx'
+(bpy.data.armatures['smg4_2023_ARM'], 'POSE')
+(bpy.data.armatures['smg4_2023_ARM'], 'POSE')
+export finished in 0.6873 sec.
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\SMG4Arms.fbx'
+(bpy.data.armatures['smg4_2023_ARM'], 'POSE')
+export finished in 0.0304 sec.
+Info: Saved as "SMG4.blend"
+CHARACTER_READY SMG4 10676
+00:03.922  blend            | Read blend: "D:\SQL\DUANLON\IslandSurvival3D\Assets\3d\smg4-character-pack\source\SMG4 Character Pack.blend"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\PrepareCharacters.py:11: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  node=next((n for n in mat.node_tree.nodes if n.type=='TEX_IMAGE' and n.image),None) if mat.use_nodes and 'invis' not in old.lower() else None
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\PrepareCharacters.py:22: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat.use_nodes:
+00:06.047  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_2bb2009fd2ca454a724492db5ba931ce.png.png"
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Kaizo.fbx'
+(bpy.data.armatures['kaizo_ARM'], 'POSE')
+(bpy.data.armatures['kaizo_ARM'], 'POSE')
+export finished in 0.7407 sec.
+Info: Saved as "Kaizo.blend"
+CHARACTER_READY Kaizo 13559
+00:06.047  blend            | Read blend: "D:\SQL\DUANLON\IslandSurvival3D\Assets\3d\smg4-character-pack\source\SMG4 Character Pack.blend"
+00:08.094  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_057688f5879abcfafbb24f98093eaa5f.png.png"
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Saiko.fbx'
+(bpy.data.armatures['saiko_ARM'], 'POSE')
+(bpy.data.armatures['saiko_ARM'], 'POSE')
+export finished in 0.7125 sec.
+Info: Saved as "Saiko.blend"
+CHARACTER_READY Saiko 11538
+00:08.094  blend            | Read blend: "D:\SQL\DUANLON\IslandSurvival3D\Assets\3d\smg4-character-pack\source\SMG4 Character Pack.blend"
+00:09.625  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_a9708c3a665a83c1417675e764257816.png.png"
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Karen.fbx'
+(bpy.data.armatures['smg4_karenstoreclerk_pm_ARM'], 'POSE')
+(bpy.data.armatures['smg4_karenstoreclerk_pm_ARM'], 'POSE')
+export finished in 0.6819 sec.
+Info: Saved as "Karen.blend"
+CHARACTER_READY Karen 9239
+00:11.156  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_6d05dee9aa6d3a83c30fa8d47bb7a089.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 87 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen01.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1662 sec.
+Info: Saved as "Citizen01.blend"
+CHARACTER_READY Citizen01 1210
+00:12.063  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_e808a617bb01f055b9cf057b44c62678.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 46 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen02.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1637 sec.
+Info: Saved as "Citizen02.blend"
+CHARACTER_READY Citizen02 973
+00:13.000  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_10862e67d39a6d79b1d17958fa1a9f58.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 34 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen03.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1733 sec.
+Info: Saved as "Citizen03.blend"
+CHARACTER_READY Citizen03 875
+00:13.938  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_a501e3b3e3ac0b6893d4d33b82eafa56.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 52 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen04.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1736 sec.
+Info: Saved as "Citizen04.blend"
+CHARACTER_READY Citizen04 1188
+00:14.859  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_7e829a7c6b82c77dc34d943d24fbc51e.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 531 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen05.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1591 sec.
+Info: Saved as "Citizen05.blend"
+CHARACTER_READY Citizen05 1298
+00:15.734  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_fe52bbebecbb58fe60b5811a32a0a33f.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 37 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen06.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1515 sec.
+Info: Saved as "Citizen06.blend"
+CHARACTER_READY Citizen06 866
+00:16.625  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_c7b0bf4f29864c08516b75eef91c5ba2.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 89 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen07.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1557 sec.
+Info: Saved as "Citizen07.blend"
+CHARACTER_READY Citizen07 1004
+00:17.484  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_59201c5f789869b3a17d1055bda932bb.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 31 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen08.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1482 sec.
+Info: Saved as "Citizen08.blend"
+CHARACTER_READY Citizen08 774
+00:18.375  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_cb46f2e85d62f7e597e99ef6e21c69cb.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 9 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen09.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1493 sec.
+Info: Saved as "Citizen09.blend"
+CHARACTER_READY Citizen09 796
+00:19.250  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_df8915a8e22987e7d36945a186330e44.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 34 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen10.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1599 sec.
+Info: Saved as "Citizen10.blend"
+CHARACTER_READY Citizen10 886
+00:20.125  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_1b78dbe75e3d762c3bbe12ec8b262a35.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 41 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen11.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1522 sec.
+Info: Saved as "Citizen11.blend"
+CHARACTER_READY Citizen11 708
+00:20.984  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_d0e89f3da15b036fdf0cf82bd899c55f.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 36 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen12.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1488 sec.
+Info: Saved as "Citizen12.blend"
+CHARACTER_READY Citizen12 919
+00:21.859  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_c9553f1a41a6640646bf8ad951ef3d19.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 5 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen13.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1564 sec.
+Info: Saved as "Citizen13.blend"
+CHARACTER_READY Citizen13 802
+00:22.750  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_13232_d532abf48b07c1720d4240d4027c6fc5.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+Info: 29 vertex weights limited
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\Citizen14.fbx'
+(bpy.data.armatures['Armature'], 'POSE')
+(bpy.data.armatures['Armature'], 'POSE')
+export finished in 0.1508 sec.
+Info: Saved as "Citizen14.blend"
+CHARACTER_READY Citizen14 874
+COMPLETE 18
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

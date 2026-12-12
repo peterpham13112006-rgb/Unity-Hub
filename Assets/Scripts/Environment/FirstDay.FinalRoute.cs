@@ -31,7 +31,7 @@ namespace IslandLife
         public IssumVillageRestoration villageRestoration;
         public IssumNightwatch nightwatch;
         public int ExpeditionStage { get; private set; }
-        public void AddSeaCatch() { SeaCatch = Mathf.Min(SeaCatch+1,999); SaveFinal(); }
+        public void AddSeaCatch() { SeaCatch = Mathf.Min(SeaCatch+1,999); careers?.RecordCatch(); SaveFinal(); }
         public int SellSeaCatch()
         {
             int sold = SeaCatch;
@@ -78,6 +78,9 @@ namespace IslandLife
             public IssumVillageRestoration.ProgressData village;
             public IssumNightwatch.ProgressData night;
             public int viewMode;
+            public IslandResidentSocial.ProgressData careers;
+            public int[] regionalJourney;
+            public IslandExpeditionContracts.ProgressData islandContracts;
         }
 
         private void StartFinal()
@@ -110,7 +113,7 @@ namespace IslandLife
             finalStarted = true;
             ShowScreen(ScreenMode.Playing);
             if (data != null) RestoreFinal(data);
-            else if (nightwatch != null) nightwatch.Restore(default);
+            else { if(careers!=null)careers.Restore(null);GetComponent<IslandRegionalJourney>()?.Restore(null);GetComponent<IslandExpeditionContracts>()?.Restore(null);if(nightwatch!=null)nightwatch.Restore(default); }
             Notify(data == null ? "Theo dấu vàng đến bảng tuyển người và gặp trưởng làng." : "Đã khôi phục tiến trình.");
             SaveFinal();
         }
@@ -118,6 +121,7 @@ namespace IslandLife
         private void ShowScreen(ScreenMode mode)
         {
             screenMode = mode;
+            StoryScreenActive=OpeningStoryVisible;
             bool playing = mode == ScreenMode.Playing;
             Time.timeScale = playing ? 1f : 0f;
             SetFinalCursor(playing);
@@ -132,6 +136,9 @@ namespace IslandLife
         private void UpdateFinal()
         {
             EnsureFinalInterface();
+            UpdateOpeningStory();
+            if(CoastalFieldNotes.BlocksGameplayInput){ClaimsInput=true;return;}
+            if(IslandResidentSocial.BlocksGameplayInput){ClaimsInput=true;return;}
             if (IslandLife.UI.IslandWorldMap.BlocksGameplayInput) { ClaimsInput=true; return; }
             if (IslandPlayModes.MenuOpen) { ClaimsInput=true; return; }
             if (screenMode != ScreenMode.Playing)
@@ -220,6 +227,10 @@ namespace IslandLife
 
         private Transform FinalObjective()
         {
+            if (HasLocalIslandMission && LocalContracts.HasActiveContract) return LocalContracts.LocalMissionObjective;
+            if (careers != null && careers.ActiveJob != IslandResidentSocial.Job.None) return careers.Objective;
+            if (HasTrackedPotteryMission) return potteryTrade.Objective(notes.Coins);
+            if (HasLocalIslandMission) return LocalContracts.LocalMissionObjective;
             if (potteryTrade != null && potteryTrade.Tracked) return potteryTrade.Objective(notes.Coins);
             var clue=mysteryTrail!=null ? mysteryTrail.Objective(notes.player.position) : null;
             if(clue!=null) return clue;
@@ -536,6 +547,9 @@ namespace IslandLife
                 version = 1, day = dayNumber, chapter = State, cargo = cargoMask, discovery = discoveryMask,
                 coins = notes.Coins, fish = fish, experience = experience, seaCatch = SeaCatch, expeditionStage=ExpeditionStage,
                 mysteryState=mysteryTrail!=null?mysteryTrail.Saved:0,
+                careers=careers!=null?careers.Saved:null,
+                regionalJourney=GetComponent<IslandRegionalJourney>()?.progress,
+                islandContracts=GetComponent<IslandExpeditionContracts>()?.Saved,
                 pottery=potteryTrade!=null?potteryTrade.Saved:default,
                 village=villageRestoration!=null?villageRestoration.Saved:default,
                 night=nightwatch!=null?nightwatch.Saved:default,
@@ -546,11 +560,15 @@ namespace IslandLife
                 samples = notes.SurveyMask(), surveyFinished = notes.SurveyTurnedIn
             };
             PlayerPrefs.SetString(FinalProfile, JsonUtility.ToJson(data));
+            pendingSave = data;
             PlayerPrefs.Save();
         }
 
         private void RestoreFinal(FinalProgress data)
         {
+            careers?.Restore(data.careers);
+            GetComponent<IslandRegionalJourney>()?.Restore(data.regionalJourney);
+            GetComponent<IslandExpeditionContracts>()?.Restore(data.islandContracts);
             State = data.chapter;
             deliveredShipment.SetActive(SideJobsOpen);
             dayNumber = data.day;
@@ -570,6 +588,7 @@ namespace IslandLife
             if(expedition!=null) expedition.SetRelicVisible(ExpeditionStage==0);
             cargoMask = data.cargo;
             discoveryMask = data.discovery;
+            Collected = 0; Visited = 0;
             for (int i = 0; i < cargo.Length; i++)
             {
                 bool picked = (cargoMask & (1 << i)) != 0;
@@ -578,7 +597,7 @@ namespace IslandLife
             }
             for (int i = 0; i < discoveries.Length; i++)
                 if ((discoveryMask & (1 << i)) != 0) Visited++;
-            notes.AddCoins(data.coins);
+            notes.AddCoins(data.coins - notes.Coins);
             notes.RestoreSurvey(data.samples, data.surveyFinished);
             fish = data.fish;
             experience = data.experience;
@@ -654,7 +673,7 @@ namespace IslandLife
 
         private void DrawFinal()
         {
-            if (IslandLife.UI.IslandWorldMap.IsOpen) return;
+            if (IslandLife.UI.IslandWorldMap.IsOpen || CoastalFieldNotes.BlocksGameplayInput) return;
             if (screenMode != ScreenMode.Playing)
             {
                 DrawFinalMenu();
@@ -681,12 +700,13 @@ namespace IslandLife
             finalHudMeta.fontSize=Mathf.RoundToInt(13*scale);
             finalHudKeys.fontSize=Mathf.RoundToInt(14*scale);
             finalHudText.fontSize=Mathf.RoundToInt(17*scale);
-            finalObjectiveLabel.text=FinalInstruction();
+            finalObjectiveLabel.text=LocalMissionText;
             finalControlsLabel.text=mysteryTrail!=null ?
                 "<b>[J]</b> Sổ tay    <b>[M]</b> Vọng Triều    <b>[Esc]</b> Tạm dừng" :
                 "<b>[J]</b> Túi đồ và công việc    <b>[Esc]</b> Tạm dừng";
             if (potteryTrade != null) finalControlsLabel.text += villageCamera != null ? "    <b>[V]</b> Đơn gốm" : "    <b>[G]</b> Đơn gốm";
             if (villageCamera != null) finalControlsLabel.text += "    <b>[G]</b> Góc nhìn";
+            finalControlsLabel.text += HasLocalIslandMission ? "    <b>[U]</b> Làm việc    <b>[F7]</b> Hợp đồng    <b>[Chuột phải]</b> Đổi đảo" : "    <b>[Chuột phải]</b> Đổi đảo";
             float objectiveHeight=Mathf.Max(28*scale,finalHudText.CalcHeight(finalObjectiveLabel,inner));
             float progressAt=53*scale+objectiveHeight+9*scale;
             float keysHeight=Mathf.Max(22*scale,finalHudKeys.CalcHeight(finalControlsLabel,inner));
@@ -701,10 +721,7 @@ namespace IslandLife
             int minute = Mathf.FloorToInt(Mathf.Repeat(atmosphere.Minutes, 1440f));
             GUI.Label(new Rect(left,hud.y+6*scale,inner,21*scale),
                 $"NGÀY {(nightwatch!=null?nightwatch.DayNumber:dayNumber)}  ·  {minute / 60:00}:{minute % 60:00}  ·  {atmosphere.Weather}  ·  {notes.Coins} xu", finalHudMeta);
-            GUI.Label(new Rect(left,hud.y+30*scale,inner,21*scale),
-                potteryTrade!=null && potteryTrade.Tracked ? "◆  ĐƠN GỐM ISSUM" :
-                mysteryTrail!=null && mysteryTrail.Tracked ? "◆  HỒ SƠ VỌNG TRIỀU" :
-                trackingFish && SideJobsOpen && !soldFish ? "◆  NGHỀ CÁ" : "◆  NHIỆM VỤ ISSUM",finalHudTitle);
+            GUI.Label(new Rect(left,hud.y+30*scale,inner,21*scale),"◆  "+LocalMissionTitle,finalHudTitle);
             GUI.Label(new Rect(left,hud.y+53*scale,inner,objectiveHeight),finalObjectiveLabel,finalHudText);
             float progress=potteryTrade!=null && potteryTrade.Tracked ? potteryTrade.Progress :
                 mysteryTrail!=null && mysteryTrail.Tracked ? mysteryTrail.Progress :
@@ -713,6 +730,8 @@ namespace IslandLife
                 State == Chapter.Delivery ? .63f : State == Chapter.Guard ? .78f :
                 State == Chapter.Beacon ? .86f + ShipArrival*.14f :
                 expedition!=null ? (ExpeditionStage+1)/3f : 1f;
+            if(HasLocalIslandMission)progress=LocalContracts.LocalMissionProgress;
+            if(HasTrackedCareerMission)progress=careers.ActiveJob==IslandResidentSocial.Job.Farm?careers.Step/3f:careers.ActiveJob==IslandResidentSocial.Job.Fishing?careers.Step/2f:0f;
             Fill(new Rect(left,hud.y+progressAt,inner,4*scale),new Color(.23f,.32f,.36f,.93f));
             Fill(new Rect(left,hud.y+progressAt,inner*progress,4*scale),new Color(.91f,.66f,.29f));
             GUI.Label(new Rect(left,hud.y+progressAt+11*scale,inner,keysHeight),finalControlsLabel,finalHudKeys);
@@ -776,12 +795,19 @@ namespace IslandLife
                 $"Đã khám phá: {Visited}/{discoveries.Length}\n{sideJobs}" +
                 (potteryTrade != null ? "\n\n"+potteryTrade.Ledger : string.Empty) +
                 (nightwatch != null ? $"\n{nightwatch.Badge} · {nightwatch.Nights} đêm" : string.Empty), text);
-            if(mysteryTrail!=null)
+            string journalNotes = mysteryTrail != null ? mysteryTrail.Notes : string.Empty;
+            if (potteryTrade != null && potteryTrade.Saved.watchNoteRead)
+                journalNotes += (journalNotes.Length > 0 ? "\n\n" : string.Empty) +
+                    "Nước dưới vạch nhạt: men bãi cát tới vỉa sét.\n" +
+                    "Nước chạm vạch sẫm: đi cầu gỗ và các mặt đá phẳng.\n" +
+                    "Đường qua chòi luôn khô; nhìn cọc rồi chọn lối.";
+            if(journalNotes.Length > 0)
             {
-                var notesPanel=new Rect(16,y+inventoryHeight+6,width,mysteryTrail.Started?126:36);
+                float notesHeight = Mathf.Max(36, finalHudText.CalcHeight(new GUIContent(journalNotes), width - 26) + 16);
+                var notesPanel=new Rect(16,y+inventoryHeight+6,width,notesHeight);
                 Fill(notesPanel,new Color(.055f,.086f,.115f,.94f));
                 GUI.Label(new Rect(notesPanel.x+13,notesPanel.y+8,width-24,notesPanel.height-12),
-                    mysteryTrail.Notes,finalHudText);
+                    journalNotes,finalHudText);
             }
         }
 
@@ -794,3 +820,7 @@ namespace IslandLife
         }
     }
 }
+
+
+
+

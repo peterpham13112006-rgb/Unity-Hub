@@ -1,0 +1,373 @@
+{
+  "characters": [
+    {
+      "key": "SMG4",
+      "source": "SMG4 Character Pack.blend",
+      "vertices": 10676,
+      "bones": 54,
+      "height": 1.9
+    },
+    {
+      "key": "Kaizo",
+      "source": "SMG4 Character Pack.blend",
+      "vertices": 13559,
+      "bones": 56,
+      "height": 1.9
+    },
+    {
+      "key": "Saiko",
+      "source": "SMG4 Character Pack.blend",
+      "vertices": 11538,
+      "bones": 61,
+      "height": 1.9
+    },
+    {
+      "key": "Karen",
+      "source": "SMG4 Character Pack.blend",
+      "vertices": 9239,
+      "bones": 50,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen01",
+      "source": "Citizen NPC.fbx / Citizen 00amza_001",
+      "vertices": 1210,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen02",
+      "source": "Citizen NPC.fbx / Citizen 00amza_002",
+      "vertices": 973,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen03",
+      "source": "Citizen NPC.fbx / Citizen 00amza_003",
+      "vertices": 875,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen04",
+      "source": "Citizen NPC.fbx / Citizen 00amza_004",
+      "vertices": 1188,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen05",
+      "source": "Citizen NPC.fbx / Citizen 00amza_005",
+      "vertices": 1298,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen06",
+      "source": "Citizen NPC.fbx / Citizen 00amza_006",
+      "vertices": 866,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen07",
+      "source": "Citizen NPC.fbx / Citizen 00amza_007",
+      "vertices": 1004,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen08",
+      "source": "Citizen NPC.fbx / Citizen 00amza_008",
+      "vertices": 774,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen09",
+      "source": "Citizen NPC.fbx / Citizen 00amza_009",
+      "vertices": 796,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen10",
+      "source": "Citizen NPC.fbx / Citizen 00amza_010",
+      "vertices": 886,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen11",
+      "source": "Citizen NPC.fbx / Citizen 00amza_011",
+      "vertices": 708,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen12",
+      "source": "Citizen NPC.fbx / Citizen 00amza_012",
+      "vertices": 919,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen13",
+      "source": "Citizen NPC.fbx / Citizen 00amza_013",
+      "vertices": 802,
+      "bones": 17,
+      "height": 1.9
+    },
+    {
+      "key": "Citizen14",
+      "source": "Citizen NPC.fbx / Citizen 00amza_014",
+      "vertices": 874,
+      "bones": 17,
+      "height": 1.9
+    }
+  ],
+  "materials": [
+    {
+      "name": "SMG_CSM0_0059_SMG4_Hand_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Hand_TX.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0059_SMG4_Body_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Body_TX.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0059_SMG4_Mouth_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Mouth_TX.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_invis",
+      "texture": "",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0059_SMG4_Pupils_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Pupils_TX.png",
+      "cutout": true
+    },
+    {
+      "name": "SMG_CSM0_0059_SMG4_Head_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Head_TX.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0059_SMG4_Hair_TX",
+      "texture": "SMG_CSM0_0059_SMG4_Hair_TX.png",
+      "cutout": true
+    },
+    {
+      "name": "SMG_CSM0_0038_Kaizo_Clothing_M",
+      "texture": "SMG_CSM0_0038_Kaizo_Clothing_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0038_Kaizo_Mouth_M",
+      "texture": "SMG_CSM0_0038_Kaizo_Mouth_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0038_Kaizo_Body_M",
+      "texture": "SMG_CSM0_0038_Kaizo_Body_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0038_Kaizo_Pants_M",
+      "texture": "SMG_CSM0_0038_Kaizo_Pants_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0038_Kaizo_Hair_M",
+      "texture": "SMG_CSM0_0038_Kaizo_Hair_M.png",
+      "cutout": true
+    },
+    {
+      "name": "SMG_invis",
+      "texture": "",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0001_Saiko_Mouth_M",
+      "texture": "SMG_CSM0_0001_Saiko_Mouth_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0001_Saiko_Body_M",
+      "texture": "SMG_CSM0_0001_Saiko_Body_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0001_Saiko_Hair_M",
+      "texture": "SMG_CSM0_0001_Saiko_Hair_M.png",
+      "cutout": true
+    },
+    {
+      "name": "SMG_CSM0_0001_Saiko_Clothing_M",
+      "texture": "SMG_CSM0_0001_Saiko_Clothing_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0009_KarenStoreClerk_Hat_M",
+      "texture": "SMG_CSM0_0009_KarenStoreClerk_Hat_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0009_KarenStoreClerk_Apron_M",
+      "texture": "SMG_CSM0_0009_KarenStoreClerk_Apron_M.png",
+      "cutout": false
+    },
+    {
+      "name": "SMG_CSM0_0009_KarenStoreClerk_Head_M",
+      "texture": "SMG_CSM0_0009_KarenStoreClerk_Head_M.png",
+      "cutout": false
+    },
+    {
+      "name": "C01_05MANBODY",
+      "texture": "C01_05MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C01_05Man",
+      "texture": "C01_05Man.png",
+      "cutout": false
+    },
+    {
+      "name": "C02_02GBODY",
+      "texture": "C02_02GBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C02_02GF",
+      "texture": "C02_02GF.png",
+      "cutout": false
+    },
+    {
+      "name": "C03_06MAN",
+      "texture": "C03_06MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C03_06MANBODY",
+      "texture": "C03_06MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C04_01MANBODY",
+      "texture": "C04_01MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C04_01Man",
+      "texture": "C04_01Man.png",
+      "cutout": false
+    },
+    {
+      "name": "C05_07MANBODY",
+      "texture": "C05_07MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C05_07MAN",
+      "texture": "C05_07MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C06_09MANBODY",
+      "texture": "C06_09MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C06_09MAN_-",
+      "texture": "C06_09MAN_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C07_10MANBODY_-",
+      "texture": "C07_10MANBODY_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C07_10MAN_-",
+      "texture": "C07_10MAN_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C08_111MANBODY",
+      "texture": "C08_111MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C08_111MAN",
+      "texture": "C08_111MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C09_12MANBODY",
+      "texture": "C09_12MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C09_12MAN",
+      "texture": "C09_12MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C10_13MAN",
+      "texture": "C10_13MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C10_13MANBODY_-",
+      "texture": "C10_13MANBODY_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C11_14MANBODY",
+      "texture": "C11_14MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C11_14MAN_-",
+      "texture": "C11_14MAN_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C12_15MANBODY_-",
+      "texture": "C12_15MANBODY_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C12_15MAN_-",
+      "texture": "C12_15MAN_-.png",
+      "cutout": false
+    },
+    {
+      "name": "C13_16MAN",
+      "texture": "C13_16MAN.png",
+      "cutout": false
+    },
+    {
+      "name": "C13_16MANBODY",
+      "texture": "C13_16MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C14_08MANBODY",
+      "texture": "C14_08MANBODY.png",
+      "cutout": false
+    },
+    {
+      "name": "C14_08MAN_-",
+      "texture": "C14_08MAN_-.png",
+      "cutout": false
+    }
+  ],
+  "source": "User-provided SMG4 Character Pack.blend and Citizen NPC.fbx; original UV/textures retained. No external paid services."
+}

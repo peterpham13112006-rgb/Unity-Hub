@@ -1,0 +1,22 @@
+ISLAND LIFE - SMG / CITIZEN / SLUM
+
+Nguồn: các gói do người dùng cung cấp trong Assets/3d:
+- smg4-character-pack/source/SMG4 Character Pack.blend
+- citizen-npc-pack-1-character-lowpoly-mobile/source/Citizen NPC.fbx
+- slum-area-village-lowpoly/source/__Geometry (1).fbx
+Giữ nguyên hình dáng, UV và texture gốc. Chưa thấy tệp giấy phép trong các gói;
+không gán nhãn CC0 hoặc tự nhận quyền sở hữu các model nguồn.
+
+Blender 5.3: chuẩn hóa model, giữ rig SMG, gắn rig cho 14 Citizen, tạo Idle,
+Walk, Run, Jump, Swim và LOD; xuất FBX sử dụng trực tiếp trong IslandLifeFinal.
+Các tư thế Blender được chuyển thành clip Unity dựa trên bind pose của skin,
+giữ hướng khớp và tránh khác biệt kế thừa rotation khi qua FBX.
+Không sử dụng dịch vụ AI tạo model trả phí.
+
+18 mẫu nhân vật; 105 phần hiển thị cũ được thay, hệ thống gốc có 100 cư dân.
+Đảo Làng Bến Đông dùng bố cục Slum gốc, có nền đảo/cầu/bến, dữ liệu NavMesh
+riêng, 6 cư dân bổ sung và mốc bản đồ. Không ghi đè NavMesh đảo chính.
+Vật liệu phụ, đất, cỏ, sỏi, vũng mưa và dấu thời gian tái sử dụng từ dự án.
+
+Các model Tari không được dùng do một texture trang phục nguồn bị thiếu.
+Chi tiết xuất/kiểm tra và checkpoint: SketchfabReports/SMGSlum.

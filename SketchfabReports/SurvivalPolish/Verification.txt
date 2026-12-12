@@ -1,0 +1,23 @@
+ISLAND LIFE — KẾT QUẢ CUỐI 08/12/2026
+SurvivalPolish: PASS — 6 đảo có 12 sói/đảo, hoạt ảnh/di chuyển/cắn/hồi sinh/nhà trú/ban ngày/Bình yên; chỉ đường 6 đảo + 3 nghề + lưu tải + ghim thủ công; RuntimeErrors=0.
+IslandTransitFix: PASS — 6 đảo/6annex, HUD/nhiệm vụ riêng, slot tiến độ độc lập, quyền mở menu và ba góc nhìn, 6biển hai mặt; RuntimeErrors=0.
+FirstDay: PASS 9/9; Runtime errors/navigation warnings=0; 119coastal agents.
+ArchipelagoExpansion: PASS 18hợp đồng/66bước, thưởng1275 một lần, hẹn giờ/thử lại/lưu tải từng bước; 6đường nối đi bằng CharacterController thật;12workers đi/làm; RuntimeErrors=0.
+Wayfinding: PASS 6vùng và 6annex hai chiều, bến/qua biển/tái tính tuyến/sau cập bến/cửa nhà/góc camera; RuntimeErrors=0.
+WorldPropRefinement: PASS 23hũ+20renderer kiện hàng; giữ nguyên tất cả GameObject/transform/non-rendering component/quest/collider/NavMesh/NPC/door dữ liệu.
+C# runtime + Editor: compile độc lập exit0; DLL Unity thực tế đã nạp 00:30:54 và00:30:57.
+Editor frame sample cùng điểm Issum 1920x888/120frames, trước thay đổi hôm07/12: median18.85ms/p95 22.83; hiện tại:20.72ms/p95 28.52. Mẫu trong Editor tại điểm đứng cố định, không phải đo build/FPS độc lập hay so sánh kiểm soát hoàn toàn; không có đàn sói ban ngày trong mẫu này.
+
+EditorPlaying=False
+OriginalEditorPlayerAndClockRestored=True
+SaveSuffixRestored=True
+RealProfileRestored=True
+PlayModePreferenceRestored=True
+
+EditorBuildSettings SHA256=09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7
+OriginalCoastalNavigation SHA256=BED402238B1800EDEEA573D74568FCB6EA52548BC0D5A55C1C1046C40C906494
+Playing=False
+Paused=False
+Compiling=False
+Scene=Assets/Scenes/IslandLifeFinal.unity
+Dirty=False

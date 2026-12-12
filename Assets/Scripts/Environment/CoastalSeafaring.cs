@@ -33,6 +33,7 @@ namespace IslandLife
         public int CrewsAtSea => fleet.Count(v=>v.aboard);
         public bool IsCrewAfloat(NavMeshAgent agent) => agent != null && 
             fleet.Any(v=>v.aboard && v.crew.agent==agent && Vector3.Distance(v.crew.transform.position,v.hull.position)<.53f);
+        public bool TryGetCrewWork(IssumResident resident,out bool fishing,out Vector3 water){foreach(var b in fleet)if(b.crew==resident&&b.aboard){fishing=b.phase>=.52f&&b.phase<.72f;water=b.bobber.position;return true;}fishing=false;water=default;return false;}
         public Transform PlayerBoat => skiff?.hull;
         public Vector3 BoardingPoint { get; private set; }
         public float SwimStamina { get; private set; } = 1f;
@@ -55,8 +56,14 @@ namespace IslandLife
         private ColorAdjustments color;
         private VolumeProfile profile;
         private Material fishingFloatMaterial;
+        private Material fishingLineMaterial;
         private GUIStyle label;
         private float castAt = -1;
+        public bool PlayerLineOut=>IsBoarded&&castAt>=0&&Time.time<=castAt+4f;
+        public bool PlayerFishBite=>PlayerLineOut&&Time.time>=castAt;
+        public float LastPlayerCastAt {get;private set;}=-100;
+        public float LastPlayerReelAt {get;private set;}=-100;
+        public Vector3 PlayerBobberPosition=>skiff!=null?skiff.bobber.position:Vector3.zero;
         private float noticeUntil;
         private float throttle;
         private bool swimExhausted;
@@ -195,9 +202,10 @@ namespace IslandLife
             var rig = new GameObject("Dây câu");
             rig.transform.SetParent(floatObject.transform,false);
             var line = rig.AddComponent<LineRenderer>();
-            line.sharedMaterial = fishingFloatMaterial;
-            line.startWidth = .013f;
-            line.endWidth = .004f;
+            if(fishingLineMaterial==null){fishingLineMaterial=new Material(Shader.Find("Universal Render Pipeline/Unlit"));fishingLineMaterial.SetColor("_BaseColor",new Color(.67f,.72f,.63f));}
+            line.sharedMaterial = fishingLineMaterial;
+            line.startWidth = .0025f;
+            line.endWidth = .001f;
             line.positionCount = 3;
             line.shadowCastingMode = ShadowCastingMode.Off;
             floatObject.SetActive(false);
@@ -229,6 +237,9 @@ namespace IslandLife
 
         public bool SampleWater(Vector3 feet,out float level,out float depth)
         {
+            var clay = IslandClayJourney.Active;
+            if (IssumRoomEntrance.Active == null && !IsBoarded && clay != null && clay.TrySample(feet,out level,out depth))
+                return feet.y <= level + .27f && depth > .04f;
             level=Surface;
             depth=0;
             if (feet.x < ocean.bounds.min.x || feet.x > ocean.bounds.max.x ||
@@ -240,6 +251,21 @@ namespace IslandLife
         }
 
         public float MinimumDiveHeight(float depth) => Surface-Mathf.Min(2.4f,Mathf.Max(0,depth-.075f));
+        public bool TryFindFishingWater(Vector3 shore,out Vector3 water)
+        {
+            water=shore;water.y=Surface;
+            if(ocean.bounds.Contains(new Vector3(shore.x,Surface,shore.z))&&Floor(shore)<Surface-.16f)return true;
+            Vector3 preferred=skiff!=null?Vector3.ProjectOnPlane(skiff.hull.position-shore,Vector3.up).normalized:Vector3.forward;
+            if(preferred.sqrMagnitude<.1f)preferred=Vector3.forward;
+            for(float radius=.5f;radius<=16;radius+=.5f)
+                for(int direction=0;direction<12;direction++)
+                {
+                    Vector3 q=shore+Quaternion.Euler(0,direction*30,0)*preferred*radius;q.y=Surface;
+                    if(q.x<ocean.bounds.min.x||q.x>ocean.bounds.max.x||q.z<ocean.bounds.min.z||q.z>ocean.bounds.max.z)continue;
+                    if(Floor(q)<Surface-.16f){water=q;return true;}
+                }
+            return false;
+        }
 
         private void MeasureCoastBounds()
         {
@@ -436,6 +462,7 @@ namespace IslandLife
             if (castAt<0 || Time.time>castAt+4f)
             {
                 castAt=Time.time+2.5f;
+                LastPlayerCastAt=Time.time;
                 EmitWake(skiff.hull.position+skiff.hull.right*.85f,false);
                 Message("Đã thả câu. Chờ phao giật rồi bấm R.");
                 return true;
@@ -446,6 +473,7 @@ namespace IslandLife
                 return false;
             }
             castAt=-1;
+            LastPlayerReelAt=Time.time;
             day.AddSeaCatch();
             EmitWake(skiff.hull.position+skiff.hull.right*.75f,true);
             Message($"Cá biển trong giỏ · {day.SeaCatch}. Đem tới người bán cá, bấm B.");
@@ -519,6 +547,8 @@ namespace IslandLife
             lure.y=Surface+.038f+Mathf.Sin(Time.time*(bite?17:2.7f))*(bite?.058f:.019f);
             boat.bobber.position=lure;
             var reel=stern+Vector3.up*.54f+boat.hull.right*.34f;
+            if(boat==skiff){var arms=player.GetComponentInChildren<IslandSurvival.Player.IslandFirstPersonArms>();if(arms!=null&&arms.VisibleTool==IslandSurvival.Player.IslandFirstPersonArms.Tool.Rod&&arms.ToolVisible)reel=arms.RodTip;}
+            if(boat.crew!=null){var work=boat.crew.GetComponentInChildren<IslandResidentWork>();if(work!=null&&work.rod!=null&&work.rod.gameObject.activeSelf)reel=work.FishingLineOrigin;}
             boat.fishingLine.SetPosition(0,reel);
             boat.fishingLine.SetPosition(1,Vector3.Lerp(reel,lure,.58f)-Vector3.up*.08f);
             boat.fishingLine.SetPosition(2,lure);
@@ -569,7 +599,10 @@ namespace IslandLife
             if (Active==this) Active=null;
             if (profile!=null) Destroy(profile);
             if (fishingFloatMaterial!=null) Destroy(fishingFloatMaterial);
+            if (fishingLineMaterial!=null) Destroy(fishingLineMaterial);
         }
 
     }
 }
+
+

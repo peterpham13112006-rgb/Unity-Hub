@@ -1,0 +1,8 @@
+Main: grass=2100, gravelClusters=1200, puddles=22, trails=0
+NW: grass=420, gravelClusters=160, puddles=6, trails=1
+NE: grass=420, gravelClusters=160, puddles=8, trails=1
+SW: grass=420, gravelClusters=160, puddles=2, trails=1
+SE: grass=420, gravelClusters=160, puddles=8, trails=1
+All detail points grounded; no new colliders; serialized NPC assignments unchanged. Runtime changes limited to the existing merchant BindShop markers; 100 residents / 126 doors; G views retained; shaders supported.
+Wet/dry photos force shader weather globals only; real weather controller restored afterwards. No gameplay save or day-cycle change.
+RuntimeErrors=0; Passed=True. Automated placement and scene/render checks; not a complete manual traversal or FPS benchmark.

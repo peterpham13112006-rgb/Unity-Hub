@@ -1,0 +1,24 @@
+ISLAND LIFE — NÂNG CẤP CẢNH QUAN VÀ HÀNH TRÌNH QUẦN ĐẢO
+
+NPC
+100 NPC giữ nguyên model, danh tính, nghề, lịch sinh hoạt và điểm làm việc. Giữ model chi tiết ở khoảng cách xa hơn, texture CompressedHQ. Bổ sung động tác cho cư dân, bảo vệ và hoạt động tại trạm. Sáu cư dân Bến Đông có tuyến sinh hoạt theo nghề và động tác khác nhau.
+
+NỀN VÀ CÂY
+Hai địa hình đồi gốc được gán vật liệu nền có normal, roughness, AO và phản ứng ướt theo hệ thống mưa hiện có. Đá dùng phép chiếu theo mặt để tránh sọc kéo dọc. Thay 166 cây tán khối, bổ sung 15 cây lớn, 243 bụi và 827 cụm cỏ, sỏi. Ba mẫu thông cành kim làm bằng Blender, thay 44 cây thông và thêm 3 cây tại căn cứ kiểm lâm. Mỗi mẫu có 2 LOD. Giữ collider thân cây và NavMesh gốc. Thu nhỏ chi tiết phủ đất và làm dịu màu tán lá.
+
+SÁU CĂN CỨ VÀ NHIỆM VỤ
+Bờ Đông: tiếp vận ven biển; Đảo Rừng: kiểm lâm; Đảo Mỏ: an toàn mỏ đá; Đảo Đồng Cỏ: dược liệu; Đảo Bí Ẩn: di tích; Bến Đông: giao thương. 22 đạo cụ tạo nhận diện các căn cứ, không thêm collider trang trí.
+Mỗi vùng: đến căn cứ nhận việc, kiểm tra 3 điểm riêng, quay về nhận thưởng một lần. Nhấn Y gần điểm đánh dấu vàng. Tab mở bản đồ, bật lớp Nhiệm vụ để xem căn cứ và điểm đang cần đến. Giữ các phím cũ, bao gồm G đổi góc nhìn.
+Tiến trình được thêm vào save hiện tại bằng trường tùy chọn, đọc được save cũ. Không thay chuỗi nhiệm vụ chính.
+
+KIỂM TRA
+OpenWorld/Play.txt: sáu chuỗi nhiệm vụ, đường đi NavMesh tới trạm, thưởng một lần, lưu/đọc lại, 100 bộ xương/vật liệu NPC, cư dân Bến Đông đi/làm việc, vật liệu cảnh quan — Passed=True, RuntimeErrors=0.
+FirstDay/FinalPlayLast.txt: nhiệm vụ cũ 9/9; 119 coastal agents; 0 lỗi runtime/navigation.
+OpenWorld/Preservation.json: dữ liệu 100 NPC và các component cửa giống bản sao lưu; SHA256 NavMesh đảo chính giữ nguyên.
+Atlas minimap được cập nhật. Xem Minimap/Play.txt cho kiểm tra tương tác bản đồ cuối lượt.
+
+NGUỒN VÀ SAO LƯU
+Xem OpenWorld/BackupPath.txt và AssetSources.txt. Không dùng dịch vụ tạo model trả phí. Không tải thêm texture bên ngoài. Không tạo dự án hoặc scene thử nghiệm. Nguồn Blender: BuildConifers.py và Conifers.blend.
+Đây là lượt cải thiện tiếp trên dự án hiện có; đồ họa vẫn dựa vào chất lượng của các asset đang dùng.
+
+KIỂM TRA CUỐI: Minimap/Play.txt đạt Passed=True, RuntimeErrors=0; scene IslandLifeFinal đã lưu, không ở Play, không biên dịch.

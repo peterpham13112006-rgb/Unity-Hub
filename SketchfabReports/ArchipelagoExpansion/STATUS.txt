@@ -1,0 +1,33 @@
+ISLAND LIFE — QUẦN ĐẢO MỞ RỘNG ĐÃ TÍCH HỢP
+Ngày hoàn tất: 07/12/2026. Scene: Assets/Scenes/IslandLifeFinal.unity.
+
+KẾT QUẢ TRONG SCENE THẬT
+Mở rộng sáu khu bờ trên đảo gốc và các đảo Rừng, Mỏ, Đồng Cỏ, Bí Ẩn, Bến Đông. Mỗi khu có nền đất mới, đường nối vật lý với bờ cũ và NavMesh riêng. Không tạo scene thử nghiệm.
+Thêm 71 công trình từ 15 mẫu: nhà kiểm lâm, xưởng cưa, giàn mỏ, lò rèn, kho, nhà kính, cối xay, kho lương, đền đá, đài quan sát, phế tích, nhà trà, lò gốm, cổng torii, tháp canh. Các phòng/xưởng có lối vào, sàn, collider và móng/ramp bám đất. Đăng ký 62 mái che cho mưa/nguy hiểm ban đêm.
+Thêm 544 cây và 531 bụi cây: 332 cây tại vùng mới và 212 cây bổ sung trên các đảo cũ; giữ các tuyến đi và cửa nhà. Sửa hướng trục của 248 cây tán rộng mới; giữ chiều cao, không đổi collider. Audit cây có nền đỡ; một gốc chìm 0,0612m dưới nền chồng Bến Đông, không có cây nổi. Sửa LODGroup trùng renderer ở ba prefab thông và các clone scene.
+Thêm 12 cư dân dùng 12 mẫu Citizen khác nhau. Mỗi đảo có hai người với nghề riêng, đi giữa các trạm và thao tác làm việc. Giữ nguyên 100 IssumResident và 6 cư dân Slum cũ.
+
+NHIỆM VỤ VÀ ĐIỀU KHIỂN
+18 hợp đồng/66 công đoạn, mỗi vùng ba nhiệm vụ theo nghề: thương cảng/gốm, kiểm lâm/gỗ, khai thác/luyện kim, nông trang/nhà kính, di tích/quan sát, trà/gốm/lễ hội Bến Đông.
+Luật: một hợp đồng tại một thời điểm; túi vật tư mượn riêng tối đa ba kiện; giữ phím làm việc; lấy/giao đúng trạm; thao tác máy/lò trong nhịp an toàn; hợp đồng cuối mỗi vùng có hạn 120 giây. Hết giờ có thể nhận lại, không mất đồ sinh tồn. Chỉ nhận thưởng một lần. Tổng thưởng cả chuỗi: 1275 xu.
+U: nhận/trả việc tại căn cứ; giữ U tại trạm để thực hiện. F7: sổ hợp đồng. Delete khi mở sổ: trả hợp đồng. Tab: bản đồ và đường đi. G: giữ nguyên ba góc nhìn.
+Tiến độ hợp đồng lưu trong save hiện có, có thể nạp save cũ. Sửa restore xu tuyệt đối, reset bộ đếm thu thập/khám phá trước khi nạp, cập nhật pendingSave sau ghi để không phục hồi bản tiến độ cũ.
+
+BẢN ĐỒ
+Atlas mới 2048px bao gồm cả sáu phần đất mở rộng, bounds285m tâm(5,-10). Có mốc căn cứ và mục tiêu công đoạn. Sửa click map lấy đúng collider nền Land-0..5/Bến Đông, bỏ qua mái nhà. Bản đồ có đường đi bộ và chặng đi thuyền khi cần.
+
+KIỂM TRA ĐÃ CHẠY TRÊN UNITY ĐANG MỞ
+1. ArchipelagoExpansion/Play.txt — PASS mới nhất: đi bằng CharacterController thực qua sáu lối nối; đường Nav hai chiều tới mọi trạm; 18 nhiệm vụ/66 công đoạn; đầy túi, hết giờ/nhận lại, nhịp an toàn, thưởng một lần, lưu/tải đầy đủ từng bước. 12/12 cư dân mới có cả lượt đi và làm việc (37 lượt ghé trạm). RuntimeErrors=0.
+2. FirstDay/FinalPlayLast.txt — PASS9/9 nhiệm vụ cũ; kiểm tra giao hàng, thưởng/nạp, hoàng hôn/ngày hai, câu cá, rương/khám phá. Runtime errors/navigation warnings=0. Kiểm tra này gọi tương tác và di chuyển đến điểm, không giả lập bàn phím/va chạm.
+3. Minimap/Play.txt — PASS atlas, hướng tọa độ, click đúng cao độ trên cả sáu khu mới, bộ lọc, zoom, waypoint, đóng/mở giữ lại con trỏ và thời gian; một camera runtime; save người dùng được giữ. RuntimeErrors=0.
+4. Wayfinding/Play.txt — PASS tuyến bờ cũ/căn cứ mới cả hai chiều ở sáu khu; đường đến xóm kiểm lâm qua bến thuyền; sáu vùng cũ, tự tính lại khi cập bến, tiếp cận cửa nhà, từ chối điểm biển không có đường, đổi hướng theo camera. RuntimeErrors=0.
+5. Preservation.json — PASS: 100 component IssumResident và186 component IssumDoor (kể cả inactive) có serialized data giống bản sao lưu. CoastalNavigation.asset SHA256 không đổi: BED402238B1800EDEEA573D74568FCB6EA52548BC0D5A55C1C1046C40C906494. EditorBuildSettings.asset SHA256 không đổi:09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7.
+C# biên dịch thành công trong Editor thật. Các QA dùng profile riêng và khôi phục save/thiết lập cũ.
+
+HIỆU NĂNG VÀ GIỚI HẠN KIỂM TRA
+Mẫu120 frame tại cùng góc Issum trong Editor1920x888, AI hoạt động, không đi bộ: trước median15,56ms/p9517,12ms; sau median19,90ms/p9527,30ms. Đây là mẫu tại một góc nhìn, không phải bảo đảm FPS standalone hoặc toàn bản đồ. Chưa chạy build phát hành hay kiểm tra chơi dài nhiều giờ. Tương tác nhiệm vụ được kiểm bằng API; va chạm sáu đường nối được kiểm riêng bằng CharacterController.Move.
+
+SAO LƯU VÀ ẢNH
+BackupPath.txt trỏ bản scene/mã trước tích hợp. Các bản bổ sung nằm trong Backups/ArchipelagoFinalReview-20261207_003517, Backups/Archipelago-tree-axis-20261207_003948, Backups/ConiferLOD-20261207_001410 và Backups/ArchipelagoMap-*.
+Ảnh runtime mới nhất: District-0.png..District-5.png, After-Issum.png. Ảnh bản đồ: ../Minimap/world-map-after.png và ../Wayfinding/Route-map.png.
+Tài nguyên mới đều được sử dụng trong scene chính. Tái sử dụng nguồn Citizen/cây/vật liệu sẵn có; công trình modular tạo trực tiếp bằng Editor Script. Không dùng dịch vụ AI model trả phí, không tải thêm texture.

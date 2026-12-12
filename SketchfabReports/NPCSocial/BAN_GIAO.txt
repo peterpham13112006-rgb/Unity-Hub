@@ -1,0 +1,16 @@
+ISLAND LIFE — HỘI THOẠI, CHỢ VÀ NHIỆM VỤ NGHỀ
+Ngày: 02/12/2026. Scene: Assets/Scenes/IslandLifeFinal.unity.
+
+Cách chơi trong Unity: mở scene IslandLifeFinal, bấm Play rồi vào game. Đến gần NPC và bấm T. Chọn Trò chuyện, Công việc, Mua bán hoặc Túi nghề bằng chuột. T/Esc đóng hội thoại. N mở túi nghề khi đang khám phá. G vẫn đổi ba góc nhìn, F vẫn dành cho tuyến nhiệm vụ cũ.
+
+Nông dân: nhận việc, đi theo dấu ! đến luống cây; H làm đất, gieo và thu hoạch (mỗi bước 2 giây, rời luống sẽ ngắt); trở lại đúng người giao việc nhận 12 xu + 3 lúa.
+Người bán hàng: nhận kiện và mang đến đúng người nhận, T > Công việc > Giao kiện hàng; thưởng 16 xu. Kiện hàng theo nhân vật ở góc thứ ba.
+Ngư dân: nhận việc, H thả câu tại điểm câu ở bờ, đợi cá cắn rồi H kéo trong 3 giây; hoặc R câu từ thuyền theo cơ chế hiện có. Cần tự câu 2 cá rồi mang về; cá mua không tăng tiến độ. Nộp 2 cá nhận 18 xu.
+Một việc mỗi lần; từng người/từng loại việc chỉ thưởng một lần trong ngày. Có thể trả lại việc đang nhận.
+
+Chợ dùng chung xu hiện có: lúa mua 4/bán 2, cá mua 9/bán 6, bữa ăn mua 8/bán 4. Quầy đóng khi NPC không bán hàng. Cá biển dùng chung giỏ cá trên thuyền. Bữa ăn trong túi N hồi tối đa 24 HP, không mất món khi đầy máu.
+Các món, xu, tồn quầy, công việc dở dang và lịch nhận thưởng lưu cùng hồ sơ cũ. Có hiệu ứng nhận xu, bụi làm ruộng, bọt nước và dấu công việc 3D; dùng chung pool và vật liệu/đạo cụ hiện có.
+
+Kiểm tra: Play.txt ghi kiểm thử giao dịch, chống nhận trùng thưởng, làm ruộng ngắt giữa chừng, cá mua không tính, ăn/hồi máu, lưu và tải. Kiểm thử dùng hồ sơ riêng, không ghi đè bản lưu của người chơi. Screenshot market-dialogue.png và career-dialogue.png là ảnh chạy thật; QA đưa nhân vật tới mục tiêu để kiểm tra tương tác, không thay cho kiểm tra đi bộ toàn map.
+Sao lưu trước thay đổi: Backups/NPCSocial-before-20261202_005458 (scene và mã liên quan). Không phục hồi toàn scene này nếu muốn giữ tay góc thứ nhất mới; sao lưu FirstPersonArms đã chứa hệ thống hội thoại.
+Kiểm tra cuối: tuyến nhiệm vụ cũ 9/9; 119 coastal agents; 0 runtime error/navigation warning; Build Settings giữ nguyên; Editor ở Edit Mode, scene đã lưu. Kiểm thử tự động chuyển nhân vật tới mục tiêu, không mô phỏng một lượt đi bộ toàn bản đồ.

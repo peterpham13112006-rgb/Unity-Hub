@@ -1,0 +1,19 @@
+PASS region=0 target=NHIỆM VỤ ISSUM metres=10 m edge=False
+PASS region=1 target=Bảng hợp đồng của đảo metres=66 m edge=True
+PASS region=2 target=Bảng hợp đồng của đảo metres=39 m edge=True
+PASS region=3 target=Bảng hợp đồng của đảo metres=51 m edge=True
+PASS region=4 target=Bảng hợp đồng của đảo metres=49 m edge=True
+PASS region=5 target=Bảng hợp đồng của đảo metres=68 m edge=True
+PASS actual camera mode Thứ nhất meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:905.55, y:425.59, width:248.64, height:85.67)
+PASS actual camera mode Qua vai meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:882.88, y:380.47, width:248.64, height:85.67)
+PASS actual camera mode Thứ ba meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:897.29, y:258.56, width:248.64, height:85.67)
+PASS actual CharacterController movement decreased metres 9.78 -> 8.94
+PASS actual dialogue job Farm -> Luống cây cần chăm sóc / 2 m
+PASS actual dialogue job Delivery -> Người nhận kiện hàng / 2 m
+PASS actual dialogue job Fishing -> Điểm câu ven bờ / 20 m
+PASS work-stage/full reload/manual pin and explicit local-dock metres before sea
+DIAG verified sea fixture=(0.00, 5.05, 110.00) player=(-59.27, 6.96, 54.00) waypoint=(0.00, 5.05, 110.00) route=Chưa có lối đi tới điểm này walking=False boat=False HUDVisible=False HUDTarget=(0.00, 5.05, 110.00)
+PASS picker/map/pause/social/home hiding and verified deep-sea rejection (no registered ground or NavMesh within1m)
+PASS actual native house door/wall occlusion gives directional cue
+PASS off-screen right and behind/elevated-camera destination retain metres; 180-degree rear arrow points down with explicit rear-target hint
+Passed=True; RuntimeErrors=0; Stage=17; tests use actual scene/routes/camera modes and CharacterController; no hardware input synthesized. Camera pose overrides are runtime-only for direction/occlusion fixtures.

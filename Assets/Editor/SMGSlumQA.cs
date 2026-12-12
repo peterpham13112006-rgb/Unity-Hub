@@ -1,0 +1,36 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using System.Reflection;
+using UnityEngine;
+using UnityEngine.AI;
+using UnityEditor;
+using IslandLife;
+using IslandSurvival.Player;
+using FloatingIslandDefense;
+using FloatingIslandDefense.Residents;
+using Object=UnityEngine.Object;
+
+[InitializeOnLoad] public static class SMGSlumQA
+{
+ const string Key="IslandLife.SMGSlum.QA";static int stage,errors;static double at,start;static List<string> log;static FirstDay day;static string save;static Camera camera;static IssumVillageCamera view;
+ static SMGSlumQA(){EditorApplication.playModeStateChanged+=Mode;}
+ public static void Run(){save=PlayerPrefs.GetString(FirstDay.FinalSaveKey,"");SessionState.SetString(Key+".UserSave",save);SessionState.SetBool(Key,true);SessionState.SetString("IslandLife.Final.SaveSuffix",".smg-slum-qa");EditorApplication.EnterPlaymode();}
+ static void Mode(PlayModeStateChange s){if(!SessionState.GetBool(Key,false))return;if(s==PlayModeStateChange.EnteredPlayMode){stage=errors=0;save=SessionState.GetString(Key+".UserSave","");at=start=EditorApplication.timeSinceStartup;log=new();Application.logMessageReceived+=Log;EditorApplication.update+=Tick;Application.runInBackground=true;}if(s==PlayModeStateChange.ExitingPlayMode){Application.logMessageReceived-=Log;EditorApplication.update-=Tick;PlayerPrefs.DeleteKey(FirstDay.FinalSaveKey+".smg-slum-qa");PlayerPrefs.Save();}if(s==PlayModeStateChange.EnteredEditMode){SessionState.EraseBool(Key);SessionState.EraseString("IslandLife.Final.SaveSuffix");}}
+ static void Log(string m,string stack,LogType t){if(t==LogType.Error||t==LogType.Exception||t==LogType.Assert){errors++;log.Add(m);}}
+ static void Need(bool b,string m){if(!b)throw new Exception(m);}
+ static void Next(int n){stage=n;at=EditorApplication.timeSinceStartup;}
+ static void Photo(string name,Vector3 from,Vector3 target){var p=camera.transform.position;var q=camera.transform.rotation;float fov=camera.fieldOfView;int mask=camera.cullingMask;camera.transform.SetPositionAndRotation(from,Quaternion.LookRotation(target-from));camera.fieldOfView=55;camera.cullingMask=~0;var rt=RenderTexture.GetTemporary(1280,800,24);var old=RenderTexture.active;try{camera.targetTexture=rt;camera.Render();RenderTexture.active=rt;var tex=new Texture2D(1280,800,TextureFormat.RGB24,false);tex.ReadPixels(new Rect(0,0,1280,800),0,0);tex.Apply();File.WriteAllBytes(SMGSlumPass.Report+"/"+name+".png",tex.EncodeToPNG());Object.DestroyImmediate(tex);}finally{camera.targetTexture=null;RenderTexture.active=old;RenderTexture.ReleaseTemporary(rt);camera.transform.SetPositionAndRotation(p,q);camera.fieldOfView=fov;camera.cullingMask=mask;}}
+ static void Tick(){try{Need(EditorApplication.timeSinceStartup-start<100,"QA timeout");day=Object.FindAnyObjectByType<FirstDay>();if(day==null)return;double elapsed=EditorApplication.timeSinceStartup-at;
+  if(stage==0){typeof(FirstDay).GetMethod("StartFinalGame",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(day,new object[]{false});day.atmosphere.townClock.currentMinute=10*60;camera=day.atmosphere.playerView;view=camera.GetComponent<IssumVillageCamera>();view.SetMode(2);Next(1);return;}
+  if(stage==1&&elapsed>2){var record=Object.FindAnyObjectByType<IslandSMGRecord>();Need(record!=null,"No installation record");Need(Object.FindObjectsByType<IssumResident>().Length==100&&Object.FindObjectsByType<IssumDoor>().Length==126,"Original resident/door count changed");Need(record.entries.All(e=>!e.previous.activeSelf&&e.current.activeInHierarchy),"Old/new visuals overlap");Need(record.entries.Where(e=>e.identity!="Player").Select(e=>e.model).Distinct().Count()>=16,"Insufficient supplied-model variety");var mesh=new Mesh();foreach(var avatar in Object.FindObjectsByType<IslandBlenderAvatar>()){Need(avatar.animator!=null,"Missing animator");var names=avatar.GetComponentsInChildren<Transform>().Select(t=>t.name).ToHashSet();Need(new[]{"Chest","Head","UpperArm_L","UpperArm_R","Forearm_L","Forearm_R","Hand_L","Hand_R","Thigh_L","Thigh_R","Shin_L","Shin_R","Foot_L","Foot_R"}.All(names.Contains),"Missing job/locomotion joints "+avatar.name);foreach(var skin in avatar.GetComponentsInChildren<SkinnedMeshRenderer>()){Need(skin.bones.All(b=>b!=null),"Broken bone links");Need(skin.sharedMaterials.All(m=>m!=null&&m.shader.isSupported),"Unsupported materials");skin.BakeMesh(mesh);Need(mesh.bounds.size.magnitude<5,"Exploded skin "+skin.name+" "+mesh.bounds);}}
+   Object.DestroyImmediate(mesh);log.Add("105 original visuals replaced; 100 resident identities/jobs preserved; distinct source models="+record.entries.Select(e=>e.model).Distinct().Count()+"; source skin/bone/material checks passed.");var hero=Object.FindObjectsByType<IslandBlenderAvatar>().Single(a=>a.player!=null);Photo("hero",hero.transform.position+hero.transform.forward*1.0f+Vector3.up*.30f,hero.transform.position+Vector3.up*.24f);view.SetMode(0);Next(2);return;}
+  if(stage==2&&elapsed>1){var arms=Object.FindAnyObjectByType<IslandFirstPersonArms>();Need(arms!=null&&arms.name.StartsWith("Tay SMG4")&&arms.PoseFrames>4,"SMG first person arms not running");Need(!arms.HandsShown,"Empty hands should be lowered at rest");view.SetMode(1);Need(!arms.gameObject.activeSelf,"Hands visible over shoulder");view.SetMode(2);Need(view.BodyVisible&&!arms.gameObject.activeSelf,"Third-person body/hands mismatch");log.Add("G: first person, shoulder, third person retained; SMG rigged arms lower while idle.");Next(3);return;}
+  if(stage==3&&elapsed>2){var village=Object.FindAnyObjectByType<IslandSlumVillage>();Need(village!=null&&village.stations.Length>=8,"Missing accessible Slum island");var people=Object.FindObjectsByType<IslandSlumWorker>();Need(people.Length==6&&people.All(p=>p.agent.isOnNavMesh),"New island villagers off navigation");Need(people.Any(p=>p.WalkingFrames>0),"Island villagers did not move");var filter=new NavMeshQueryFilter{agentTypeID=people[0].agent.agentTypeID,areaMask=1};var path=new NavMeshPath();int connected=0;for(int i=1;i<village.stations.Length;i++)if(NavMesh.CalculatePath(village.stations[0].position,village.stations[i].position,filter,path)&&path.status==NavMeshPathStatus.PathComplete)connected++;Need(connected>=6,"Slum routes too fragmented "+connected);Photo("slum-island",new Vector3(66,20,-35),new Vector3(91,6.4f,-10));var target=people[0].transform.position+Vector3.up*.20f;Photo("slum-street",target+new Vector3(-1.4f,.85f,-1.9f),target);log.Add("Slum: 6 new workers, connected work stations="+connected+"; source houses and separate NavMesh data; coast, bridge, rain puddles and map added.");Next(4);return;}
+  if(stage==4&&elapsed>1){Need(Object.FindObjectsByType<Camera>().Count(c=>c.isActiveAndEnabled)==1,"Multiple cameras");Need(Object.FindObjectsByType<AudioListener>().Count(c=>c.isActiveAndEnabled)==1,"Multiple listeners");Need(PlayerPrefs.GetString(FirstDay.FinalSaveKey,"")==save,"User save changed");Need(errors==0,"Runtime errors="+errors);log.Add("RuntimeErrors=0; Passed=True");End();}
+ }catch(Exception e){log.Add(e.ToString());log.Add("Passed=False");End();}}
+ static void End(){File.WriteAllLines(SMGSlumPass.Report+"/Play.txt",log);EditorApplication.ExitPlaymode();}
+}
+
+

@@ -1,0 +1,910 @@
+Read-only saved-scene inventory. Overlays require upward mesh triangles within 8.5cm above registered physical land; foundations are not selected merely by material name. Geometry JSON contains real world vertices, masks and triangle indices.
+Scene=Assets/Scenes/IslandLifeFinal.unity; PhysicalGround=21; GroundRenderers=92
+original physical ground | region=0 | Island Life • Coastal Archipelago/Issum • Đảo chính | Assets/IslandLifeFinal/MarketNorth/Generated/Pass-20261120_170553_825/GardenRoadGround.asset | vertices=1020123; triangles=340041; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-8.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-9.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-10.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-11.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-3.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-12.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-13.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-14.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+original physical ground | region=4 | Island Life • Coastal Archipelago/Đảo Bí Ẩn | Assets/Experiments/FloatingIslandDefense/IslandLifeCoast_20261114_162325_710/Coast_4.asset | vertices=6561; triangles=12800; colors=0; mixed=0
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-1.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-4.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-5.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-6.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-3.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+original physical ground | region=2 | Island Life • Coastal Archipelago/Đảo Mỏ | Assets/Experiments/FloatingIslandDefense/IslandLifeCoast_20261114_162325_710/Coast_2.asset | vertices=6561; triangles=12800; colors=0; mixed=0
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-1.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-4.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-5.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-6.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-3.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+original physical ground | region=1 | Island Life • Coastal Archipelago/Đảo Rừng | Assets/Experiments/FloatingIslandDefense/IslandLifeCoast_20261114_162325_710/Coast_1.asset | vertices=6561; triangles=12800; colors=0; mixed=0
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-1.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-4.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-5.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-6.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-3.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+original physical ground | region=3 | Island Life • Coastal Archipelago/Đảo Đồng Cỏ | Assets/Experiments/FloatingIslandDefense/IslandLifeCoast_20261114_162325_710/Coast_3.asset | vertices=6561; triangles=12800; colors=0; mixed=0
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-1.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-4.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-5.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-6.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/IslandReview/Pass-20261121_180104_643/Coast-Tint-3.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=- (0x0)
+    _MainTex=- (0x0)
+    _BumpMap=- (0x0)
+grounded visual overlay | region=-1 | Island Life • Cảnh quan quần đảo tự nhiên/Lối mòn bám địa hình • NE | Assets/IslandLifeFinal/NaturalLandscape/Meshes/Path-NE.asset | vertices=1188; triangles=396; colors=1188; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Path-NE.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2030; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Cảnh quan quần đảo tự nhiên/Lối mòn bám địa hình • NW | Assets/IslandLifeFinal/NaturalLandscape/Meshes/Path-NW.asset | vertices=1206; triangles=402; colors=1206; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Path-NW.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2030; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Cảnh quan quần đảo tự nhiên/Lối mòn bám địa hình • SE | Assets/IslandLifeFinal/NaturalLandscape/Meshes/Path-SE.asset | vertices=126; triangles=42; colors=126; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Path-SE.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2030; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Cảnh quan quần đảo tự nhiên/Lối mòn bám địa hình • SW | Assets/IslandLifeFinal/NaturalLandscape/Meshes/Path-SW.asset | vertices=1386; triangles=462; colors=1386; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Path-SW.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2030; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Nền và vườn Tây Nam/Đất–cỏ • bám địa hình thật | Assets/IslandLifeFinal/SouthwestGround/Meshes/Ground.asset | vertices=6083; triangles=3911; colors=6083; mixed=0.02120664
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-21.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2021; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=5 | Island Life • Quần đảo mở rộng và công trình nghề/Bến Đông · Phố nghề mới/Bờ mở rộng • Bến Đông · Phố nghề mới | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-5.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1533638
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-5.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=5 | Island Life • Quần đảo mở rộng và công trình nghề/Bến Đông · Phố nghề mới/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-5.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+annex physical ground/connector | region=0 | Island Life • Quần đảo mở rộng và công trình nghề/Issum · Khu thợ ven biển/Bờ mở rộng • Issum · Khu thợ ven biển | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-0.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1430545
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=0 | Island Life • Quần đảo mở rộng và công trình nghề/Issum · Khu thợ ven biển/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-0.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+annex physical ground/connector | region=4 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Bí Ẩn · Thành di tích/Bờ mở rộng • Đảo Bí Ẩn · Thành di tích | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-4.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1514507
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-4.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=4 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Bí Ẩn · Thành di tích/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-4.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+annex physical ground/connector | region=2 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Mỏ · Khu luyện kim/Bờ mở rộng • Đảo Mỏ · Khu luyện kim | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-2.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1535764
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-2.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=2 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Mỏ · Khu luyện kim/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-2.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+annex physical ground/connector | region=1 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Rừng · Xóm kiểm lâm/Bờ mở rộng • Đảo Rừng · Xóm kiểm lâm | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-1.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1509193
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=1 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Rừng · Xóm kiểm lâm/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-1.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+annex physical ground/connector | region=3 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Đồng Cỏ · Nông trang/Bờ mở rộng • Đảo Đồng Cỏ · Nông trang | Assets/IslandLifeFinal/ArchipelagoExpansion/Land-3.asset | vertices=9409; triangles=14464; colors=9409; mixed=0.1538952
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Ground-3.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2015; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+annex physical ground/connector | region=3 | Island Life • Quần đảo mở rộng và công trình nghề/Đảo Đồng Cỏ · Nông trang/Đường nối liên tục • có collider thật | Assets/IslandLifeFinal/ArchipelagoExpansion/Connector-3.asset | vertices=130; triangles=128; colors=0; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Materials/JI_Wood_Dark.mat | Universal Render Pipeline/Lit | Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader | queue=2000; UseColor=-1; GroundMode=-1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _MainTex=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/AgedWorld/Textures/SaltOak_Normal.png (512x512)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 1 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-1.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-2.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 2 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-2.asset | vertices=54; triangles=52; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-2.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 3 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-3.asset | vertices=60; triangles=58; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-2.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 4 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-4.asset | vertices=34; triangles=32; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-2.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 5 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-5.asset | vertices=30; triangles=28; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-7.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 6 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-6.asset | vertices=44; triangles=42; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-7.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 7 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-7.asset | vertices=24; triangles=22; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-7.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và khu dân cư bổ sung/Lối đi nối nhà mới/Đường đất liên tục 8 | Assets/IslandLifeFinal/EnvironmentExpansion/Paths/Branch-8.asset | vertices=46; triangles=44; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-7.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Vườn và sinh hoạt cảng/Đất–cỏ • bám địa hình thật | Assets/IslandLifeFinal/HarborGarden/Meshes/Ground.asset | vertices=6545; triangles=9775; colors=6545; mixed=0.02093201
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-16.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2021; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đường đất chợ có chi tiết | Assets/IslandLifeFinal/MarketRoads/Meshes/RoadSurface.asset | vertices=59363; triangles=110047; colors=59363; mixed=0.07019524
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-17.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=1; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-18.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2021; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+original physical ground | region=5 | Island Life • Đảo Làng Bến Đông • Slum/Coast_5 • Đảo Làng Bến Đông | Assets/IslandLifeFinal/HousesGround/BenDongCoast.asset | vertices=6561; triangles=12800; colors=6561; mixed=1
+  Assets/IslandLifeFinal/SMGSlum/Materials/SlumCoast.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=1; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Nhà Bến Đông • cửa và nội thất thật/Đường đất nối nhà với bến | Assets/IslandLifeFinal/HousesGround/Pass-20261204_095030/BenDongPaths.asset | vertices=364; triangles=350; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Đảo Nhật Bản • Bến Đông/Ngõ Nhật uốn theo khu dân cư • không đường vòng | Assets/IslandLifeFinal/ArchipelagoExpansion/Settlement/JapaneseRelayout/Japanese-OrganicLanes.asset | vertices=5572; triangles=7332; colors=5572; mixed=0
+  Assets/IslandLifeFinal/ArchipelagoExpansion/Settlement/JapaneseRelayout/Japanese-OrganicLanes.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2026; UseColor=1; GroundMode=0; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Đảo Nhật Bản • Bến Đông/Phố Nhật ven đảo • nhà liền xóm và đường vòng/Đường vòng ven xóm • ngõ Nhật liên thông | Assets/IslandLifeFinal/JapaneseIsland/Dense-20261204_235909/LaneNetwork.asset | vertices=8228; triangles=9828; colors=8228; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Dense-20261204_235909/VillageLanes.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2026; UseColor=1; GroundMode=0; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Đảo Nhật Bản • Bến Đông/Xóm mới • nhà và ngõ vườn Nhật/Thảm cỏ chuyển tiếp ra bãi biển | Assets/IslandLifeFinal/JapaneseIsland/Expansion-20261204_230342/GardenGround.asset | vertices=5031; triangles=9728; colors=5031; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Expansion-20261204_230342/GardenGrass.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2024; UseColor=1; GroundMode=1; ZWrite=0
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Đảo Nhật Bản • Bến Đông/Xóm mới • nhà và ngõ vườn Nhật/Đường chính • ngõ vườn • lối vào hiên | Assets/IslandLifeFinal/JapaneseIsland/Expansion-20261204_230342/VillageLanes.asset | vertices=3112; triangles=4530; colors=3112; mixed=0
+  Assets/IslandLifeFinal/JapaneseIsland/Expansion-20261204_230342/VillageSoil.mat | IslandLife/Reference Ground PBR | Assets/IslandLifeFinal/ReferenceGround/ReferenceGround.shader | queue=2026; UseColor=-1; GroundMode=-1; ZWrite=-1
+    _SoilTex=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassTex=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _SoilNormal=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughTex=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOTex=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Island Life • Đảo Làng Bến Đông • Slum/Đảo Nhật Bản • Bến Đông/Đường đất nối hiên và bến | Assets/IslandLifeFinal/JapaneseIsland/Pass-20261204_224009/Paths.asset | vertices=498; triangles=484; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Nhà Rừng/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-12-03.asset | vertices=48; triangles=46; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Nhà Rừng/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-12-02.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Nhà Rừng/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-12-00.asset | vertices=54; triangles=52; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Ruộng Cối Xay/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-03-02.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Ruộng Cối Xay/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-03-03.asset | vertices=34; triangles=32; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Ruộng Cối Xay/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-03-00.asset | vertices=26; triangles=24; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Ruộng Cối Xay/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-03-01.asset | vertices=22; triangles=20; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Rừng Ven Bờ Bắc/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-10-00.asset | vertices=28; triangles=26; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Rừng Ven Bờ Bắc/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-10-01.asset | vertices=28; triangles=26; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Bắc Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-09-04.asset | vertices=34; triangles=32; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Bắc Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-09-03.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Bắc Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-09-05.asset | vertices=22; triangles=20; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Nam Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-02-01.asset | vertices=22; triangles=20; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Nam Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-02-02.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Nam Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-02-00.asset | vertices=28; triangles=26; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Sân Nam Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-02-03.asset | vertices=38; triangles=36; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Bờ Tây/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-00-00.asset | vertices=82; triangles=80; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Bờ Tây/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-00-02.asset | vertices=80; triangles=78; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Bờ Tây/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-00-04.asset | vertices=24; triangles=22; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Bờ Tây/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-00-01.asset | vertices=122; triangles=120; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Chợ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-11-00.asset | vertices=18; triangles=16; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Chợ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-11-01.asset | vertices=38; triangles=36; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-07-01.asset | vertices=44; triangles=42; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-07-00.asset | vertices=46; triangles=44; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-07-05.asset | vertices=30; triangles=28; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-07-04.asset | vertices=38; triangles=36; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Vườn Sau Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-07-03.asset | vertices=50; triangles=48; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Chân Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-04-00.asset | vertices=28; triangles=26; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Chân Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-04-02.asset | vertices=42; triangles=40; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Chân Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-04-04.asset | vertices=32; triangles=30; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Chân Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-04-03.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Chân Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-04-05.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Hoa Ven Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-08-02.asset | vertices=18; triangles=16; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Hoa Ven Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-08-00.asset | vertices=28; triangles=26; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Hoa Ven Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-08-05.asset | vertices=20; triangles=18; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Hoa Ven Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-08-01.asset | vertices=30; triangles=28; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Hoa Ven Thành/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-08-03.asset | vertices=30; triangles=28; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Thợ Gốm/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-01-01.asset | vertices=52; triangles=50; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Thợ Gốm/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-01-00.asset | vertices=26; triangles=24; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Thợ Gốm/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-01-02.asset | vertices=44; triangles=42; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Vườn Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-05-01.asset | vertices=18; triangles=16; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Vườn Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-05-00.asset | vertices=18; triangles=16; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đảo Mỏ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-13-00.asset | vertices=44; triangles=42; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đảo Mỏ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-13-03.asset | vertices=36; triangles=34; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đảo Mỏ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-13-02.asset | vertices=34; triangles=32; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đảo Mỏ/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-13-01.asset | vertices=30; triangles=28; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-1.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2000; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đồi Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-06-03.asset | vertices=18; triangles=16; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đồi Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-06-04.asset | vertices=48; triangles=46; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đồi Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-06-00.asset | vertices=40; triangles=38; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum Kingdom/Xóm Đồi Đông/Sân, giếng và lối đi/Ngõ quanh sân | Assets/IslandLifeFinal/Kingdom/Pass-20261121_165940_996/Lane-06-01.asset | vertices=34; triangles=32; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-0.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2020; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+grounded visual overlay | region=-1 | Issum • Đường cảng và cờ thành | Assets/IslandLifeFinal/HousesGround/GroundFit-20261204_094953/Road-0.asset | vertices=780; triangles=390; colors=0; mixed=0
+  Assets/IslandLifeFinal/NaturalLandscape/Materials/Ground-15.mat | IslandLife/Natural Island Ground | Assets/IslandLifeFinal/NaturalLandscape/NaturalGround.shader | queue=2001; UseColor=0; GroundMode=0; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+original physical ground | region=0 | IssumTown/AlignmentOffset/scene/Root/mff_island_large/mff_island_large_0 | Assets/IslandLifeFinal/OpenWorld/HighGround-1.asset | vertices=1003; triangles=916; colors=0; mixed=0
+  Assets/IslandLifeFinal/OpenWorld/Ground-1.mat | IslandLife/Open World Ground | Assets/IslandLifeFinal/OpenWorld/OpenWorldGround.shader | queue=2015; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/OpenWorld/Ground-3.mat | IslandLife/Open World Ground | Assets/IslandLifeFinal/OpenWorld/OpenWorldGround.shader | queue=2015; UseColor=0; GroundMode=3; ZWrite=1
+    _BaseMap=Assets/Art/Textures/Terrain/Terrain_CliffRock_Albedo.png (512x512)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/Art/Textures/Terrain/Terrain_CliffRock_Normal.png (512x512)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+original physical ground | region=0 | IssumTown/AlignmentOffset/scene/Root/mff_island_small/mff_island_small_0 | Assets/IslandLifeFinal/OpenWorld/HighGround-0.asset | vertices=133; triangles=138; colors=0; mixed=0
+  Assets/IslandLifeFinal/OpenWorld/Ground-1.mat | IslandLife/Open World Ground | Assets/IslandLifeFinal/OpenWorld/OpenWorldGround.shader | queue=2015; UseColor=0; GroundMode=1; ZWrite=1
+    _BaseMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Diffuse_1k.jpg (1024x1024)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_nor_gl_1k.jpg (1024x1024)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)
+  Assets/IslandLifeFinal/OpenWorld/Ground-3.mat | IslandLife/Open World Ground | Assets/IslandLifeFinal/OpenWorld/OpenWorldGround.shader | queue=2015; UseColor=0; GroundMode=3; ZWrite=1
+    _BaseMap=Assets/Art/Textures/Terrain/Terrain_CliffRock_Albedo.png (512x512)
+    _GrassMap=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Albedo.png (512x512)
+    _BumpMap=Assets/Art/Textures/Terrain/Terrain_CliffRock_Normal.png (512x512)
+    _GrassNormal=Assets/Art/Textures/Terrain/Terrain_TropicalGrass_Normal.png (512x512)
+    _RoughMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_Rough_1k.jpg (1024x1024)
+    _AOMap=Assets/IslandLifeFinal/ReferenceGround/Textures/forest_ground_04_AO_1k.jpg (1024x1024)

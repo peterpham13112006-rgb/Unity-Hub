@@ -1,0 +1,11 @@
+PASS Issum · Bờ Đông: accept + three stations + return; remote/repeat rejected; reward=18
+PASS Đảo Rừng: accept + three stations + return; remote/repeat rejected; reward=21
+PASS Đảo Mỏ: accept + three stations + return; remote/repeat rejected; reward=24
+PASS Đảo Đồng Cỏ: accept + three stations + return; remote/repeat rejected; reward=27
+PASS Đảo Bí Ẩn: accept + three stations + return; remote/repeat rejected; reward=30
+PASS Bến Đông: accept + three stations + return; remote/repeat rejected; reward=33
+PASS save round-trip; old/corrupt progress defaults safely
+Active workers=99 jobs=Resident,Merchant,Farmer,Guard
+PASS 44+ detailed conifers, two LOD levels, under 20k tris per mesh; six island workers moving/working
+PASS 100 NPC rigs/materials; runtime errors=0; existing save preserved
+Passed=True; RuntimeErrors=0

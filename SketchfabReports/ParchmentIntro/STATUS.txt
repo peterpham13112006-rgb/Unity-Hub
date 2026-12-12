@@ -1,0 +1,18 @@
+PARCHMENT INTRO — APPLIED AND VERIFIED
+
+Opening flow:
+- Replaced the initial glass Title panel with an aged rolled letter tied with a red ribbon and a wax compass seal.
+- Left-click the scroll/ribbon (or Enter/Space): ribbon releases, paper unrolls on an unscaled clock, then character biography fades in.
+- Biography: the returning islander from Vong Trieu; original short backstory connected to the lighthouse, rebuilding the village and exploring nearby islands.
+- New/Continue, Settings and Quit remain available on the opened letter. Esc / close mark rolls it shut. Pause and other gameplay menus keep their existing styling.
+- Initial minimap, mode banner/F6 and dock prompts hidden during the opening and title settings; gameplay restored by existing FirstDay handlers.
+- Original procedural paper/seal assets, custom roll shading and generated paper-rustle audio. No third-party image downloads, paid model services or new scene.
+- Ink colours remain consistent across pointer states; Unity manages the OS-font lifetime.
+
+Verification:
+Play.txt (latest): unscaled opening/rolling/reopening, settings-return keeps reading state, New Game, pause/resume, actual scene restart to sealed letter, Continue restores isolated saved coins/progress. User real save and mouse preference retained. RuntimeErrors=0; Passed=True.
+Also verified a native Windows left mouse click on the ribbon opens the letter in the live Unity Game view. The letter was read only; the real gameplay/save action was not clicked during this check.
+Actual rendered evidence: scroll-sealed.png, scroll-opening.png, biography.png, settings.png.
+Scene geometry, gameplay data and Editor Build Settings unchanged. Existing scene saved before changes; source backups in BackupPath.txt.
+
+How to review: open IslandLifeFinal, press Play, then click the red ribbon. Enter/Space also opens the letter. Use the bottom button to start/continue.

@@ -1,0 +1,4 @@
+Initial title: sealed scroll, free cursor, paused time, world map blocked, no save written.
+Open/roll/reopen uses unscaled animation; settings return keeps biography; New Game and pause/resume use original handlers.
+Actual scene restart returned to sealed scroll; Continue restored isolated saved coins/progress. User real save and sensitivity preserved.
+Checks drive public intro APIs and existing private screen/game handlers, not manual mouse/keyboard input. RuntimeErrors=0; Passed=True

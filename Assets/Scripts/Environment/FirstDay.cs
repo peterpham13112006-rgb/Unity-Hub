@@ -355,6 +355,8 @@ namespace IslandLife
 
         private void OnDestroy()
         {
+            StoryScreenActive=false;
+            DisposeStoryArt();
             if (finalRoute || State == Chapter.Complete) Time.timeScale = 1f;
         }
 
@@ -488,6 +490,7 @@ namespace IslandLife
             }
             else
                 Fill(new Rect(point.x-5,point.y-5,10,10),new Color(1f,.76f,.25f));
+            if (IslandLife.UI.IslandMissionDistanceHUD.ReplacesWorldMarker(this)) return;
             Camera view = atmosphere.playerView;
             Vector3 world = view.WorldToScreenPoint(target.position + Vector3.up * 1.35f);
             if (world.z <= 0 || world.x < 20 || world.x > Screen.width - 20 || world.y < 20 || world.y > Screen.height - 20) return;

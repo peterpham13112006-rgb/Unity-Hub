@@ -1,0 +1,11 @@
+UnityEngine.MissingComponentException: There is no 'MeshFilter' attached to the "Chữ" game object, but a script is trying to access it.
+You probably need to add a MeshFilter to the game object "Chữ". Or your script needs to check if the component is attached before using it.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x000b4] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at UnityEngine.MeshFilter.get_sharedMesh () [0x00006] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at IslandOpenWorldPass+<>c.<Audit>b__5_6 (UnityEngine.MeshRenderer r) [0x00000] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandOpenWorldPass.cs:23 
+  at System.Linq.Enumerable+WhereSelectArrayIterator`2[TSource,TResult].MoveNext () [0x0002c] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.IO.File.InternalWriteAllLines (System.IO.TextWriter writer, System.Collections.Generic.IEnumerable`1[T] contents) [0x00019] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at System.IO.File.WriteAllLines (System.String path, System.Collections.Generic.IEnumerable`1[T] contents) [0x0003a] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at IslandOpenWorldPass.Audit () [0x00146] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandOpenWorldPass.cs:23 
+  at IslandOpenWorldPass.Poll () [0x00043] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandOpenWorldPass.cs:16 

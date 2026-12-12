@@ -1,0 +1,110 @@
+HERO SMG4
+ANIMATOR  Avatar= Controller=SMG4 (UnityEngine.AnimatorController)
+JOINT 
+JOINT SMG4_Body
+JOINT SMG4_Far
+JOINT SMG4_Rig
+JOINT SMG4_Rig/Pelvis
+JOINT SMG4_Rig/Pelvis/Spine
+JOINT SMG4_Rig/Pelvis/Spine/Chest
+JOINT SMG4_Rig/Pelvis/Spine/Chest/Neck
+JOINT SMG4_Rig/Pelvis/Spine/Chest/Neck/Head
+JOINT SMG4_Rig/Pelvis/Spine/Chest/Neck/Head/DEF_jaw_jnt
+JOINT SMG4_Rig/Pelvis/Spine/Chest/Neck/Head/Eyebrow_L
+JOINT SMG4_Rig/Pelvis/Spine/Chest/Neck/Head/Eyebrow_R
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger0
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger0/ValveBiped.Bip01_L_Finger01
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger0/ValveBiped.Bip01_L_Finger01/ValveBiped.Bip01_L_Finger02
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger1
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger1/ValveBiped.Bip01_L_Finger11
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger1/ValveBiped.Bip01_L_Finger11/ValveBiped.Bip01_L_Finger12
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger2
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger2/ValveBiped.Bip01_L_Finger21
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger2/ValveBiped.Bip01_L_Finger21/ValveBiped.Bip01_L_Finger22
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger3
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger3/ValveBiped.Bip01_L_Finger31
+JOINT SMG4_Rig/Pelvis/Spine/Chest/ValveBiped.Bip01_L_Clavicle/UpperArm_R/Forearm_R/Hand_R/ValveBiped.Bip01_L_Finger3/ValveBiped.Bip01_L_Finger31/ValveBiped.Bip01_L_Finger32
+CLIP SMG4_Rig|SMG4_Walk length=1.625 curves=550
+SMG4_Rig | m_LocalRotation.x | first=-0.7071068 last=-0.7071068
+SMG4_Rig | m_LocalRotation.y | first=0 last=0
+SMG4_Rig | m_LocalRotation.z | first=0 last=0
+SMG4_Rig | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis | m_LocalRotation.x | first=0.7071068 last=0.7071068
+SMG4_Rig/Pelvis | m_LocalRotation.y | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.z | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.x | first=1 last=1
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.y | first=-3.488017E-05 last=-3.488017E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.z | first=1.044671E-05 last=1.044671E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.w | first=1.331945E-06 last=1.331945E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.x | first=0.03499405 last=0.03499405
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.y | first=-1.164792E-05 last=-1.164792E-05
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.z | first=-3.353616E-05 last=-3.353616E-05
+CLIP SMG4_Rig|SMG4_Idle length=2.958333 curves=550
+SMG4_Rig | m_LocalRotation.x | first=-0.7071068 last=-0.7071068
+SMG4_Rig | m_LocalRotation.y | first=0 last=0
+SMG4_Rig | m_LocalRotation.z | first=0 last=0
+SMG4_Rig | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis | m_LocalRotation.x | first=0.7071068 last=0.7071068
+SMG4_Rig/Pelvis | m_LocalRotation.y | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.z | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.x | first=1 last=1
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.y | first=-3.488018E-05 last=-3.488018E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.z | first=1.044671E-05 last=1.044671E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.w | first=1.331945E-06 last=1.331945E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.x | first=1.192675E-06 last=1.192675E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.y | first=-1.046726E-05 last=-1.046726E-05
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.z | first=-3.377732E-05 last=-3.377732E-05
+CLIP SMG4_Rig|SMG4_Jump length=1.708333 curves=550
+SMG4_Rig | m_LocalRotation.x | first=-0.7071068 last=-0.7071068
+SMG4_Rig | m_LocalRotation.y | first=0 last=0
+SMG4_Rig | m_LocalRotation.z | first=0 last=0
+SMG4_Rig | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis | m_LocalRotation.x | first=0.7071068 last=0.7071068
+SMG4_Rig/Pelvis | m_LocalRotation.y | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.z | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.x | first=1 last=1
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.y | first=-3.488017E-05 last=-3.488017E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.z | first=1.044671E-05 last=1.044671E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.w | first=1.331945E-06 last=1.331945E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.x | first=1.192675E-06 last=1.192675E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.y | first=-1.046726E-05 last=-1.046726E-05
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.z | first=-3.377732E-05 last=-3.377732E-05
+CLIP SMG4_Rig|SMG4_Run length=1.125 curves=550
+SMG4_Rig | m_LocalRotation.x | first=-0.7071068 last=-0.7071068
+SMG4_Rig | m_LocalRotation.y | first=0 last=0
+SMG4_Rig | m_LocalRotation.z | first=0 last=0
+SMG4_Rig | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis | m_LocalRotation.x | first=0.7071068 last=0.7071068
+SMG4_Rig/Pelvis | m_LocalRotation.y | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.z | first=1.432994E-06 last=1.432994E-06
+SMG4_Rig/Pelvis | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.x | first=1 last=1
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.y | first=-3.488017E-05 last=-3.488017E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.z | first=1.044671E-05 last=1.044671E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.w | first=1.331945E-06 last=1.331945E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.x | first=0.03499405 last=0.03499405
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.y | first=-1.164792E-05 last=-1.164792E-05
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.z | first=-3.353616E-05 last=-3.353616E-05
+CLIP SMG4_Rig|SMG4_Swim length=1.958333 curves=550
+SMG4_Rig | m_LocalRotation.x | first=-0.7071068 last=-0.7071068
+SMG4_Rig | m_LocalRotation.y | first=0 last=0
+SMG4_Rig | m_LocalRotation.z | first=0 last=0
+SMG4_Rig | m_LocalRotation.w | first=0.7071067 last=0.7071067
+SMG4_Rig/Pelvis | m_LocalRotation.x | first=0.9747052 last=0.9747052
+SMG4_Rig/Pelvis | m_LocalRotation.y | first=4.529244E-07 last=4.529244E-07
+SMG4_Rig/Pelvis | m_LocalRotation.z | first=1.975297E-06 last=1.975297E-06
+SMG4_Rig/Pelvis | m_LocalRotation.w | first=0.2234944 last=0.2234944
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.x | first=1 last=1
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.y | first=-3.488017E-05 last=-3.488017E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.z | first=1.044671E-05 last=1.044671E-05
+SMG4_Rig/Pelvis/Thigh_R | m_LocalRotation.w | first=1.331945E-06 last=1.331945E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.x | first=1.184562E-06 last=1.184562E-06
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.y | first=-1.046726E-05 last=-1.046726E-05
+SMG4_Rig/Pelvis/Thigh_R/Shin_R | m_LocalRotation.z | first=-3.377732E-05 last=-3.377732E-05

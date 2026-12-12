@@ -1,0 +1,32 @@
+ISLAND LIFE — CÔNG CỤ GÓC NHÌN THỨ NHẤT VÀ DẤU THỜI GIAN
+Ngày: 02/12/2026. Scene: Assets/Scenes/IslandLifeFinal.unity.
+
+CÁCH THỬ TRONG UNITY
+1. Mở scene IslandLifeFinal, bấm Play và vào game. G chuyển giữa ba góc nhìn. Khi không cầm công cụ: đứng yên thì hai tay hạ khỏi khung hình, đi thì vung luân phiên thấp, chạy thì vung mạnh hơn; dừng lại thì tay hạ về. Tương tác F có động tác tay phải ngắn.
+2. Đến nông dân, T > Công việc > nhận chăm ruộng. Đi đến dấu mục tiêu ở luống cây. Ở góc thứ nhất, cuốc tự hiện khi đến gần luống. Bấm H để làm từng bước. Hai tay và ngón giữ cán; có động tác nâng, bổ và hồi về.
+3. Đến ngư dân bến cảng, nhận việc câu cá. Tại điểm câu ở bờ, cần tự hiện ở góc thứ nhất. H thả, chờ cá cắn rồi H kéo. Phao dùng điểm biển sâu thật, không đặt trên nền bờ; dây bắt đầu ở đầu mesh cần.
+4. Trên thuyền, dùng R câu theo cơ chế cũ. Cần cầm ở tay và dây câu của thuyền nối đúng đầu cần. G đổi góc vẫn dùng cùng camera/listener.
+5. Thử sát tường, biển gỗ hoặc gốc cây: tay/công cụ thu lại. Nếu không còn đủ khoảng trống, phần hiển thị bị chắn sẽ tạm ẩn đến khi có chỗ. Không thêm collider vào tay, không đổi NavMesh hoặc va chạm người chơi.
+
+PHẠM VI ĐÃ ÁP DỤNG
+- 2.513 bề mặt MeshRenderer trong phạm vi quần đảo: đảo chính 2.005, Tây Bắc 147, Đông Bắc 170, Tây Nam 92, Đông Nam 99. Đây là số bộ phận bề mặt, không phải số ngôi nhà.
+- 6.836 bộ phận nội thất lưu ngoài phạm vi bản đồ cũng được nâng vật liệu; khi vào phòng dùng cùng bộ bề mặt cũ.
+- Gỗ bạc màu/vân gỗ, vữa lấm và nứt nhỏ, đá xây mạch vữa, ngói đất nung, kim loại xỉn và rêu loang. Đá tự nhiên tách riêng khỏi đá xây; giữ atlas và phong cách công trình gốc. Bề mặt phản ứng với độ ướt của thời tiết hiện có.
+- 21 tấm biển được thiết kế lại bằng Blender: bốn ván, khung gỗ, nẹp/đinh sắt hai mặt và quai dây thừng. Tiêu đề và dòng chỉ dẫn có phân cấp, tự vừa khung. Chữ thế giới nhận ánh sáng và bị vật thể che đúng chiều sâu. Giữ vị trí và collider; chỉ cắt mesh cọc đỡ ở mép dưới biển để cọc không che chữ. Nội dung bảng giá động vẫn được giữ.
+- Nhân vật chính giữ rig nguồn, thêm chuyển động nhìn đầu, nghiêng ngực nhẹ và chỉnh bàn chân theo nền trong giới hạn. 100 cư dân có chuyển động nhìn/xoay đầu khác pha; lịch sinh hoạt, nghề và điều hướng cũ được giữ.
+- 605 hộp giới hạn hiển thị cho biển/gốc cây phục vụ kiểm tra công cụ. Không tạo collider hay chướng ngại NavMesh mới.
+
+TÀI NGUYÊN VÀ HOÀN TÁC
+Root theo dõi: Island Life • Dấu thời gian và đạo cụ. Component IslandAgedWorldRecord giữ tham chiếu material/mesh ban đầu. Các mesh/model/texture mới nằm trong Assets/IslandLifeFinal/AgedWorld; cuốc và cần dùng lại prefab NPCOccupations.
+Sao lưu trước thay đổi: Backups/AgedWorld-before-20261202_013053, gồm scene và các mã liên quan. Checkpoint trước thiết kế tay nghỉ/bảng mới: Backups/RestAndSigns-before-20261202_191732. Muốn hoàn tác đầy đủ, dừng Play Mode rồi phục hồi scene cùng các tệp mã từ thư mục sao lưu; không chỉ xóa asset khi scene còn tham chiếu.
+Blender MCP không kết nối, add-on báo cũ. Lượt này dùng Blender 5.3 cài sẵn qua dòng lệnh; không dùng dịch vụ tạo model trả phí. Mã tái tạo và tệp blend nằm trong SketchfabReports/AgedWorld. Nguồn texture/asset ghi ở Assets/IslandLifeFinal/AgedWorld/SOURCES_AND_LICENSES.txt.
+
+KIỂM TRA
+RestPlay.txt: tay nghỉ, vung luân phiên khi đi/chạy, hạ sau khi dừng và đổi góc G; kiểm tra mesh bảng bốn vật liệu và chữ có chiều sâu. Fixture chuyển động dùng CharacterController thật và đặt trạng thái vận động để kiểm tra hình ảnh, không giả lập bàn phím.
+Play.txt: cuốc hai tay, động tác trong khung nhìn, vật chắn, thả/chờ/kéo câu ở bờ và trên thuyền, phao trên biển, dây nối đúng đầu cần, nhận cá thật, xuống thuyền, ba góc nhìn, xương/bàn chân, vật liệu hỗ trợ và ảnh năm vùng đảo.
+SocialRegression.txt: làm ruộng, giao hàng, câu cá, mua/bán, chống nhận thưởng trùng, ăn và hồi máu, lưu/tải trong profile QA riêng; bản lưu chính không đổi.
+Regression.txt: tuyến nhiệm vụ cũ 9/9, 119 coastal agents, không lỗi runtime hoặc cảnh báo điều hướng. Build Settings giữ nguyên.
+Các kiểm thử tự động đưa người chơi tới vị trí và gọi tương tác thật; không mô phỏng một lượt đi bộ kiểm tra mọi vị trí trên bản đồ. Chưa đo so sánh FPS trước/sau.
+
+Phân loại cuối: 9.349 bề mặt dùng material dấu thời gian, trên tổng 9.510 tham chiếu bề mặt được lưu để hoàn tác; cờ, vải và các bề mặt không phù hợp được giữ nguyên vật liệu nguồn. Coverage.txt là thống kê cuối, log QA lưu số tham chiếu đã theo dõi.
+

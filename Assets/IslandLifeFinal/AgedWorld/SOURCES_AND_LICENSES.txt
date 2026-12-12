@@ -1,0 +1,17 @@
+ISLAND LIFE — Dấu thời gian và công cụ, 02/12/2026
+
+Tạo cục bộ bằng Blender 5.3 và mã procedural của dự án:
+- WeatheredSignBoard.fbx: bốn ván, khung gỗ bo cạnh, nẹp/đinh sắt hai mặt và quai dây thừng; dùng thay mesh 21 bảng có sẵn, giữ transform/collider và nội dung thông tin.
+- SaltOak, LimePlaster, OldLimestone, OldTerracotta: 12 texture 512px (albedo, normal, roughness/AO/height). Tạo bằng công thức nhiễu có seed, không dùng ảnh tải về hoặc dịch vụ sinh model trả phí.
+- Mã tái tạo texture: SketchfabReports/AgedWorld/BuildAgedAssets.py. Mesh bảng: SketchfabReports/AgedWorld/BuildSignDesign.py (được gọi từ script chính).
+- Tệp Blender bảng hiện tại: SketchfabReports/AgedWorld/SignDesign.blend. AgedWorldProduction.blend giữ phiên bản tạo vật liệu trước đó.
+
+Tái sử dụng trong dự án hiện có:
+- Cuốc làm ruộng và Cần câu nghề biển: Assets/IslandLifeFinal/NPCOccupations/Prefabs; không thay asset nguồn.
+- Mesh tay, UV và xương Link: Assets/IslandLifeFinal/FirstPersonArms; tiếp tục dùng model do người dùng cung cấp và vật liệu HeroLink. Không thay rig hoặc làm lại texture atlas nhân vật.
+- Atlas nhà, lâu đài và công trình gốc được tham chiếu nguyên bản từ IssumTown. Không tải hay phân phối bản sao riêng trong lượt này.
+- Nền đất PBR, mưa, vũng nước, cây và ánh sáng hiện có được giữ để phối hợp với vật liệu mới.
+
+Không tải texture mới. Không sử dụng dịch vụ AI tạo model có phí. Quyền sử dụng tài nguyên có sẵn theo giấy phép nguồn tương ứng đã có trong dự án; tài nguyên procedural mới được tạo riêng cho ISLAND LIFE.
+Đá tự nhiên dùng lại Terrain_CliffRock_Albedo.png và Terrain_CliffRock_Normal.png trong Assets/Art/Textures/Terrain, tách khỏi vật liệu đá xây có mạch vữa.
+

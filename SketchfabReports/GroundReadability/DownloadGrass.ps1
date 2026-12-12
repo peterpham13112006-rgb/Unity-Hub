@@ -1,0 +1,3 @@
+$ErrorActionPreference='Stop'
+Invoke-WebRequest -Uri 'https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg' -OutFile 'D:\SQL\DUANLON\IslandSurvival3D\Assets\IslandLifeFinal\GroundReadability\Textures\leafy_grass_diff_1k.jpg' -NoProxy -TimeoutSec 40
+Invoke-WebRequest -Uri 'https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg' -OutFile 'D:\SQL\DUANLON\IslandSurvival3D\Assets\IslandLifeFinal\GroundReadability\Textures\leafy_grass_nor_gl_1k.jpg' -NoProxy -TimeoutSec 40

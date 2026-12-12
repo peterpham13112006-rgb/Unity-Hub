@@ -1,0 +1,6 @@
+PASS bounded low/high tide=5.08/5.43; maximum wading=0.2719569; global ocean unchanged
+BLOCKED Low-Coast point=2 feet=(81.60, 5.54, -27.00) goal=(81.60, 5.16, -27.00) colliders=WornTreadStone_1@Center: (81.80, 5.46, -27.00), Extents: (0.26, 0.06, 0.22)
+System.InvalidOperationException: Actual CharacterController could not finish Low-Coast point 2
+  at IslandClayJourneyQA.Walk (UnityEngine.Vector3[] points, System.String label, System.Boolean jump) [0x00426] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandClayJourneyQA.cs:120 
+  at IslandClayJourneyQA.Tick () [0x000f8] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandClayJourneyQA.cs:213 
+Passed=False; RuntimeErrors=0; CCMoveSteps=2358; ObservedJumpArcs=0; Stage=0. Physical route tests use actual production CC.Move integration; interaction/key handlers are invoked through production APIs; no hardware-input or FPS claim.

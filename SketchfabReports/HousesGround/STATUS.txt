@@ -1,0 +1,28 @@
+ISLAND LIFE — Ground and housing repair APPLIED
+Scene: Assets/Scenes/IslandLifeFinal.unity (saved)
+
+Applied:
+- NaturalGround / WetGround: double-sided faces, alpha-aware DepthOnly and DepthNormalsOnly, safe tangent on steep faces. Alpha overlays with ZWrite=0 do not stamp solid depth/normals. ReferenceGround double-sided overlay.
+- Camera ground-clearance guard retained in all three original G modes.
+- Two mismatched dirt-path vertices fitted to collision ground (one mesh, maximum prior mismatch .274m); source collision/navigation meshes unchanged.
+- Supplied Slum village source deactivated for rollback; replaced by six Vong Trieu-style furnished walk-in houses with varied roofs and occupation layouts, physical hinged doors, fitted stone footings and approach ramps. Added six rain shelters and six registered doors.
+- 85 original house bases received fitted non-colliding stone skirts; original doors, return points, ramps and house poses unchanged. Existing garden foundations preserved.
+- Same six Bến Đông workers retained. Only this island's navigation was rebuilt at the actual small capsule scale; all 18 work stations reachable from landing. Bridge, landing, island size and mainland navigation preserved.
+- Coast_5 square underwater edge feathered; vertex positions/collider topology unchanged.
+- Minimap atlas refreshed for replacement neighborhood; map/click/filter/zoom/waypoint behavior retained.
+
+Validation:
+Play.txt: all six new houses physically traversed with CharacterController, closed collision ray, close/reopen from inside, walk out; three original portal rooms enter/return; original resident identities/jobs/home and user save retained. RuntimeErrors=0; Passed=True.
+GroundViewPlay.txt: six safe locations,360 camera poses across three modes,1449 terrain/near-plane samples. Minimum tested clearance .0869. Shader compiler messages: no errors. RuntimeErrors=0; Passed=True.
+../Minimap/Play.txt: coordinate round-trip, all six docks, filters, zoom, waypoint, open/close time/cursor, original100 residents/126 doors plus new6 doors; one camera. RuntimeErrors=0; Passed=True.
+TransformAudit.txt: six pre-existing transform poses changed, all are Bến Đông workers placed at new stations. Original house poses unchanged.
+Tests use isolated saves, scripted controller movement and camera poses. They are not a recorded manual keyboard playthrough.
+
+Backups:
+BackupPath.txt: initial scene, original shaders and camera script.
+ApplyBackup.txt: apply-time scene snapshot.
+Backups/GroundFit-*: road-fit scene snapshot.
+
+Evidence images:
+walk-in-interior.png, ben-dong-ground.png, old-house-stone-skirt.png
+../Minimap/minimap-after.png and world-map-after.png

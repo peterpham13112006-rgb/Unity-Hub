@@ -22,6 +22,7 @@ namespace IslandLife
         public NavMeshAgent wolf;
         public Transform[] paws;
         public IssumWolfVisual wolfVisual;
+        public IslandNightPack nightPack;
         public AudioSource audioSource;
         public AudioClip bell, dawnBell, growl;
 
@@ -49,12 +50,14 @@ namespace IslandLife
         private IssumVillageCamera cameraRig;
         private float hurtUntil, pushUntil, nextBite, nextRoute, maximumAtLoad, retreatUntil;
         private Vector3 push, wolfHome;
+        private IslandNightPack boundPack;
 
         public ProgressData Saved => progress;
         public float MaxHealth => 100f+12f*(day!=null&&day.villageRestoration!=null?day.villageRestoration.Recruited:0);
         public float Health => progress.initialized?Mathf.Min(progress.health,MaxHealth):MaxHealth;
+        public bool EatMarketMeal(){if(!progress.initialized||Health>=MaxHealth-.01f)return false;progress.health=Mathf.Min(MaxHealth,progress.health+24f);return true;}
         public float Hurt => Mathf.Clamp01((hurtUntil-Time.time)/.65f);
-        public bool ThreatActive => wolf!=null&&wolf.gameObject.activeSelf;
+        public bool ThreatActive => (nightPack!=null&&nightPack.ActiveCount>0)||(wolf!=null&&wolf.gameObject.activeSelf);
         public int Nights => progress.cleared;
         public int DayNumber => Mathf.Max(1,Date+1);
         private float Clock => day.atmosphere.Minutes;
@@ -67,7 +70,7 @@ namespace IslandLife
         {
             get
             {
-                if(IsDark) return SafeAt(day.notes.player.position)?"Đêm · Vùng an toàn":"Đêm · Đi về phía đèn";
+                if(IsDark) return SafeAt(day.notes.player.position)||(nightPack!=null&&nightPack.PlayerSheltered)?"Đêm · Vùng an toàn":ThreatActive?"Đêm · Sói săn đuổi · Tìm nhà hoặc đèn":"Đêm · Đi về phía đèn";
                 int seconds=Mathf.CeilToInt(SecondsToDark);
                 return $"Tối sau {seconds/60}:{seconds%60:00}";
             }
@@ -173,7 +176,7 @@ namespace IslandLife
             maximumAtLoad=max;
             var player=day.notes.player.position;
             bool shelter=SafeAt(player);
-            bool inRoom=IssumRoomEntrance.Active!=null;
+            bool inRoom=IssumRoomEntrance.Active!=null||JapaneseIslandRevision.InsideHome(player)||IslandArchipelagoExpansion.InsideShelter(player);
             bool dryTarget=OnMainland(player);
             bool dark=IsDark;
             if(shelter)progress.health=Mathf.Min(max,progress.health+dt*8f);
@@ -204,6 +207,12 @@ namespace IslandLife
                 return new Outcome{save=true,notice="Trời sắp tối, hãy về nhà."};
             }
 
+            if(nightPack!=null&&nightPack.isActiveAndEnabled)
+            {
+                if(boundPack!=nightPack){nightPack.Bind(this,ReceiveBite);boundPack=nightPack;}
+                if(wolf!=null&&wolf.gameObject.activeSelf)wolf.gameObject.SetActive(false);
+                return nightPack.Tick(dt);
+            }
             if(Age<Danger || IslandPlayModes.IsPeaceful)
             {
                 ClearWolf();
@@ -313,8 +322,10 @@ namespace IslandLife
             ClearWolf();
         }
         private void ClearWolf()
-        { if(ThreatActive)wolf.gameObject.SetActive(false); }
+        { if(wolf!=null&&wolf.gameObject.activeSelf)wolf.gameObject.SetActive(false);if(nightPack!=null)nightPack.Clear(); }
         private void Play(AudioClip clip,float volume)
         { if(audioSource!=null&&clip!=null)audioSource.PlayOneShot(clip,volume); }
     }
 }
+
+

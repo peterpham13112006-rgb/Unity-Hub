@@ -1,0 +1,4 @@
+Local map: 2048 atlas, player centered, north/east projection correct, circular shader supported.
+PASS map clicks use actual terrain elevation on all six annexes, ignoring roofs
+World map: all docks including Bến Đông; filter, zoom, coordinate round trip, waypoint, open/close cursor/time passed. Original 100 residents and 126 doors preserved plus registered replacement-island doors; user save preserved; one camera.
+RuntimeErrors=0; Passed=True

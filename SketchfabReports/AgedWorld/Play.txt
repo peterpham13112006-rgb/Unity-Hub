@@ -1,0 +1,7 @@
+Hoe: both-hand grip, animated lift/strike, real farming step, obstruction retraction/hide
+Rod: cast/wait/reel, finger grip, line starts at tip, bobber, real catch
+Boat: held rod, existing boat line attached to actual tip, cast/wait/catch and disembark
+Hero: source skeleton retained; additive head/chest/feet; 389 frames; foot correction <= .025m. 100 NPC gaze components.
+Weathered surfaces=9510; signboards=21; all 5 island regions covered
+RuntimeErrors=0; Passed=True
+QA stages jobs and moves player to test visual context; it invokes actual farm/catch methods. Does not replace a manual traversal of the whole map.

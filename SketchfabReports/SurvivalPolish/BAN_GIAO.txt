@@ -1,0 +1,43 @@
+ISLAND LIFE — CHỈ ĐƯỜNG, SÓI ĐÊM VÀ ĐẠO CỤ
+Ngày: 08/12/2026 (GMT+7)
+Dự án/scene thật: D:\SQL\DUANLON\IslandSurvival3D\Assets\Scenes\IslandLifeFinal.unity
+
+ĐÃ THỰC HIỆN
+Rà soát trước khi chỉnh sửa: tuyến đường và nhiệm vụ hiện có, logic một sói cũ, model WolfNew có xương/Animator, collider nhà và vật liệu/mesh đạo cụ thuộc sáu vùng đảo. ClayPot nguồn là hai khối hộp. Các thùng, xà bàn và giá phơi có mục đích hình học riêng được giữ lại.
+
+Chỉ đường: mũi tên vàng bám nền vật lý/NavMesh, vòng đích và ký hiệu đích ba chiều; tối đa24 mũi tên tái sử dụng, xem trước18m. Nhiệm vụ chính, hợp đồng và công việc nông dân/giao hàng/câu cá tự đặt tuyến. Câu cá dẫn đến điểm câu trước, sau khi đủ cá dẫn về người giao việc. Người giao hàng đang đi lại được cập nhật mục tiêu khi tuyến vẫn thuộc nhiệm vụ. Ghim thủ công trên bản đồ được giữ lại và dùng màu xanh. Qua biển chỉ hướng đến bến xuất phát, không vẽ mũi tên qua nước. Ẩn khi tạm dừng, mở bản đồ/đổi đảo/hội thoại hoặc vào nhà.
+Đã sửa cao độ mũi tên khi đoạn thẳng giữa các góc NavMesh cắt qua đồi: xác nhận mặt đất và cao độ NavMesh tại từng dấu; phương án dò rộng chỉ nhận collider nền/cầu nối đã đăng ký, tránh mái nhà. Phân vùng chọn đúng nền gần nhất kể cả hai mesh chỉ cách nhau4mm; cầu nối thật được đăng ký đúng đảo.
+
+Ban đêm: tối đa12 sói đang hoạt động trên đảo hiện tại, dùng lại model WolfNew có texture, xương và animation. Pool dùng chung giữa các đảo, không duy trì72 AI cùng lúc. Bắt đầu từ19:00 trong chế độ Thử thách. Sói đuổi, có nhịp chuẩn bị cắn, gây sát thương thật qua hệ Nightwatch hiện có, kiểm tra vật cản khi đi và đường cắn. Nhà vật lý đóng cửa, phòng an toàn và vùng đèn bảo vệ; không sinh trong nhà, dưới biển hoặc ở vị trí không có đường NavMesh hợp lệ. Ban ngày/Bình yên dọn đàn thú. Bị hạ gục vẫn dùng hồi sinh Vọng Triều và quy tắc mất xu cũ. Giữ khả năng chạy thoát bằng chạy nhanh.
+Chỉ model sói được triển khai. WildBoar.obj hiện là OBJ tĩnh, chưa có rig/animation phù hợp; không tuyên bố đã có lợn rừng/gấu chuyển động.
+
+Đạo cụ:23 hũ gốm thay khối hộp bằng mesh dùng chung có chân đế, bụng, miệng cuốn và thành trong rỗng;21 tại Issum (gồm3 trạng thái lò đang ẩn),2 ở Đảo Mỏ.20 renderer kiện hàng NPC dùng lại vật liệu gỗ có texture.6 asset mới dùng chung; giữ nguyên giới hạn hình học cũ, vị trí, collider, điểm tương tác, NPC/nghề, cửa và NavMesh. Bốn đảo khác được rà soát nhưng không có slot ClayPot nguồn này, nên không chèn hũ tùy tiện.
+
+Biển hợp đồng:6 biển có ván nền kín, nẹp và đinh, ba dòng chữ mỗi mặt đúng chiều; chỉnh về gần bảng nhận việc thực tế sau khi khu dân cư được dời trước đó. Shader chữ có kiểm tra chiều sâu, không xuyên nền. Sửa lỗi tìm GameObject chứa dấu '/' bằng tên nguyên văn.
+
+NGUỒN TÀI NGUYÊN VÀ GIỚI HẠN
+Tái sử dụng WolfNew, WarmSand albedo/normal và vật liệu gỗ PBR hiện có trong dự án; không tải texture/model mới, không phát sinh giấy phép tải mới, không gọi dịch vụ AI trả phí. Bản sao normal cho gốm được nhập đúng NormalMap; texture địa hình gốc không bị sửa.
+Blender MCP kiểm tra lại không kết nối localhost:9876; addon trên máy báo khác phiên bản protocol18. Lượt này sửa mesh/vật liệu bằng Unity Editor script và tái sử dụng sói có rig, không tạo dự án/scene thử.
+
+CÁCH XEM TRONG UNITY EDITOR
+1. Mở scene Assets/Scenes/IslandLifeFinal.unity, bấm Play ở giữa thanh trên và vào game.
+2. Nhận hợp đồng bằng U gần bảng; F7 xem sổ. Nhận việc cư dân qua T. Mũi tên vàng tự dẫn đến bước hiện tại. H làm ruộng/thả-kéo câu; U làm việc hợp đồng.
+3. Tab mở bản đồ; chọn điểm thủ công có tuyến xanh. Nút Mục tiêu hiện tại đưa tuyến về nhiệm vụ. Chuột phải ngoài trời mở bảng đổi đảo; G vẫn giữ ba góc nhìn.
+4. F6 chọn Thử thách để có sói đêm. Khi tối tìm nhà, F mở cửa, vào trong rồi F đóng cửa. Đèn an toàn vẫn có tác dụng. Bình yên không có tấn công.
+
+SAO LƯU/HOÀN TÁC
+Backups\SurvivalPolish-20261208_001400: scene trước tích hợp và các script gameplay trước sửa.
+Backups\SurvivalPolishInstall-20261208_002109: scene ngay trước gắn component.
+Backups\WorldPropRefinement-20261208_002133: scene trước thay hũ/kiện hàng.
+Backups\RegionalSigns-20261208_001537: scene trước lượt sửa chữ biển cuối cùng.
+Parent mới: Survival additions • guidance and night pack (con của FirstDay). Tắt parent để tắt mũi tên/bầy sói mới; logic một sói cũ trở lại. Khôi phục mesh gốm đầy đủ bằng scene backup, không xóa tùy tiện các asset đang được scene tham chiếu.
+
+KIỂM THỬ HIỆN CÓ
+SurvivalPolish/Play.txt: PASS sáu tuyến đảo; ba nghề nhận qua hội thoại thật; nhận/làm/lưu lại/hủy hợp đồng; ghim thủ công; tuyến qua bến; không vẽ trên nước; menu/nhà ẩn tuyến.
+PASS12 sói/đảo ở cả sáu đảo; di chuyển NavMesh qua nhiều frame và Animator Speed thực tế; cắn giảm100→93 máu. Đòn kết liễu thật được thử với fixture nạp1HP để giới hạn thời gian, gọi đúng bình minh/hồi sinh và dọn đàn thú. Nhà đóng cửa không mất máu/cắn trong khoảng quan sát và collider cửa chặn tia cắn. Ban ngày/Bình yên dọn đàn thú. RuntimeErrors=0.
+Restoration.txt: profile thật, suffix, lựa chọn chế độ và vị trí/đồng hồ Editor được phục hồi.
+IslandTransitFix/Play.txt: PASS sáu đích qua bảng chọn đảo, HUD địa phương, slot hợp đồng độc lập/lưu tải, quyền mở menu, hai loại nhà, ba góc nhìn, sáu biển hai mặt; RuntimeErrors=0. Các thao tác API dùng đúng đường xử lý UI; không giả lập phần cứng chuột/phím.
+FirstDay/FinalPlayLast.txt: PASS9/9, Runtime errors/navigation warnings=0;119 coastal agents kiểm tra.
+ArchipelagoExpansion/Play.txt: PASS18hợp đồng/66bước, sáu đường nối CharacterController thật,12workers đi/làm; RuntimeErrors=0. Wayfinding/Play.txt: PASS sáu vùng+annex hai chiều, bến/qua biển/cửa và hướng camera; RuntimeErrors=0. Chi tiết và mẫu thời gian frame Editor ở Verification.txt.
+Không đo hay cam kết FPS của bản build độc lập trong lượt này.
+

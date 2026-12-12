@@ -1,0 +1,13 @@
+ISLAND LIFE — Player Link integration
+Nguồn: model GLB do người dùng cung cấp trong Assets/ocarina-of-time-remake-link-adult/source.
+ZIP gốc và toàn bộ texture ngoài thư mục được giữ nguyên.
+Tệp GLB bên trong: TLOZ - Ocarina of Time REMAKE - Adult Link (3D Model).glb.
+
+Rig và trọng số: giữ từ nguồn GLB, 284 xương; không autorig lại hoặc gán da bằng tọa độ.
+Texture sử dụng: ảnh nhúng trong GLB được Blender lưu ra Assets/IslandLifeFinal/HeroLink/Textures. Không dùng bộ PNG lật dọc ở ngoài để gán lại UV.
+Thay đổi cục bộ: chuẩn hóa chiều cao 1,90 m của asset; tạo các clip Idle, Walk, Run, Jump, Swim; LOD xa; material URP phù hợp alpha và độ nhám.
+Tài liệu kèm ZIP chỉ ghi công cụ chuyển đổi ImageToStl, không cung cấp thông tin tác giả hoặc giấy phép. Không gán nhãn CC0 cho model này.
+
+Blender 5.3 cục bộ thực hiện nhập/chỉnh/xuất FBX; không dùng dịch vụ AI tạo model trả phí.
+Tệp Blender và script tái tạo: SketchfabReports/HeroLink/IslandLinkProduction.blend và PrepareLink.py.
+Kiếm/khiên là phần hiển thị của nguồn; không bổ sung hệ chiến đấu hoặc sát thương trong lượt này.

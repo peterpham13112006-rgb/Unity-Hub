@@ -1,0 +1,10 @@
+ISLAND LIFE — TAY GÓC NHÌN THỨ NHẤT
+Ngày: 02/12/2026.
+
+Đã dùng Blender tách 5 mesh tay (8.161 vertex) từ model Link hiện tại, giữ UV, trọng số và xương gốc. FBX được nhập vào Assets/IslandLifeFinal/FirstPersonArms/Models/LinkFirstPersonArms.fbx; dùng lại vật liệu URP của HeroLink. Không tạo lại rig nhân vật hoặc thay ngoại hình NPC.
+Root mới: Tay góc thứ nhất • mesh Link có xương, dưới camera đang dùng. Root tay khối cũ bị tắt; công cụ nâng cấp hiện có được giữ lại. Không thêm camera/listener/collider tay.
+Tay có IK hai đoạn, dao động khi đi/chạy, nhịp bơi và thu lại trước vật chắn. Động tác tương tác đã được đổi biên độ để tay không tụt khỏi màn hình. Góc qua vai và góc thứ ba ẩn tay này. G vẫn đổi ba chế độ.
+
+Kiểm thử Play.txt: xương/vật liệu, BakeMesh không kéo giãn, vị trí cổ tay trong màn hình, thao tác, thu tay khi gần collider, ba góc nhìn, công cụ nâng cấp và chỉ một camera/listener. Screenshot idle.png, action.png, tool.png là ảnh trong game. QA sử dụng save riêng và vật chắn tạm chỉ tồn tại trong Play Mode.
+Sao lưu trước bước tay: Backups/FirstPersonArms-before-20261202_011214. Bản scene này đã chứa hội thoại/chợ/nhiệm vụ nghề. Khôi phục scene và IssumVillageCamera.cs từ bản sao này nếu cần hoàn tác riêng bước tay; không xóa tài nguyên khi scene còn tham chiếu.
+Kiểm tra cuối: tuyến nhiệm vụ cũ 9/9; 119 coastal agents; 0 runtime error/navigation warning; Build Settings giữ nguyên; Editor ở Edit Mode, scene đã lưu. Kiểm thử tự động chuyển nhân vật tới mục tiêu, không mô phỏng một lượt đi bộ toàn bản đồ.

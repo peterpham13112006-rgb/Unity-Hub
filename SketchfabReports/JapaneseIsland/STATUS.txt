@@ -1,0 +1,16 @@
+ISLAND LIFE - HOÀN TẤT KHU NHẬT
+Scene: Assets/Scenes/IslandLifeFinal.unity (đã lưu; Edit Mode sạch).
+54 nhà Nhật: 36 nhà vòng ngoài, 18 nhà trong xóm; 12 nhà được thu gọn vị trí; giữ 6 nhà nghề.
+Đường vòng ven xóm, ngõ vườn, các lối vào hiên; 13 cây chuyển vào sân; cổng Torii Blender ở lối vào Bến Đông.
+91 nhà đảo cũ có nội thất thật; các phòng còn dùng portal có phối cảnh cửa/cửa sổ động đúng camera.
+20 bảng chỉ dẫn, 21 cột và 10 cờ chợ đã thiết kế lại.
+Kiểm tra: 145 hành lang cửa không vướng; đi thực tế 54 cửa Nhật +12 cửa nhà cũ đạt; RuntimeErrors=0.
+Portal/window: ảnh đổi theo camera, vào/ra phòng đạt; RuntimeErrors=0.
+Minimap: atlas2048, zoom/filter/waypoint/docks/open-close đạt; save không đổi; 1 camera.
+Nhiệm vụ gốc:9/9 đạt, 119 coastal agents kiểm tra; RuntimeErrors/NavWarnings=0.
+100 cư dân gốc, 6 nhân công Bến Đông, nghề nghiệp, 18 trạm làm việc và NavMesh đảo chính được bảo toàn.
+Ba góc nhìn/phím G giữ nguyên. BuildSettings SHA256:09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7.
+Blender nguồn: SketchfabReports/JapaneseIsland/BlenderSources. FBX/prefab/vật liệu: Assets/IslandLifeFinal/JapaneseIsland.
+Không dùng dịch vụ tạo model trả phí; toàn bộ model mới đã sử dụng trong scene.
+Crash DX12: log xác nhận GPU device removed887a0005; phiên Editor hiện chạy DX11 ổn định. Launcher: D:/SQL/DUANLON/Start-IslandLife-Stable.cmd.
+Báo cáo kiểm tra: Play.json, LegacyPortalPlay.txt, AllDoorClearance.txt, Dense.txt, ../Minimap/Play.txt, ../FirstDay/FinalPlayLast.txt.

@@ -72,7 +72,8 @@ namespace FloatingIslandDefense.EditorTools
 
         private static void ConfigureFinal(FirstDay day)
         {
-            var surface = Object.FindObjectsByType<NavMeshSurface>().Single();
+            var surface = Object.FindObjectsByType<NavMeshSurface>().FirstOrDefault(s=>AssetDatabase.GetAssetPath(s.navMeshData).EndsWith("/CoastalNavigation.asset",StringComparison.Ordinal));
+            if(surface==null)throw new InvalidDataException("Original coastal navigation is missing.");
             if (surface.navMeshData == null) throw new InvalidDataException("The coastal scene has no NavMesh asset.");
             surface.AddData();
             var filter = new NavMeshQueryFilter { areaMask = 1, agentTypeID = surface.agentTypeID };
@@ -266,7 +267,8 @@ namespace FloatingIslandDefense.EditorTools
                 day.lighthouseSweep == null || day.treasureChest == null || day.atmosphere.playerView == null ||
                 day.deliveredShipment == null)
                 throw new InvalidDataException("IslandLifeFinal is missing required scene references.");
-            var surface = Object.FindObjectsByType<NavMeshSurface>().Single();
+            var surface = Object.FindObjectsByType<NavMeshSurface>().FirstOrDefault(s=>AssetDatabase.GetAssetPath(s.navMeshData).EndsWith("/CoastalNavigation.asset",StringComparison.Ordinal));
+            if(surface==null)throw new InvalidDataException("Original coastal navigation is missing.");
             surface.AddData();
             var filter = new NavMeshQueryFilter { areaMask = 1, agentTypeID = surface.agentTypeID };
             Physics.SyncTransforms();
@@ -303,3 +305,4 @@ namespace FloatingIslandDefense.EditorTools
         }
     }
 }
+

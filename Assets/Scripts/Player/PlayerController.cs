@@ -403,6 +403,7 @@ namespace IslandSurvival.Player
 
         private void HandleActions()
         {
+            if (IslandLife.CoastalFieldNotes.BlocksGameplayInput) return;
             if (IsSwimming || (firstPersonControls && (Cursor.lockState != CursorLockMode.Locked || !Application.isFocused))) return;
             // In FPS mode E belongs to InteractionSystem; left click still uses the equipped tool.
             if (Input.GetMouseButtonDown(0) || (!firstPersonControls && Input.GetKeyDown(KeyCode.E)))
@@ -410,9 +411,9 @@ namespace IslandSurvival.Player
                 TriggerToolAction();
             }
 
-            // Right click / 'F' to consume consumable item in active slot
+            // Island Life reserves RMB for island travel. Legacy scenes retain RMB consumption.
             var issumDoor = GetComponent<FloatingIslandDefense.IssumDoorInteraction>();
-            if (Input.GetMouseButtonDown(1) || (Input.GetKeyDown(KeyCode.F) &&
+            if ((_coastalInteractions == null && Input.GetMouseButtonDown(1)) || (Input.GetKeyDown(KeyCode.F) &&
                 (issumDoor == null || (issumDoor.Focused == null && !issumDoor.ConsumedThisFrame)) &&
                 (_coastalInteractions == null || !_coastalInteractions.ClaimsInteraction)))
             {

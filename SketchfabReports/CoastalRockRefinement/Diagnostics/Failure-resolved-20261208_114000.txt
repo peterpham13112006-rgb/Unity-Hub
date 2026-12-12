@@ -1,0 +1,4 @@
+System.InvalidOperationException: Reused rock source not readable; do not alter importer automatically
+  at IslandCoastalRockRefinement.ReusedRock (System.Int32 variant, UnityEngine.Bounds desired, System.Collections.Generic.List`1[T] created) [0x005d4] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandCoastalRockRefinement.cs:109 
+  at IslandCoastalRockRefinement.Repair () [0x004ab] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandCoastalRockRefinement.cs:152 
+  at IslandCoastalRockRefinement.Poll () [0x00062] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandCoastalRockRefinement.cs:27 

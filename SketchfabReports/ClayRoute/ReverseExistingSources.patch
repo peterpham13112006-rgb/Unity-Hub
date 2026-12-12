@@ -1,0 +1,154 @@
+--- a/Assets/Scripts/Environment/IssumPotteryTrade.cs
++++ b/Assets/Scripts/Environment/IssumPotteryTrade.cs
+@@ -12,7 +12,6 @@
+         public ParticleSystem clayDust;
+         public AudioSource effects;
+         public AudioClip gatherSound, kilnSound, upgradeSound;
+-        public IslandClayJourney clayJourney;
+ 
+         public const int UpgradePrice = 22;
+         public const int SampleReward = 8;
+@@ -24,7 +23,7 @@
+         {
+             public int completed, clay, fired, baking;
+             public float bakeRemaining;
+-            public bool active, upgraded, samplePaid, tracked, watchNoteRead;
++            public bool active, upgraded, samplePaid, tracked;
+         }
+ 
+         private ProgressData progress;
+@@ -56,7 +55,7 @@
+             if (goal == board) return $"Nhận đơn {Needed} hũ tại Bảng Đơn Gốm.";
+             if (goal == Delivery) return $"Mang {Needed} hũ đến {Destination} · +{Pay} xu";
+             if (progress.baking > 0) return $"Lò đang nung · {Mathf.CeilToInt(progress.bakeRemaining)} giây";
+-            if (goal == clayBank) return clayJourney != null ? $"Vỉa sét Bến Đông · {Stock}/{Needed}\nLối bờ biển ngắn, xem cọc nước và đá bước; đường đồi qua chòi luôn khô. F8 bật/tắt mũi tên." : $"Lấy đất sét cạnh xưởng · {Stock}/{Needed}";
++            if (goal == clayBank) return $"Lấy đất sét cạnh xưởng · {Stock}/{Needed}";
+             return $"Nung {progress.clay} hũ ở Lò Gốm.";
+         }
+ 
+@@ -78,8 +77,6 @@
+             { target = Delivery; label = MarketOrder ? $"Bán hũ · {Pay} xu" : $"Giao hũ · {Pay} xu"; }
+             else if (Near(feet, toolBench) && !progress.upgraded && progress.completed > 0)
+             { target = toolBench; label = coins >= UpgradePrice ? $"Mua xẻng · {UpgradePrice} xu" : $"Xẻng · cần {UpgradePrice} xu"; }
+-            else if (clayJourney != null && clayJourney.CanReadNote(feet))
+-            { target = clayJourney.notePoint; label = progress.watchNoteRead ? "Đọc lại ghi chép về lối tắt ven bờ" : "Đọc ghi chép cũ trong chòi gác"; }
+             return target != null;
+         }
+ 
+@@ -87,18 +84,11 @@
+         {
+             reward = 0;
+             message = string.Empty;
+-            if (clayJourney != null && at == clayJourney.notePoint)
+-            {
+-                if (wallet == null || wallet.player == null || !clayJourney.CanReadNote(wallet.player.position)) return false;
+-                progress.watchNoteRead = true;
+-                message = clayJourney.NoteText;
+-                return true;
+-            }
+             if (at == board)
+             {
+                 progress.active = true;
+                 progress.tracked = true;
+-                message = clayJourney != null ? $"Đơn mới · Làm {Needed} hũ cho {Destination}. Vỉa sét ở Bến Đông: lối bờ ngắn có cọc nước, đường đồi qua chòi gác luôn khô." : $"Đơn mới · Làm {Needed} hũ cho {Destination}. Lấy đất sét cạnh Lò Gốm.";
++                message = $"Đơn mới · Làm {Needed} hũ cho {Destination}. Lấy đất sét cạnh Lò Gốm.";
+             }
+             else if (at == clayBank)
+             {
+--- a/Assets/Scripts/Environment/FirstDay.IslandMissions.cs
++++ b/Assets/Scripts/Environment/FirstDay.IslandMissions.cs
+@@ -7,8 +7,7 @@
+         IslandExpeditionContracts islandMissionContracts;
+         IslandExpeditionContracts LocalContracts => islandMissionContracts != null ? islandMissionContracts : islandMissionContracts = GetComponent<IslandExpeditionContracts>();
+         public int LocalMissionRegion => IslandRegionContext.Resolve(notes);
+-        public bool HasTrackedPotteryMission => potteryTrade != null && potteryTrade.Tracked && potteryTrade.Saved.active;
+-        public bool HasLocalIslandMission => LocalContracts != null && LocalContracts.ShowsLocalMission && (!HasTrackedPotteryMission || LocalContracts.HasActiveContract);
++        public bool HasLocalIslandMission => LocalContracts != null && LocalContracts.ShowsLocalMission;
+         public bool HasTrackedCareerMission => careers != null && careers.ActiveJob != IslandResidentSocial.Job.None && (LocalContracts == null || !LocalContracts.HasActiveContract);
+         public string LocalMissionTitle => HasTrackedCareerMission ? careers.ActiveJob == IslandResidentSocial.Job.Farm ? "GIÚP LÀM RUỘNG" : careers.ActiveJob == IslandResidentSocial.Job.Delivery ? "GIAO HÀNG" : "NGHỀ ĐÁNH CÁ" : HasLocalIslandMission ? LocalContracts.LocalMissionTitle :
+             potteryTrade != null && potteryTrade.Tracked ? "ĐƠN GỐM ISSUM" : mysteryTrail != null && mysteryTrail.Tracked ? "HỒ SƠ VỌNG TRIỀU" : trackingFish && SideJobsOpen && !soldFish ? "NGHỀ CÁ" : "NHIỆM VỤ ISSUM";
+--- a/Assets/Scripts/Environment/FirstDay.FinalRoute.cs
++++ b/Assets/Scripts/Environment/FirstDay.FinalRoute.cs
+@@ -229,7 +229,6 @@
+         {
+             if (HasLocalIslandMission && LocalContracts.HasActiveContract) return LocalContracts.LocalMissionObjective;
+             if (careers != null && careers.ActiveJob != IslandResidentSocial.Job.None) return careers.Objective;
+-            if (HasTrackedPotteryMission) return potteryTrade.Objective(notes.Coins);
+             if (HasLocalIslandMission) return LocalContracts.LocalMissionObjective;
+             if (potteryTrade != null && potteryTrade.Tracked) return potteryTrade.Objective(notes.Coins);
+             var clue=mysteryTrail!=null ? mysteryTrail.Objective(notes.player.position) : null;
+--- a/Assets/Scripts/Environment/CoastalSeafaring.cs
++++ b/Assets/Scripts/Environment/CoastalSeafaring.cs
+@@ -237,9 +237,6 @@
+ 
+         public bool SampleWater(Vector3 feet,out float level,out float depth)
+         {
+-            var clay = IslandClayJourney.Active;
+-            if (IssumRoomEntrance.Active == null && !IsBoarded && clay != null && clay.TrySample(feet,out level,out depth))
+-                return feet.y <= level + .27f && depth > .04f;
+             level=Surface;
+             depth=0;
+             if (feet.x < ocean.bounds.min.x || feet.x > ocean.bounds.max.x ||
+--- a/Assets/Scripts/UI/IslandMissionTrail.cs
++++ b/Assets/Scripts/UI/IslandMissionTrail.cs
+@@ -36,18 +36,6 @@
+         public bool BeaconVisible=>ring!=null&&ring.gameObject.activeSelf;
+         public int LocalPathCorners=>corners.Count;
+         public float VisiblePathLength{get;private set;}
+-        public bool DirectionArrowsVisible{get;private set;}=true;
+-        public static string DirectionArrowPreferenceKey
+-        {
+-            get
+-            {
+-#if UNITY_EDITOR
+-                return "IslandLife.MissionTrail.DirectionArrows.v1" + UnityEditor.SessionState.GetString("IslandLife.Final.SaveSuffix", "");
+-#else
+-                return "IslandLife.MissionTrail.DirectionArrows.v1";
+-#endif
+-            }
+-        }
+         readonly List<Vector3> corners=new List<Vector3>(64);
+         readonly RaycastHit[] hits=new RaycastHit[24];
+         readonly RaycastHit[] terrainHits=new RaycastHit[48];
+@@ -64,7 +52,6 @@
+ 
+         void Start()
+         {
+-            DirectionArrowsVisible=PlayerPrefs.GetInt(DirectionArrowPreferenceKey,1)!=0;
+             if(day==null)day=GetComponent<FirstDay>();
+             if(worldMap==null)worldMap=FindAnyObjectByType<IslandWorldMap>();
+             if(day!=null)notes=day.notes;
+@@ -94,7 +81,6 @@
+         void LateUpdate()
+         {
+             if(arrows==null)return;
+-            if(Allowed()&&!FirstDay.StoryScreenActive&&Input.GetKeyDown(KeyCode.F8))SetDirectionArrows(!DirectionArrowsVisible);
+             if(!Allowed()||!worldMap.HasWaypoint){Hide();hadWaypoint=false;return;}
+             var position=notes.player.position;
+             if(!hadWaypoint||Time.unscaledTime>=nextRefresh||(lastPosition-position).sqrMagnitude>.09f||(lastWaypoint-worldMap.Waypoint).sqrMagnitude>.01f)
+@@ -108,7 +94,7 @@
+             var mission=day.Objective;FollowingMission=mission!=null&&(worldMap.Waypoint-mission.position).sqrMagnitude<.36f;
+             var material=FollowingMission?missionMaterial:manualMaterial;VisibleMarkerCount=0;VisiblePathLength=0;
+             float travelled=0,next=.65f;int count=0;
+-            for(int segment=1;DirectionArrowsVisible&&segment<corners.Count&&count<arrows.Length;segment++)
++            for(int segment=1;segment<corners.Count&&count<arrows.Length;segment++)
+             {
+                 var a=corners[segment-1];var b=corners[segment];float length=Vector3.Distance(a,b);if(length<.001f)continue;
+                 while(next<=travelled+length&&next<=previewDistance&&count<arrows.Length)
+@@ -155,16 +141,9 @@
+             VisibleMarkerCount=0;VisiblePathLength=0;if(arrows!=null)foreach(var arrow in arrows)if(arrow!=null)arrow.gameObject.SetActive(false);if(ring!=null)ring.gameObject.SetActive(false);if(diamond!=null)diamond.gameObject.SetActive(false);
+         }
+         public void CopyVisibleMarkerPositions(List<Vector3> positions){positions.Clear();if(arrows==null)return;foreach(var arrow in arrows)if(arrow!=null&&arrow.gameObject.activeSelf)positions.Add(arrow.position);}
+-        public void SetDirectionArrows(bool visible,bool persist=true)
+-        {
+-            DirectionArrowsVisible=visible;
+-            if(persist){PlayerPrefs.SetInt(DirectionArrowPreferenceKey,visible?1:0);PlayerPrefs.Save();}
+-            RefreshVisuals();
+-        }
+         void OnDisable(){Hide();hadWaypoint=false;}
+         void OnGUI()
+         {
+-            if(Allowed())GUI.Label(new Rect(20,Screen.height-26,290,22),"F8 · Mũi tên đường: "+(DirectionArrowsVisible?"Bật":"Tắt"));
+             if(IslandMissionDistanceHUD.ReplacesWorldMarker(day))return;
+             if(!BeaconVisible||!Allowed()||day.atmosphere==null||day.atmosphere.playerView==null)return;
+             float distance=Vector3.ProjectOnPlane(notes.player.position-CurrentTarget,Vector3.up).magnitude;if(distance>1.5f)return;

@@ -1,0 +1,20 @@
+CHẨN ĐOÁN UNITY BỊ THOÁT — 04/12/2026
+
+Kết luận đã xác nhận
+- Phiên Unity 6000.6.7f1 cũ bị lỗi native trên luồng đồ họa DirectX 12.
+- Logs/ParchmentIntroEditor.log:2076: CreateDescriptorHeap failed (887a0005), sau đó Device removed và Unrecoverable GPU device error.
+- Stack: CheckDeviceStatus → D3D12DescriptorHeapManager::AllocateNewResourceInternal → D3D12PageAllocatorBase::RequestPage → GfxDeviceWorker.
+- Báo cáo gốc: C:/Users/Admin/AppData/Local/Temp/Unity/Editor/Crashes/Crash_2026-12-04_152206215, gồm crash.dmp và ParchmentIntroEditor.log. Không xóa, không gửi hoặc tải lên báo cáo này.
+
+Điều chưa thể kết luận
+- Chưa xác định tác nhân đầu tiên làm GPU bị ngắt: driver, thao tác hệ thống hay lỗi đường render D3D12. Không đủ bằng chứng quy lỗi cho nhà, shader, Blender hoặc gameplay.
+- Log trước lỗi ghi bộ nhớ tiến trình khoảng 1,72 GB; không có thông báo hết RAM/VRAM. Đây không phải bằng chứng đã loại trừ mọi vấn đề bộ nhớ GPU.
+- Driver ở phiên cũ là 32.0.15.9186; phiên mới là 32.0.16.2147 trên RTX 3050 8041 MB. Sự thay đổi phù hợp với khả năng driver được thay trong lúc phiên cũ còn mở, nhưng chưa có bằng chứng thời điểm cài driver để khẳng định nguyên nhân.
+- Log còn chứa lỗi C# cũ ở FirstDay.ParchmentIntro.cs và cảnh báo mạng/tài khoản AI; chúng không nằm trong stack native gây thoát lần này.
+
+Biện pháp hiện tại
+- Đã xác nhận phiên mở lại dùng -force-d3d11: Logs/JapaneseIslandEditor.log:111–116 ghi Direct3D 11.0, RTX 3050, driver 32.0.16.2147.
+- Lúc kiểm tra sau khi mở lại chưa thấy Crash!!!, 887a0005 hoặc lỗi biên dịch C# trong log mới. Vẫn cần kiểm tra sau khi chạy thử và chỉnh scene.
+- Tham số DirectX 11 chỉ áp dụng cho lần mở Editor, không đổi Graphics Settings, scene, NavMesh hay gameplay của dự án.
+- Tệp D:/SQL/DUANLON/Start-IslandLife-Stable.cmd dùng để mở lại đúng dự án theo cách này. Tệp kiểm tra dòng lệnh Editor, cửa sổ và khóa Temp/UnityLockfile trước khi khởi chạy để tránh hai Editor cùng sửa một dự án; log là Logs/StableEditor.log. Nếu Windows chặn WMI, tự dùng kiểm tra cửa sổ/khóa tệp thay thế. Đã kiểm tra cú pháp PowerShell và xác nhận phép thử khóa phát hiện đúng dự án đang mở; chưa chạy launcher để không mở thêm Editor.
+- Không cần quyền quản trị, không cài thêm phần mềm, không xóa Library/cache, không chỉnh Registry. Có thể đóng cửa sổ Bug Reporter nếu không muốn gửi báo cáo.

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 namespace IslandLife
 {
  // Hai bộ luật dùng chung đảo và tiến độ; thử thách có hồ sơ riêng, không xóa ô lưu nhiệm vụ.
@@ -24,7 +24,9 @@ namespace IslandLife
   public void Choose(int value){mode=Mathf.Clamp(value,0,1);running=false;PlayerPrefs.SetInt(Key,mode);PlayerPrefs.Save();}
   public void BeginTrial(){if(mode!=1||checkpoints==null||checkpoints.Length<3)return;left=180;step=0;won=false;running=true;}
   private void Update(){
-   if(IslandLife.UI.IslandWorldMap.BlocksGameplayInput)return;
+   if(CoastalFieldNotes.BlocksGameplayInput)return;
+   if(FirstDay.StoryScreenActive)return;
+   if(IslandResidentSocial.BlocksGameplayInput||IslandLife.UI.IslandWorldMap.BlocksGameplayInput)return;
    if(Input.GetKeyDown(KeyCode.F6)&&day!=null){Toggle();return;}
    if(menu){Cursor.lockState=CursorLockMode.None;Cursor.visible=true;return;}
    if(!running||day==null||Time.timeScale<=0)return;
@@ -42,6 +44,7 @@ namespace IslandLife
   }
   private void OnDisable(){if(menu){Time.timeScale=oldScale;menu=false;}if(Active==this)Active=null;}
   private void OnGUI(){
+   if(FirstDay.StoryScreenActive)return;
    if(IslandLife.UI.IslandWorldMap.IsOpen)return;
    if(text==null){text=new GUIStyle(GUI.skin.label){fontSize=17,wordWrap=true};text.normal.textColor=Color.white;title=new GUIStyle(text){fontSize=22,fontStyle=FontStyle.Bold};}
    if(!menu){
@@ -65,3 +68,4 @@ namespace IslandLife
   }
  }
 }
+

@@ -1,0 +1,45 @@
+{
+  "name": "ToriiEntrance",
+  "purpose": "West bridge entrance landmark for the Japanese Bến Đông village",
+  "native_axes": "X width,+Y behind gate,Z up; front -Y",
+  "origin": "BaseCenter=(0,0,0)",
+  "forward_marker": [
+    0,
+    -1,
+    0
+  ],
+  "top_marker": [
+    0,
+    0,
+    3.8
+  ],
+  "clear_span_native": 5.42,
+  "clear_height_native": 2.87,
+  "recommended_scale": 0.32,
+  "visible_triangles": 1724,
+  "render_objects": 5,
+  "collision_meshes": [
+    "COL_Post_L",
+    "COL_Post_R"
+  ],
+  "bounds": {
+    "min": [
+      -3.200000047683716,
+      -0.27000001072883606,
+      0.0
+    ],
+    "max": [
+      3.200000047683716,
+      0.27000001072883606,
+      3.827500104904175
+    ]
+  },
+  "material_names": [
+    "JI_Metal",
+    "JI_Red",
+    "JI_Wood_Cedar",
+    "JI_Stone_Gray",
+    "JI_Wood_Dark"
+  ],
+  "license": "Original project-specific procedural Blender model; no third-party download or paid service."
+}

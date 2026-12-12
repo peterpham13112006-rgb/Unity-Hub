@@ -1,0 +1,37 @@
+--- a/Assets/Scripts/Environment/IssumPotteryTrade.cs
++++ b/Assets/Scripts/Environment/IssumPotteryTrade.cs
+@@ -91,7 +91,7 @@
+             {
+                 if (wallet == null || wallet.player == null || !clayJourney.CanReadNote(wallet.player.position)) return false;
+                 progress.watchNoteRead = true;
+-                message = "Đã ghi lối tắt vào nhật ký · J để đọc lại.";
++                message = clayJourney.NoteText;
+                 return true;
+             }
+             if (at == board)
+--- a/Assets/Scripts/Environment/FirstDay.FinalRoute.cs
++++ b/Assets/Scripts/Environment/FirstDay.FinalRoute.cs
+@@ -795,19 +795,12 @@
+                 $"Đã khám phá: {Visited}/{discoveries.Length}\n{sideJobs}" +
+                 (potteryTrade != null ? "\n\n"+potteryTrade.Ledger : string.Empty) +
+                 (nightwatch != null ? $"\n{nightwatch.Badge} · {nightwatch.Nights} đêm" : string.Empty), text);
+-            string journalNotes = mysteryTrail != null ? mysteryTrail.Notes : string.Empty;
+-            if (potteryTrade != null && potteryTrade.Saved.watchNoteRead)
+-                journalNotes += (journalNotes.Length > 0 ? "\n\n" : string.Empty) +
+-                    "Nước dưới vạch nhạt: men bãi cát tới vỉa sét.\n" +
+-                    "Nước chạm vạch sẫm: đi cầu gỗ và các mặt đá phẳng.\n" +
+-                    "Đường qua chòi luôn khô; nhìn cọc rồi chọn lối.";
+-            if(journalNotes.Length > 0)
+-            {
+-                float notesHeight = Mathf.Max(36, finalHudText.CalcHeight(new GUIContent(journalNotes), width - 26) + 16);
+-                var notesPanel=new Rect(16,y+inventoryHeight+6,width,notesHeight);
++            if(mysteryTrail!=null)
++            {
++                var notesPanel=new Rect(16,y+inventoryHeight+6,width,mysteryTrail.Started?126:36);
+                 Fill(notesPanel,new Color(.055f,.086f,.115f,.94f));
+                 GUI.Label(new Rect(notesPanel.x+13,notesPanel.y+8,width-24,notesPanel.height-12),
+-                    journalNotes,finalHudText);
++                    mysteryTrail.Notes,finalHudText);
+             }
+         }
+ 

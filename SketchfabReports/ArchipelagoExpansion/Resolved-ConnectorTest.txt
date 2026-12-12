@@ -1,0 +1,5 @@
+Editor frame sample (fixed Issum viewpoint, active AI, no walking): 1920x888; frames=120 median=18.78ms p95=18.94ms; not a standalone build FPS guarantee
+Connector blocked at (109.73, 5.50, -9.98) goal=(121.00, 6.40, -10.00) colliders=Bờ mở rộng • Bến Đông · Phố nghề mới parent=Bến Đông · Phố nghề mới bounds=Center: (121.00, 5.41, -10.00), Extents: (17.00, 1.06, 14.00);Player_IslandSurvivor_IssumFPS parent=root bounds=Center: (109.73, 5.73, -9.98), Extents: (0.09, 0.23, 0.09)
+System.Exception: Player capsule stuck on real connector Bến Đông · Phố nghề mới
+  at ArchipelagoExpansionQA.Tick () [0x00633] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\ArchipelagoExpansionQA.cs:29 
+Passed=False; RuntimeErrors=0

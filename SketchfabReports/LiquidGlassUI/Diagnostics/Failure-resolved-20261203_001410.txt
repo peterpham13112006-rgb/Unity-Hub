@@ -1,0 +1,11 @@
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.InvalidOperationException: Sequence contains more than one element
+  at System.Linq.Enumerable.Single[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00070] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at FloatingIslandDefense.EditorTools.FirstDayTools.ValidateFinal (IslandLife.FirstDay day) [0x0006e] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\SketchfabIslandTools\FirstDayFinalTools.cs:269 
+  at FloatingIslandDefense.EditorTools.FirstDayTools.PrepareFinal () [0x0008e] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\SketchfabIslandTools\FirstDayFinalTools.cs:40 
+  at FloatingIslandDefense.EditorTools.FirstDayTools.RunFinalPlayTest () [0x00000] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\SketchfabIslandTools\FirstDayFinalPlayTest.cs:28 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+   --- End of inner exception stack trace ---
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <a8858c8db8794c73aac95c6a07c9f981>:0 
+  at LiquidUIEditorBridge.Tick () [0x0017a] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\LiquidUIEditorBridge.cs:28 

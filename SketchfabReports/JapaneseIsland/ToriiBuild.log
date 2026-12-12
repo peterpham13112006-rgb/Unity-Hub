@@ -1,0 +1,17 @@
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildToriiEntrance.py:16: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True;m.diffuse_color=(*color,1)
+00:01.672  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_8752_096eb40b64d9c80eed6e87d1dcdbf71d.png.png"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildToriiEntrance.py:108: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Preview world');scene.world.use_nodes=True
+00:04.343  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\ToriiEntrance.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/ToriiEntrance.fbx'
+export finished in 0.0098 sec.
+Info: Saved as "ToriiEntrance.blend"
+TORII_COMPLETE 1724
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

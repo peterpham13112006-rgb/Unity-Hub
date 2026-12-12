@@ -1,0 +1,32 @@
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True;m.diffuse_color=(*color,alpha)
+00:14.750  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_15796_72e7289dfd543f2fe0f786fa34dfc033.png.png"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:282: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new('Production Preview World');scene.world.use_nodes=True;next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND').inputs['Color'].default_value=(.38,.47,.48,1);next(n for n in scene.world.node_tree.nodes if n.type=='BACKGROUND').inputs['Strength'].default_value=.65
+00:19.906  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\MachiyaTeaHouse.png'
+00:27.625  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\MachiyaTeaHouse-interior.png'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+
+FBX export starting... 'D:/SQL/DUANLON/IslandSurvival3D/Assets/IslandLifeFinal/JapaneseIsland/Models/MachiyaTeaHouse.fbx'
+export finished in 0.2194 sec.
+Info: Saved as "MachiyaTeaHouse.blend"
+PRODUCTION_MODEL MachiyaTeaHouse TRIS 13012 MESHES 24
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True;m.diffuse_color=(*color,alpha)
+Traceback (most recent call last):
+  File "D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py", line 309, in <module>
+    build_house('FisherCottage',4.2,3.8,2.55,'fisher','Slate',1.15)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py", line 197, in build_house
+    bpy.ops.wm.read_factory_settings(use_empty=True);M={};objects=[];palette();root=empty(name,parent=None);root.parent=None;static=empty('LOD0',parent=root)
+                                                                                    ~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\JapaneseIsland\BuildJapaneseKit.py", line 37, in empty
+    o=bpy.data.objects.new(name,None);bpy.context.collection.objects.link(o);o.location=p;o.parent=parent if parent is not None else root;objects.append(o);return o
+                                                                                          ^^^^^^^^
+ReferenceError: StructRNA of type Object has been removed
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

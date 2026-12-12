@@ -1,0 +1,4 @@
+System.Exception: Too few actual homes 0 count=26
+  at ArchipelagoExpansionPass.BuildHomes (ArchipelagoExpansionPass+TownSite s, System.Int32 index) [0x0037d] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\ArchipelagoSettlementLayout.cs:167 
+  at ArchipelagoExpansionPass.BuildSettlements () [0x00a64] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\ArchipelagoSettlementLayout.cs:91 
+  at IslandSettlementRevisionPass.Poll () [0x00043] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandSettlementRevisionPass.cs:17 

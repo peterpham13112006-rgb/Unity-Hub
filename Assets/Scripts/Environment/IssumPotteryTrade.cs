@@ -12,6 +12,7 @@ namespace IslandLife
         public ParticleSystem clayDust;
         public AudioSource effects;
         public AudioClip gatherSound, kilnSound, upgradeSound;
+        public IslandClayJourney clayJourney;
 
         public const int UpgradePrice = 22;
         public const int SampleReward = 8;
@@ -23,7 +24,7 @@ namespace IslandLife
         {
             public int completed, clay, fired, baking;
             public float bakeRemaining;
-            public bool active, upgraded, samplePaid, tracked;
+            public bool active, upgraded, samplePaid, tracked, watchNoteRead;
         }
 
         private ProgressData progress;
@@ -55,7 +56,7 @@ namespace IslandLife
             if (goal == board) return $"Nhận đơn {Needed} hũ tại Bảng Đơn Gốm.";
             if (goal == Delivery) return $"Mang {Needed} hũ đến {Destination} · +{Pay} xu";
             if (progress.baking > 0) return $"Lò đang nung · {Mathf.CeilToInt(progress.bakeRemaining)} giây";
-            if (goal == clayBank) return $"Lấy đất sét cạnh xưởng · {Stock}/{Needed}";
+            if (goal == clayBank) return clayJourney != null ? $"Vỉa sét Bến Đông · {Stock}/{Needed}\nLối bờ biển ngắn, xem cọc nước và đá bước; đường đồi qua chòi luôn khô. F8 bật/tắt mũi tên." : $"Lấy đất sét cạnh xưởng · {Stock}/{Needed}";
             return $"Nung {progress.clay} hũ ở Lò Gốm.";
         }
 
@@ -77,6 +78,8 @@ namespace IslandLife
             { target = Delivery; label = MarketOrder ? $"Bán hũ · {Pay} xu" : $"Giao hũ · {Pay} xu"; }
             else if (Near(feet, toolBench) && !progress.upgraded && progress.completed > 0)
             { target = toolBench; label = coins >= UpgradePrice ? $"Mua xẻng · {UpgradePrice} xu" : $"Xẻng · cần {UpgradePrice} xu"; }
+            else if (clayJourney != null && clayJourney.CanReadNote(feet))
+            { target = clayJourney.notePoint; label = progress.watchNoteRead ? "Đọc lại ghi chép về lối tắt ven bờ" : "Đọc ghi chép cũ trong chòi gác"; }
             return target != null;
         }
 
@@ -84,11 +87,18 @@ namespace IslandLife
         {
             reward = 0;
             message = string.Empty;
+            if (clayJourney != null && at == clayJourney.notePoint)
+            {
+                if (wallet == null || wallet.player == null || !clayJourney.CanReadNote(wallet.player.position)) return false;
+                progress.watchNoteRead = true;
+                message = "Đã ghi lối tắt vào nhật ký · J để đọc lại.";
+                return true;
+            }
             if (at == board)
             {
                 progress.active = true;
                 progress.tracked = true;
-                message = $"Đơn mới · Làm {Needed} hũ cho {Destination}. Lấy đất sét cạnh Lò Gốm.";
+                message = clayJourney != null ? $"Đơn mới · Làm {Needed} hũ cho {Destination}. Vỉa sét ở Bến Đông: lối bờ ngắn có cọc nước, đường đồi qua chòi gác luôn khô." : $"Đơn mới · Làm {Needed} hũ cho {Destination}. Lấy đất sét cạnh Lò Gốm.";
             }
             else if (at == clayBank)
             {

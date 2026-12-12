@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using IslandLife.UI;
 using UnityEngine;
 
@@ -21,6 +21,8 @@ namespace IslandLife
   }
   private void DrawLiquidMenu()
   {
+   if(screenMode==ScreenMode.Title){DrawParchmentIntro();return;}
+   if(StoryScreenActive)DrawStoryBackdrop();
    float scale=Mathf.Clamp(Screen.height/850f,.9f,1.28f);
    float width=Mathf.Min(530*scale,Screen.width-28),height=Mathf.Min((screenMode==ScreenMode.Summary?570:400)*scale,Screen.height-28);
    var panel=new Rect((Screen.width-width)*.5f,(Screen.height-height)*.5f,width,height);

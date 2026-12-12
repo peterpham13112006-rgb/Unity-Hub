@@ -1,0 +1,57 @@
+ISLAND LIFE — NHÂN VẬT NGƯỜI CHƠI VÀ HIỆU ỨNG BƯỚC CHÂN
+Ngày thực hiện: 01/12/2026
+
+KẾT QUẢ
+- Dùng model GLB trong ZIP do người dùng thêm vào Assets/ocarina-of-time-remake-link-adult/source.
+- Giữ 284 xương và trọng số skin gốc, không tự gán xương lại theo tọa độ.
+- Blender 5.3 cục bộ đã chuẩn hóa model, tạo Idle / Walk / Run / Jump / Swim và xuất FBX.
+- Blender MCP chưa kết nối được trong phiên này; đã dùng Blender CLI, không dùng dịch vụ tạo model trả phí.
+- Gán 17 vật liệu URP Lit và ảnh nhúng đúng chiều UV; alpha cutout cho tóc, lông mi và các chi tiết có mặt nạ.
+- Hai mức LOD, mỗi mức 17 skinned renderer; chỉ thay phần hiển thị nhân vật chính trong IslandLifeFinal.
+- Giữ nguyên PlayerController, CharacterController, camera, phím G, 100 cư dân và 126 cửa. Phần hiển thị cũ được giữ nhưng tắt.
+- Chiều cao model trong scene 0,4619 đơn vị, bằng capsule đang dùng; không đổi tỷ lệ gameplay của đảo.
+- Bụi nhỏ khi chạy trên đất khô, hạt nước khi bước vào vùng vũng nước đã có; một hệ hạt dùng chung, giới hạn 96 hạt.
+- Không phát hiệu ứng bước chân mới khi đứng yên, dịch chuyển tức thời, mở menu, bơi hoặc ở trong nội thất.
+
+TỆP CHÍNH
+Scene: Assets/Scenes/IslandLifeFinal.unity
+Prefab: Assets/IslandLifeFinal/HeroLink/Prefabs/PlayerLink.prefab
+FBX: Assets/IslandLifeFinal/HeroLink/Models/IslandLinkAnimated.fbx
+Animator: Assets/IslandLifeFinal/HeroLink/LinkLocomotion.controller
+Blender: SketchfabReports/HeroLink/IslandLinkProduction.blend
+Script tái tạo từ ImportedSource.blend: SketchfabReports/HeroLink/PrepareLink.py
+Hiệu ứng: Assets/Scripts/Player/IslandHeroStepEffects.cs
+Nguồn asset: Assets/IslandLifeFinal/HeroLink/SOURCE.txt
+
+KIỂM TRA ĐÃ CHẠY TRONG UNITY EDITOR HIỆN TẠI
+1. HeroLink/Install.txt: NPC và dữ liệu điều khiển/collider/camera không thay đổi.
+2. HeroLink/Play.txt: Passed=True, RuntimeErrors=0.
+   Mỗi clip được lấy mẫu tại 4 thời điểm, không có mesh kéo giãn ngoài giới hạn kiểm tra.
+   Height/Capsule=1.000; footOffset=0.0000; Run leg delta=39 độ.
+   Bụi và nước phát thành công; thử phát nhiều lần vẫn dùng 1 hệ hạt.
+   Kiểm tra 3 chế độ camera, góc thứ nhất ẩn thân.
+3. FirstDay/FinalPlayLast.txt (23:41 ngày 01/12): Passed=True, Stage=9/9.
+   New Game, giao hàng, lưu/tải, hải đăng, qua ngày, câu cá, rương và khám phá.
+   119 coastal agents được kiểm tra, 0 lỗi runtime/cảnh báo navigation.
+   Kiểm tra này di chuyển người chơi bằng công cụ và gọi tương tác; không phải kiểm tra đường đi bằng bàn phím.
+4. ProjectSettings/EditorBuildSettings.asset được phục hồi sau regression.
+   SHA256: 09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7.
+5. Kết thúc ở Edit Mode, scene đã lưu, không còn thay đổi chưa lưu; không có lỗi biên dịch mới.
+
+CÁCH XEM TRONG UNITY CHO NGƯỜI MỚI
+- Trong Project, mở Assets > Scenes > IslandLifeFinal.
+- Bấm Play, vào game; bấm G để đổi góc thứ nhất / qua vai / thứ ba.
+- WASD di chuyển, giữ Shift để chạy, Space để nhảy; đi xuống vùng nước sâu để bơi.
+- Xem ảnh thật trong Unity: gameplay.png, first-person.png, unity-idle.png,
+  unity-run.png, unity-jump.png, unity-swim.png tại thư mục báo cáo này.
+
+GIỚI HẠN PHẠM VI
+- Kiếm và khiên thuộc hình ảnh model nguồn, chưa bổ sung tấn công/sát thương.
+- Bộ clip mới là chuyển động tạo trong Blender, không phải animation gốc hay motion capture.
+- Chưa đo FPS hoặc tạo bản build mới trong lượt này.
+- Thông tin tác giả/giấy phép không có trong tài liệu kèm ZIP; không gán nhãn CC0 cho asset.
+
+SAO LƯU / HOÀN TÁC
+Backups/HeroLink-before-20261201_232353 giữ IslandLifeFinal.unity và .meta trước khi thay nhân vật.
+Để hoàn tác toàn bộ lượt thay model này: dừng Play, đóng scene, chép scene và meta trong backup
+về Assets/Scenes cùng tên rồi mở lại scene. Không cần xóa source GLB/ZIP của người dùng.

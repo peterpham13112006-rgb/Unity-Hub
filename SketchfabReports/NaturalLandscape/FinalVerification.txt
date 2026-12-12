@@ -1,0 +1,10 @@
+Xác minh cuối: 02/12/2026 20:23 (GMT+7).
+IslandLifeFinal đã lưu; ngoài Play Mode; Dirty=False.
+NaturalLandscape Play.txt: Passed=True; RuntimeErrors=0.
+NPC: 100; cửa: 126; giữ nghề và nhà, điểm bán hàng động theo BindShop gốc.
+Tuyến nhiệm vụ cũ: Regression.txt đạt 9/9; 119 coastal agents; 0 lỗi runtime/cảnh báo điều hướng.
+Build Settings SHA256: 
+09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7
+Nội dung: 3780 cụm cỏ; 1840 cụm sỏi; 46 vũng nước mới; lối mòn bốn đảo phụ; 70 renderer nền dùng 23 material dùng chung.
+LOD chi tiết theo ô 8 đơn vị; không tạo collider hoặc NavMesh mới.
+QA ảnh khô/ướt dùng biến shader thời tiết để so sánh; controller thời tiết thật được bật lại. Không đo FPS hoặc đi bộ kiểm tra thủ công toàn bản đồ.

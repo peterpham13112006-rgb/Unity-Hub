@@ -94,6 +94,7 @@ namespace IslandSurvival.Player
 
         private void Update()
         {
+            if (IslandLife.CoastalFieldNotes.BlocksGameplayInput) return;
             if (externalMenu && IslandLife.UI.IslandWorldMap.BlocksGameplayInput) return;
             if (player == null || !Application.isPlaying) return;
             if (Input.GetKeyDown(KeyCode.Escape)) SetCursor(false);
@@ -129,7 +130,7 @@ namespace IslandSurvival.Player
         }
 
         private float SwimBob() => player != null && player.IsSwimming ?
-            Mathf.Sin(Time.time*(player.IsMoving?5.1f:2.4f))*.013f : 0f;
+            Mathf.Sin(Time.time*(player.IsMoving?5.1f:2.4f))*.0065f : 0f;
 
         private void OnApplicationFocus(bool focused)
         {

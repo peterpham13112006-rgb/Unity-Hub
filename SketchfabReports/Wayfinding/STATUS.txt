@@ -1,0 +1,15 @@
+BẢN ĐỒ CHỈ ĐƯỜNG — ISLAND LIFE
+Tích hợp trực tiếp qua component IslandWorldMap hiện có; không đổi scene, NavMesh, NPC hoặc save.
+
+Tab mở bản đồ. Bấm điểm đến hoặc nút Đến nhiệm vụ. Đường vàng là tuyến đi bộ tính bằng NavMesh, không còn là đường thẳng minh họa. Tuyến hiển thị cả trên minimap, kèm bảng hướng rẽ và khoảng cách khi đóng bản đồ. Xóa điểm đánh dấu để ngừng chỉ đường.
+
+Đảo khác: chọn bến xuất phát/đích có tuyến đi bộ hoàn chỉnh, vẽ chặng biển nét đứt xanh và nhắc F chọn đảo tại bến. Không tự dịch chuyển hoặc điều khiển người chơi. Sau khi cập bến, tuyến tự tính lại. Điểm không tiếp cận được được báo rõ; nhà được hướng tới lối vào. Không có cam kết về tuyến ở vùng chưa có NavMesh đi bộ.
+
+Kiểm tra Wayfinding/Play.txt: sáu vùng, chặng qua bến, cập bến, tới đích, nhà Vọng Triều, điểm biển không đi bộ được, xóa mốc, mở/đóng và khôi phục thời gian; Passed=True, RuntimeErrors=0. Save thật được giữ nguyên bằng profile QA riêng.
+Kiểm tra giao diện minimap cũ: xem Minimap/Play.txt.
+
+File chính: Assets/Scripts/UI/IslandWorldMap.Route.cs; IslandWorldMap.cs; IssumMinimap.cs. Kiểm tra: Assets/Editor/IslandWayfindingQA.cs. Sao lưu: BackupPath.txt.
+
+Bổ sung: hướng rẽ và mũi tên vị trí lấy theo hướng camera, tương thích khi góc nhìn khác hướng thân nhân vật. HUD chỉ đường dùng Liquid Glass hiện có.
+
+KẾT QUẢ CUỐI: Wayfinding/Play.txt Passed=True, RuntimeErrors=0, gồm kiểm tra hướng camera. Minimap/Play.txt Passed=True, RuntimeErrors=0. Scene và NavMesh không đổi; Editor ở Edit Mode, scene sạch.

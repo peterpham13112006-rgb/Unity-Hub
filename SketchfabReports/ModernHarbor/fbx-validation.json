@@ -1,0 +1,236 @@
+[
+  {
+    "name": "ModernLaunch",
+    "passed": true,
+    "meshRenderers": 8,
+    "materials": [
+      "Dark",
+      "Enamel",
+      "Glass",
+      "HullNavy",
+      "Rubber",
+      "SafetyOrange",
+      "Steel",
+      "Teak"
+    ],
+    "basisUpLength": 1.0000000000000133,
+    "basisOrthogonality": 0.0,
+    "roundtripBoundsMaxError": 5.4505877145061277e-08,
+    "allMeshesHaveUV": true,
+    "allAnchorsRoundtripMaxError": 5.3167571123502455e-08,
+    "anchorDeckSupport": {
+      "DeckPortStart": {
+        "hitY": 0.1800000075513684,
+        "difference": 7.55136841945614e-09
+      },
+      "DeckPortEnd": {
+        "hitY": 0.18000000993437243,
+        "difference": 9.934372435793648e-09
+      },
+      "DeckStarboardStart": {
+        "hitY": 0.1800000075513684,
+        "difference": 7.55136841945614e-09
+      },
+      "DeckStarboardEnd": {
+        "hitY": 0.18000000993437243,
+        "difference": 9.934372435793648e-09
+      },
+      "WorkPort": {
+        "hitY": 0.1800000087428491,
+        "difference": 8.742849111342821e-09
+      },
+      "WorkStarboard": {
+        "hitY": 0.1800000087428491,
+        "difference": 8.742849111342821e-09
+      },
+      "Work": {
+        "hitY": 0.1800000052461404,
+        "difference": 5.246140410974931e-09
+      },
+      "Work_Helm": {
+        "hitY": 0.18000000973496927,
+        "difference": 9.734969275143612e-09
+      }
+    },
+    "walkingStripsClear": true,
+    "firstPersonForwardViewClear": true,
+    "boundsUnity": {
+      "min": [
+        -0.8529999852180368,
+        -0.18000000973496927,
+        -2.0169999501704647
+      ],
+      "max": [
+        0.8529999852180368,
+        1.4700000831161066,
+        2.0142371858161603
+      ]
+    },
+    "lights": 0,
+    "cameras": 0,
+    "armatures": 0
+  },
+  {
+    "name": "ModernWorkboat",
+    "passed": true,
+    "meshRenderers": 8,
+    "materials": [
+      "Dark",
+      "Enamel",
+      "Glass",
+      "HullTeal",
+      "Rubber",
+      "SafetyOrange",
+      "Steel",
+      "Teak"
+    ],
+    "basisUpLength": 1.0000000000000133,
+    "basisOrthogonality": 0.0,
+    "roundtripBoundsMaxError": 2.4050718527846016e-08,
+    "allMeshesHaveUV": true,
+    "allAnchorsRoundtripMaxError": 1.2278481342775649e-08,
+    "anchorDeckSupport": {
+      "DeckPortStart": {
+        "hitY": 0.18000001227848134,
+        "difference": 1.2278481342775649e-08
+      },
+      "DeckPortEnd": {
+        "hitY": 0.18000000973496927,
+        "difference": 9.734969275143612e-09
+      },
+      "DeckStarboardStart": {
+        "hitY": 0.28373206591637845,
+        "difference": 0.0037320659163784242
+      },
+      "DeckStarboardEnd": {
+        "hitY": 0.1800000004363203,
+        "difference": 4.363203132129456e-10
+      },
+      "Work": {
+        "hitY": 0.18000000715255976,
+        "difference": 7.152559766687716e-09
+      },
+      "Work_Helm": {
+        "hitY": 0.28373206591637845,
+        "difference": 0.0037320659163784242
+      },
+      "WorkPort": {
+        "hitY": 0.18000001227848134,
+        "difference": 1.2278481342775649e-08
+      },
+      "WorkStarboard": {
+        "hitY": 0.1800000004363203,
+        "difference": 4.363203132129456e-10
+      },
+      "PlayerOperatorPlatform": {
+        "hitY": 0.28373206591637845,
+        "difference": 0.0037320659163784242
+      },
+      "NPCFishingStand": {
+        "hitY": 0.18000000715255976,
+        "difference": 7.152559766687716e-09
+      }
+    },
+    "walkingStripsClear": true,
+    "firstPersonForwardViewClear": true,
+    "boundsUnity": {
+      "min": [
+        -0.46799999475478504,
+        -0.21199799045620865,
+        -0.9514547382790324
+      ],
+      "max": [
+        0.46799999475478504,
+        1.179999923497194,
+        1.1433551515143925
+      ]
+    },
+    "lights": 0,
+    "cameras": 0,
+    "armatures": 0
+  },
+  {
+    "name": "ModernFerry",
+    "passed": true,
+    "meshRenderers": 9,
+    "materials": [
+      "Dark",
+      "Enamel",
+      "Glass",
+      "HullNavy",
+      "HullTeal",
+      "Rubber",
+      "SafetyOrange",
+      "Steel",
+      "Teak"
+    ],
+    "basisUpLength": 1.0000000000000133,
+    "basisOrthogonality": 0.0,
+    "roundtripBoundsMaxError": 5.6280168969635724e-08,
+    "allMeshesHaveUV": true,
+    "allAnchorsRoundtripMaxError": 4.1246640991587924e-08,
+    "anchorDeckSupport": {
+      "DeckPortStart": {
+        "hitY": 0.18000001450590492,
+        "difference": 1.4505904921691126e-08
+      },
+      "DeckPortEnd": {
+        "hitY": 0.18000000993437243,
+        "difference": 9.934372435793648e-09
+      },
+      "DeckStarboardStart": {
+        "hitY": 0.18000001450590492,
+        "difference": 1.4505904921691126e-08
+      },
+      "DeckStarboardEnd": {
+        "hitY": 0.18000000993437243,
+        "difference": 9.934372435793648e-09
+      },
+      "WorkPort": {
+        "hitY": 0.18000000198772642,
+        "difference": 1.987726427898906e-09
+      },
+      "WorkStarboard": {
+        "hitY": 0.18000000198772642,
+        "difference": 1.987726427898906e-09
+      },
+      "Work": {
+        "hitY": 0.1830392367457112,
+        "difference": 0.0030392367457112157
+      },
+      "Work_Cargo": {
+        "hitY": 0.1800000063987544,
+        "difference": 6.398754415215535e-09
+      },
+      "Work_PassengerDoor": {
+        "hitY": 0.18000001088757617,
+        "difference": 1.0887576173956859e-08
+      },
+      "Work_Helm": {
+        "hitY": 1.0150000383839035,
+        "difference": 3.838390361110555e-08
+      },
+      "HelmCaptain": {
+        "hitY": 0.1800000128328894,
+        "difference": 1.2832889417779825e-08
+      }
+    },
+    "walkingStripsClear": true,
+    "firstPersonForwardViewClear": true,
+    "boundsUnity": {
+      "min": [
+        -1.0559999942779401,
+        -0.18000001023105244,
+        -2.485998371740051
+      ],
+      "max": [
+        1.0559999942779401,
+        1.9299998912677436,
+        2.4896178449195596
+      ]
+    },
+    "lights": 0,
+    "cameras": 0,
+    "armatures": 0
+  }
+]

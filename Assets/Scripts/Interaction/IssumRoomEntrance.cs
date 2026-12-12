@@ -51,6 +51,7 @@ namespace FloatingIslandDefense
 
         private void Awake()
         {
+            if (!enabled) return;
             if (player != null) locomotion = player.GetComponent<IslandSurvival.Player.PlayerController>();
             if (GetComponent<IssumRoomPreview>() == null && door != null && room != null)
                 gameObject.AddComponent<IssumRoomPreview>().entrance = this;

@@ -1,0 +1,8 @@
+Saved production scene; original materials/geometry; actual URP player camera; fixed clear 08:30, dry wetness=.12; simulation frozen during capture.
+Actual capsule height=0.4619341; eye above feet=0.4157405; near camera follows physical ground; wide eye=ground+4m.
+CAPTURE Issum-Original near+wide | Island Life • Coastal Archipelago/Issum • Đảo chính
+CAPTURE Issum-Annex near+wide | Island Life • Quần đảo mở rộng và công trình nghề/Issum · Khu thợ ven biển/Bờ mở rộng • Issum · Khu thợ ven biển
+CAPTURE Forest-Original near+wide | Island Life • Coastal Archipelago/Đảo Rừng
+System.InvalidOperationException: Frozen pose no longer lies on its real original/annex ground: Forest-Annex
+  at IslandGroundReadabilityQA.Tick () [0x001ac] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandGroundReadabilityQA.cs:497 
+Passed=False; RuntimeErrors=0; captures=0; source collider/ground geometry/NavMesh/NPC assignments/door points/quest references checked. No traversal or FPS claim.

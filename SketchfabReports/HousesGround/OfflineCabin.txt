@@ -1,0 +1,244 @@
+CABIN 1596845175 {'go': '1596845174', 'parent': '1875120507', 'pos': '{x: -12.120274, y: 6.288495, z: -12.188291}', 'rot': '{x: -0, y: 0.9919968, z: -0, w: -0.12626337}', 'scale': '{x: 1, y: 1, z: 1}'}
+SCRIPT Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Mặt hiên/Cửa nhà Vọng Triều IssumDoor.cs
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 201976772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d9db4cd7fab5924e89d0a9bfd0ca3b6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingIslandDefense.IssumDoor
+  first: {fileID: 408858525}
+  second: {fileID: 0}
+  firstBlocker: {fileID: 408858526}
+  secondBlocker: {fileID: 0}
+  firstAngle: 102
+  secondAngle: 0
+  outward: {x: 0.2505058, y: 0, z: 0.9681151}
+  threshold: {x: -11.606737, y: 6.288495, z: -10.203654}
+  throughPassage: 1
+  originalBlockers: []
+  targetZone: {fileID: 201976775}
+
+SCRIPT Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ánh đèn vàng ?
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 707558378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+
+SCRIPT Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ánh đèn vàng ?
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878176830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+
+SCRIPT Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Ánh đèn vàng ?
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1613638029}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+
+SCRIPT Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Ánh đèn vàng ?
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1782409778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Viền chiếu {'go': '38545367', 'parent': '1723680363', 'pos': '{x: -0.33359998, y: 0.023, z: 0.09}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.028, y: 0.009, z: 1.8492}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '43286697', 'parent': '1596845175', 'pos': '{x: 1.78, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '48658987', 'parent': '1596845175', 'pos': '{x: -1.31, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '101867229', 'parent': '311018853', 'pos': '{x: 2.17, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột góc {'go': '164626803', 'parent': '311018853', 'pos': '{x: -2.26, y: 0.81, z: -2.07}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.18, y: 1.67, z: 0.19}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Chân cột đá {'go': '194505284', 'parent': '311018853', 'pos': '{x: 0.89, y: 0.095, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.25, y: 0.19, z: 0.24}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '202352558', 'parent': '311018853', 'pos': '{x: -1.18, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '264712150', 'parent': '311018853', 'pos': '{x: 0.4950001, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Bản vai cột {'go': '297160823', 'parent': '311018853', 'pos': '{x: 2.43, y: 1.285, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.29, y: 0.098, z: 0.21}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Chân cột đá {'go': '301014078', 'parent': '311018853', 'pos': '{x: -0.89, y: 0.095, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.25, y: 0.19, z: 0.24}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên {'go': '311018852', 'parent': '1596845175', 'pos': '{x: 0, y: 0, z: 0}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Điểm đọc sổ tay {'go': '383910327', 'parent': '1596845175', 'pos': '{x: -0.69, y: 0.04, z: 0.59}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên/Bậc phiến đá {'go': '446751941', 'parent': '583358458', 'pos': '{x: 0, y: -0.12568556, z: -3.830001}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.27, y: 0.062, z: 0.24700066}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '460844016', 'parent': '311018853', 'pos': '{x: 1.8399999, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '502147069', 'parent': '311018853', 'pos': '{x: -1.515, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '525992268', 'parent': '1596845175', 'pos': '{x: 1.31, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '563868566', 'parent': '311018853', 'pos': '{x: -1.8499999, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên {'go': '583358457', 'parent': '1596845175', 'pos': '{x: 0, y: 0, z: 0}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '598858105', 'parent': '1596845175', 'pos': '{x: 0.84, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '599640705', 'parent': '311018853', 'pos': '{x: -2.52, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Vườn và mép lối Vọng Triều {'go': '604305986', 'parent': '1596845175', 'pos': '{x: 0, y: 0, z: 0}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '609302464', 'parent': '1596845175', 'pos': '{x: -1.78, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột hiên {'go': '620757390', 'parent': '311018853', 'pos': '{x: -0.89, y: 0.765, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.15, y: 1.53, z: 0.16}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Bản vai cột {'go': '671167195', 'parent': '311018853', 'pos': '{x: 0.89, y: 1.285, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.29, y: 0.098, z: 0.21}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Bàn bản đồ {'go': '698781963', 'parent': '1723680363', 'pos': '{x: -1.34, y: 0, z: 0.59}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ánh đèn vàng {'go': '707558378', 'parent': '311018853', 'pos': '{x: 0.91, y: 1.272, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Tường phải {'go': '723706808', 'parent': '311018853', 'pos': '{x: 2.25, y: 0, z: 0.035}', 'rot': '{x: 0, y: -0.7071068, z: 0, w: 0.7071068}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Chiếu dệt {'go': '749637628', 'parent': '1723680363', 'pos': '{x: 0.12, y: 0.013, z: 0.09}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.08, y: 0.015, z: 2.01}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Bản vai cột {'go': '809989895', 'parent': '311018853', 'pos': '{x: -0.89, y: 1.285, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.29, y: 0.098, z: 0.21}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Góc nghỉ {'go': '831531592', 'parent': '1723680363', 'pos': '{x: 1.36, y: 0, z: 1.36}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Đế đá {'go': '838442481', 'parent': '311018853', 'pos': '{x: 0, y: -0.22424765, z: -0.56}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 4.92, y: 0.3584953, z: 5.79}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Tủ gốm và ngăn sổ {'go': '849241693', 'parent': '1723680363', 'pos': '{x: -1.51, y: 0, z: 1.9}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ánh đèn vàng {'go': '878176830', 'parent': '311018853', 'pos': '{x: -0.91, y: 1.272, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Gông đèn {'go': '979275013', 'parent': '311018853', 'pos': '{x: 0.91, y: 1.198, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.134, y: 0.023, z: 0.123}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '996099373', 'parent': '311018853', 'pos': '{x: -2.02, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Tường trái {'go': '1006104075', 'parent': '311018853', 'pos': '{x: -2.25, y: 0, z: 0.035}', 'rot': '{x: 0, y: 0.7071068, z: 0, w: 0.7071068}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1010062999', 'parent': '311018853', 'pos': '{x: 2.2, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Bàn trà cạnh cửa sổ {'go': '1039910112', 'parent': '1723680363', 'pos': '{x: 1.39, y: 0, z: 0.01}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1059364981', 'parent': '311018853', 'pos': '{x: -1.1199999, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên/Dốc dưới bậc {'go': '1063131675', 'parent': '583358458', 'pos': '{x: 0, y: -0.1682474, z: -3.9600015}', 'rot': '{x: -0.12598966, y: -0.0000000074505797, z: -0, w: 0.9920316}', 'scale': '{x: 1.19, y: 0.086, z: 1.1891022}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1070112661', 'parent': '311018853', 'pos': '{x: -1.3, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Gông đèn {'go': '1074820367', 'parent': '1723680363', 'pos': '{x: -0.42, y: 1.3379999, z: 0.6}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.134, y: 0.023, z: 0.123}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1083199133', 'parent': '311018853', 'pos': '{x: -1.8399999, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Mái ngói phiến xanh {'go': '1083679292', 'parent': '311018853', 'pos': '{x: 0, y: 0, z: 0}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên/Bậc phiến đá {'go': '1118394626', 'parent': '583358458', 'pos': '{x: 0, y: -0.19280927, z: -4.090002}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.27, y: 0.062, z: 0.24700066}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Băng ghế nệm {'go': '1131492614', 'parent': '1723680363', 'pos': '{x: 1.44, y: 0, z: -0.75}', 'rot': '{x: 0, y: 0.7071068, z: 0, w: 0.7071068}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột hiên {'go': '1157645869', 'parent': '311018853', 'pos': '{x: -2.43, y: 0.765, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.15, y: 1.53, z: 0.16}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Gông đèn {'go': '1307377023', 'parent': '1723680363', 'pos': '{x: 1.39, y: 1.3379999, z: -0.47}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.134, y: 0.023, z: 0.123}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Chậu đất nung {'go': '1308187482', 'parent': '1596845175', 'pos': '{x: -0.84, y: 0.101, z: -3.1}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.23, y: 0.084, z: 0.23}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột góc {'go': '1311119284', 'parent': '311018853', 'pos': '{x: -2.26, y: 0.81, z: 2.11}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.18, y: 1.67, z: 0.19}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên/Bậc phiến đá {'go': '1319885099', 'parent': '583358458', 'pos': '{x: 0, y: -0.25993297, z: -4.3500023}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.27, y: 0.062, z: 0.24700066}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Mặt hiên {'go': '1322239816', 'parent': '311018853', 'pos': '{x: 0, y: 0, z: -2.05}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Sàn nhà và hiên {'go': '1325449412', 'parent': '311018853', 'pos': '{x: 0, y: -0.063, z: -0.52}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 5.2, y: 0.126, z: 5.88}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1328037709', 'parent': '311018853', 'pos': '{x: 2.02, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Chân cột đá {'go': '1350633793', 'parent': '311018853', 'pos': '{x: 2.43, y: 0.095, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.25, y: 0.19, z: 0.24}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1388480786', 'parent': '311018853', 'pos': '{x: 1.1199999, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1392391591', 'parent': '311018853', 'pos': '{x: -2.185, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột hiên {'go': '1392783734', 'parent': '311018853', 'pos': '{x: 0.89, y: 0.765, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.15, y: 1.53, z: 0.16}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Viền chiếu {'go': '1395230553', 'parent': '1723680363', 'pos': '{x: 0.5736, y: 0.023, z: 0.09}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.028, y: 0.009, z: 1.8492}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1399221748', 'parent': '311018853', 'pos': '{x: 1.8350002, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Tay vịn hiên {'go': '1401948222', 'parent': '311018853', 'pos': '{x: -1.66, y: 0.39, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.34, y: 0.075, z: 0.09}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1421141078', 'parent': '311018853', 'pos': '{x: -0.8449999, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Tay vịn hiên {'go': '1429128342', 'parent': '311018853', 'pos': '{x: 1.66, y: 0.39, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.34, y: 0.075, z: 0.09}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Bản vai cột {'go': '1467816921', 'parent': '311018853', 'pos': '{x: -2.43, y: 1.285, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.29, y: 0.098, z: 0.21}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1521314485', 'parent': '311018853', 'pos': '{x: -1.66, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Chân cột đá {'go': '1544135038', 'parent': '311018853', 'pos': '{x: -2.43, y: 0.095, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.25, y: 0.19, z: 0.24}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột góc {'go': '1605721965', 'parent': '311018853', 'pos': '{x: 2.26, y: 0.81, z: -2.07}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.18, y: 1.67, z: 0.19}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Ánh đèn vàng {'go': '1613638029', 'parent': '1723680363', 'pos': '{x: 1.39, y: 1.412, z: -0.47}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột góc {'go': '1621697394', 'parent': '311018853', 'pos': '{x: 2.26, y: 0.81, z: 2.11}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.18, y: 1.67, z: 0.19}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1650011650', 'parent': '311018853', 'pos': '{x: -2.2, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Xà trần {'go': '1652520055', 'parent': '311018853', 'pos': '{x: 0, y: 1.6, z: -1.82}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 4.46, y: 0.084, z: 0.113}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Mái đèn {'go': '1655482749', 'parent': '1723680363', 'pos': '{x: -0.42, y: 1.487, z: 0.6}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.148, y: 0.034, z: 0.148}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1656479304', 'parent': '311018853', 'pos': '{x: -0.50999993, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1663239511', 'parent': '311018853', 'pos': '{x: 1.5000001, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Xà trần {'go': '1676238429', 'parent': '311018853', 'pos': '{x: 0, y: 1.6, z: -0.63}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 4.46, y: 0.084, z: 0.113}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Mái đèn {'go': '1704759670', 'parent': '311018853', 'pos': '{x: -0.91, y: 1.347, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.148, y: 0.034, z: 0.148}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1720466656', 'parent': '311018853', 'pos': '{x: 1.66, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật {'go': '1723680362', 'parent': '1596845175', 'pos': '{x: 0, y: 0, z: 0}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Ánh đèn vàng {'go': '1782409778', 'parent': '1723680363', 'pos': '{x: -0.42, y: 1.412, z: 0.6}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Tường sau {'go': '1791588572', 'parent': '311018853', 'pos': '{x: 0, y: 0, z: 2.12}', 'rot': '{x: 0, y: 1, z: 0, w: -0.00000004371139}', 'scale': '{x: 1, y: 1, z: 1}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Thân đèn giấy {'go': '1809821823', 'parent': '1723680363', 'pos': '{x: -0.42, y: 1.412, z: 0.6}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.111, y: 0.124, z: 0.103}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1834923902', 'parent': '311018853', 'pos': '{x: 2.505, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Xà trần {'go': '1855029729', 'parent': '311018853', 'pos': '{x: 0, y: 1.6, z: 1.82}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 4.46, y: 0.084, z: 0.113}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1865344522', 'parent': '311018853', 'pos': '{x: 0.8300001, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Xà trần {'go': '1866929384', 'parent': '311018853', 'pos': '{x: 0, y: 1.6, z: 0.58}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 4.46, y: 0.084, z: 0.113}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Thân đèn giấy {'go': '1896854952', 'parent': '311018853', 'pos': '{x: -0.91, y: 1.272, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.111, y: 0.124, z: 0.103}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '1958054596', 'parent': '311018853', 'pos': '{x: 0.16000009, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Thân đèn giấy {'go': '1965020823', 'parent': '311018853', 'pos': '{x: 0.91, y: 1.272, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.111, y: 0.124, z: 0.103}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '1993266256', 'parent': '311018853', 'pos': '{x: 1.3, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '2014465608', 'parent': '311018853', 'pos': '{x: 1.48, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Lối đá lên hiên/Bậc phiến đá {'go': '2033260203', 'parent': '583358458', 'pos': '{x: 0, y: -0.058561854, z: -3.5700004}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 1.27, y: 0.062, z: 0.24700066}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Nan hiên {'go': '2038700903', 'parent': '311018853', 'pos': '{x: -1.48, y: 0.198, z: -3.24}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.048, y: 0.355, z: 0.058}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Gông đèn {'go': '2049928980', 'parent': '311018853', 'pos': '{x: -0.91, y: 1.198, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.134, y: 0.023, z: 0.123}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '2059233699', 'parent': '311018853', 'pos': '{x: -0.17499992, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Mái đèn {'go': '2068731543', 'parent': '1723680363', 'pos': '{x: 1.39, y: 1.487, z: -0.47}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.148, y: 0.034, z: 0.148}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Ván hiên {'go': '2069801738', 'parent': '311018853', 'pos': '{x: 1.1650001, y: 0.004, z: -2.72}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.328, y: 0.017, z: 1.4}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Cột hiên {'go': '2072188013', 'parent': '311018853', 'pos': '{x: 2.43, y: 0.765, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.15, y: 1.53, z: 0.16}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Nội thất thật/Thân đèn giấy {'go': '2087379403', 'parent': '1723680363', 'pos': '{x: 1.39, y: 1.412, z: -0.47}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.111, y: 0.124, z: 0.103}'}
+Issum • Vọng Triều và Kho Sao/Nhà Gỗ Vọng Triều/Kiến trúc và hiên/Mái đèn {'go': '2104311122', 'parent': '311018853', 'pos': '{x: 0.91, y: 1.347, z: -3.19}', 'rot': '{x: 0, y: 0, z: 0, w: 1}', 'scale': '{x: 0.148, y: 0.034, z: 0.148}'}

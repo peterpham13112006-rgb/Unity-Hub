@@ -1,0 +1,32 @@
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\PrepareSlum.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  old=m.name;node=next((n for n in m.node_tree.nodes if n.type=='TEX_IMAGE' and n.image),None) if m.use_nodes else None;tex=''
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_water.png' cannot be made relative for Image 'DiffuseColor_Texture'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_water.png' cannot be made relative for Image 'DiffuseColor_Texture.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_walls_EXT_01.png' cannot be made relative for Image 'DiffuseColor_Texture_1'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_walls_EXT_01.png' cannot be made relative for Image 'DiffuseColor_Texture_1.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_mug.png' cannot be made relative for Image 'DiffuseColor_Texture_2'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_mug.png' cannot be made relative for Image 'DiffuseColor_Texture_2.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_walls_EXT_02.png' cannot be made relative for Image 'DiffuseColor_Texture_3'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_walls_EXT_02.png' cannot be made relative for Image 'DiffuseColor_Texture_3.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_walls_EXT_02.png' cannot be made relative for Image 'DiffuseColor_Texture_3.002'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_panel.png' cannot be made relative for Image 'DiffuseColor_Texture_4'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_floor_EXT_panel.png' cannot be made relative for Image 'DiffuseColor_Texture_4.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\items_01_d.png' cannot be made relative for Image 'DiffuseColor_Texture_5'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\items_01_d.png' cannot be made relative for Image 'DiffuseColor_Texture_5.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_water.png' cannot be made relative for Image 'DiffuseColor_Texture_6'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_water.png' cannot be made relative for Image 'DiffuseColor_Texture_6.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_plachta.png' cannot be made relative for Image 'DiffuseColor_Texture_7'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_plachta.png' cannot be made relative for Image 'DiffuseColor_Texture_7.001'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_strapce.png' cannot be made relative for Image 'DiffuseColor_Texture_8'
+00:02.891  reports          | WARNING Path 'E:\Unity Projects\DEAD Trigger 2\Assets\DEAD Trigger 2\Texture2D\CHS_strapce.png' cannot be made relative for Image 'DiffuseColor_Texture_8.001'
+00:02.907  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_19560_fd51dca07d983ac323714e769b6e528a.png.png"
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7700
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\Assets\\IslandLifeFinal\\SMGSlum\\Models\\SlumVillage.fbx'
+export finished in 0.2069 sec.
+Info: Saved as "SlumProduction.blend"
+SLUM_READY 406 9
+
+Blender quit

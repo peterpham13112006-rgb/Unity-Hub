@@ -1,0 +1,32 @@
+ISLAND LIFE — CẢNH QUAN QUẦN ĐẢO TỰ NHIÊN
+Ngày cập nhật: 02/12/2026. Scene sử dụng: Assets/Scenes/IslandLifeFinal.unity.
+
+Phạm vi: đảo chính, đảo Rừng (NW), đảo Mỏ (NE), đảo Đồng Cỏ (SW), đảo Bí Ẩn (SE). Phân vùng SE cũng bao gồm phần bờ Đông mở rộng hiện có.
+- Nền đất: tái sử dụng bộ texture PBR đã có, trộn tần suất nhỏ/lớn để giảm cảm giác lặp; giữ nguyên hình học và collider nền gốc.
+- Đảo phụ: thêm lối mòn nhỏ bám độ cao thật từ hướng bến vào khu khám phá. Ưu tiên tuyến NavMesh đã có; chỉ dựng đoạn đủ thoải, không bắc qua vách, khe hoặc mặt biển.
+- Sỏi: các cụm nhỏ chìm nhẹ vào đất ở đường và mép đường, có kích thước/hướng khác nhau; không thêm collider.
+- Cỏ: cụm cao thấp, màu/hướng và mật độ biến đổi theo mảng; tránh phần giữa đường và ngưỡng cửa; dùng lại hai mesh cỏ hiện có.
+- Vũng nước: bờ không đều, mặt nước nằm ngang; chỉ đặt ở nền đủ phẳng với chênh cao tối đa 0,024 đơn vị. Dùng cơ chế mưa/khô và tiếng/nước bước chân có sẵn.
+- Nhà cửa: giữ kiến trúc/vị trí; bổ sung vệt nước theo trọng lực và lớp ẩm nhẹ vào shader dấu thời gian dùng chung trên quần đảo.
+
+Hiệu năng: mesh chi tiết gộp theo ô 8 đơn vị, hai cấp LOD (xa chỉ giữ một phần cụm) và culling xa. Không thêm camera, đèn hay mô hình AI trả phí. Chưa có số đo FPS trước/sau.
+
+CÁCH THỬ
+Mở IslandLifeFinal, bấm Play > vào game. G đổi ba góc nhìn. Đi qua đường làng rồi đi thuyền sang các đảo phụ; quan sát sỏi/cỏ ở mép lối đi. Khi mưa, nền sẫm và nước đọng rõ hơn, có gợn mặt nước. Tương tác NPC, cửa và công cụ vẫn theo phím cũ.
+Root mới: Island Life • Cảnh quan quần đảo tự nhiên. Asset: Assets/IslandLifeFinal/NaturalLandscape.
+Nguồn và giấy phép: SOURCES_AND_LICENSES.txt trong thư mục asset mới. Không tải thêm asset hoặc dùng dịch vụ trả phí.
+
+HOÀN TÁC
+Dừng Play Mode. Thư mục checkpoint ghi trong BackupPath.txt chứa scene và shader cũ cùng các tệp liên quan. Phục hồi scene và Assets/IslandLifeFinal/AgedWorld/WeatheredSurface.shader từ checkpoint để trở về trước lượt này; chỉ tắt root mới chưa hoàn tác các gán material nền. Không xóa asset đang được scene tham chiếu.
+IslandNaturalLandscapeRecord giữ material gốc, các vũng nước ban đầu và số liệu đối chiếu NPC/cửa để hỗ trợ hoàn tác có mục tiêu.
+
+KIỂM TRA
+Build.txt ghi số lượng thực tế theo vùng. Play.txt ghi kết quả kiểm tra điểm tiếp đất, shader, NPC/cửa, ba góc nhìn và ảnh khô/ướt. Regression.txt là kết quả tuyến nhiệm vụ cũ.
+Ảnh before-overview là ảnh tổng quan lưu từ trước lượt này; ảnh dry/wet dùng các góc gần để kiểm tra chi tiết, không phải cặp ảnh cùng góc máy.
+QA dùng profile lưu riêng, gọi tương tác và đặt camera tại điểm kiểm tra; không thay thế việc tự đi bộ toàn bộ bản đồ.
+
+Kết quả đối chiếu nhiệm vụ lúc 20:14 ngày 02/12/2026: đạt 9/9, runtime và cảnh báo điều hướng bằng 0; kiểm tra 119 coastal agents. Tham chiếu Regression.txt.
+Lối mòn đã được nối bằng chung tiết diện giữa các đoạn để loại bỏ khe ngang; chiều cao và collider gốc giữ nguyên.
+Lượt QA đầu so sánh cứng điểm làm việc ở Editor với Play nên báo khác biệt. Kiểm tra mã hiện có xác nhận IslandResidentWork.BindShop tự tạo điểm bán hàng khi chạy. QA cuối đối chiếu nguyên bản ở Editor, giữ nghề/nhà và chỉ chấp nhận thay đổi điểm làm việc từ đúng cơ chế BindShop đó. Không sửa mã sinh hoạt hoặc nhiệm vụ của NPC.
+
+Bổ sung cuối: đường mòn đảo phụ dùng chung tiết diện liên tục và uốn theo chân cây hiện hữu (đo từ mesh thân/vỏ cây), không di chuyển cây hoặc công trình.

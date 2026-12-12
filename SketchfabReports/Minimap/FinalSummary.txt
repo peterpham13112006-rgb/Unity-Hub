@@ -1,0 +1,8 @@
+Minimap complete
+- Circular glass frame and compact location/footer; north-up player-centered view.
+- 2048px atlas captured from existing scene geometry with temporary cartographic materials. Original lights/materials/visibility restored before saving.
+- Local landmark de-cluttering; player heading, priority quest/waypoint and distance.
+- Tab / Alt+click still open the existing world map. All 6 docks available in quick destinations.
+- Automated play checks: local projections; supported shader; world-map open/close time/cursor; filters; zoom; coordinate round trip; waypoint create/clear; 100 original residents/126 doors; one runtime camera; user save preserved. RuntimeErrors=0, Passed=True.
+- Saved scene delta: only IssumMinimap texture reference and visibleWorldWidth. No scene objects added/removed, no building/NPC/NavMesh changes.
+- Backup path: see BackupPath.txt.

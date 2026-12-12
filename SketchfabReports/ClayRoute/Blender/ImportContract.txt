@@ -1,0 +1,27 @@
+Original Blender 5.3 route assets, generated 2026-12-11.
+
+Production FBX files:
+Assets/IslandLifeFinal/ClayRoute/Models/ErodedBridge.fbx
+Assets/IslandLifeFinal/ClayRoute/Models/FlatStone-0.fbx
+Assets/IslandLifeFinal/ClayRoute/Models/FlatStone-1.fbx
+Assets/IslandLifeFinal/ClayRoute/Models/FlatStone-2.fbx
+Assets/IslandLifeFinal/ClayRoute/Models/AbandonedWatchHut.fbx
+
+Every FBX has exact U_Origin/U_Up/U_Bow empty objects.
+U_Origin is model zero; U_Up is one metre above; U_Bow is one metre along intended Unity +Z.
+Blender authoring basis: X width, Y bow, Z up. FBX axis-forward=-Z, axis-up=Y.
+Do not assume root Euler angles: derive scale/orientation from imported marker world vectors.
+The bridge follows bow; hut open front faces opposite bow (Unity -Z).
+Hut NoteAnchor is at canonical Unity (-.245, .357, +.275), on the actual visible paper over the note table.
+Hut opening is .595m clear wide by .735m clear high; floor top is zero, roof peak approximately1.003m.
+Bridge deck top zero (nail heads peak+.001m), stilts down-.601m. Deck approximately.610wide by1.201long.
+Stone tread tops exactlyzero, undersides-.115 to-.120m, footprints approximately.45-.48wide by.50-.53long.
+
+Semantic materials: WoodWeathered, WoodCut, StoneDry, StoneWet, Moss, Iron, Roof, Paper.
+Map these names to existing project PBR materials. Paper is intentionally visible and can use existing linen/lantern-paper material.
+UVs are included. Materials contain simple Blender preview colors/relief; no new texture downloads.
+FBX files contain only solid visible meshes and empties. No lights, cameras, collider proxies, humanoids or animations.
+Preview-only camera/lights remain in the .blend source's separate PREVIEW_ONLY__NOT_EXPORTED collection.
+
+FBXValidation.json records a fresh FBX roundtrip: all five files passed exact marker names,1m orthogonal basis, closed manifold meshes, no light/camera leakage, and stone top/underside checks.
+No Unity scene, navigation, ocean, terrain, shaders, scripts, Play state or Refresh was changed by this asset generation.

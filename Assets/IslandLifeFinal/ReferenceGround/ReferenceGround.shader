@@ -1,4 +1,4 @@
-Shader "IslandLife/Reference Ground PBR"
+﻿Shader "IslandLife/Reference Ground PBR"
 {
  Properties
  {
@@ -15,7 +15,7 @@ Shader "IslandLife/Reference Ground PBR"
   {
    Name "Mặt đất có bóng" Tags {"LightMode"="UniversalForwardOnly"}
    Blend SrcAlpha OneMinusSrcAlpha
-   ZWrite Off Cull Back
+   ZWrite Off Cull Off
    HLSLPROGRAM
    #pragma vertex Vert
    #pragma fragment Frag

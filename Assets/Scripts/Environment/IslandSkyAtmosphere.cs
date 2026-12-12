@@ -76,8 +76,35 @@ namespace IslandLife
             RenderSettings.ambientEquatorColor = Color.Lerp(new Color(.035f,.045f,.08f),new Color(.45f,.53f,.60f),day);
             RenderSettings.ambientGroundColor = Color.Lerp(new Color(.025f,.032f,.05f),new Color(.30f,.35f,.27f),day);
             RenderSettings.fogColor = Color.Lerp(nightHorizon,horizon,day);
+            if (day < 1f) ApplyNightVisibility(sky, hour, altitude, day, cloud);
             if(clouds!=null){var tint=Color.Lerp(new Color(.045f,.07f,.12f),Color.white,day);for(int i=0;i<clouds.Length;i++){var r=clouds[i];if(r==null)continue;r.GetPropertyBlock(cloudBlock);var material=r.sharedMaterial;if(material==null)continue;if(material.HasProperty("_BaseColor"))cloudBlock.SetColor("_BaseColor",cloudBase[i]*tint);if(material.HasProperty("_Color"))cloudBlock.SetColor("_Color",cloudLegacy[i]*tint);if(material.HasProperty("_BaseColorFactor"))cloudBlock.SetColor("_BaseColorFactor",cloudFactor[i]*tint);r.SetPropertyBlock(cloudBlock);}}
             appliedFrames++;
+        }
+
+        private void ApplyNightVisibility(Material sky, float hour, float altitude, float daylight, float cloud)
+        {
+            // LateUpdate owns the final night profile. Preserve the existing full-day equations above.
+            float night = 1f - daylight;
+            RenderSettings.ambientSkyColor += new Color(.095f,.115f,.14f,0f) * night * (1f-cloud*.17f);
+            RenderSettings.ambientEquatorColor += new Color(.065f,.08f,.10f,0f) * night;
+            RenderSettings.ambientGroundColor += new Color(.05f,.058f,.07f,0f) * night;
+
+            if (atmosphere.sun != null)
+            {
+                // Reuse the existing directional light as a soft moon, above the long horizon shadows.
+                float dayAngle = Mathf.Max(8f, altitude * (atmosphere.shoreWaves != null ? 53f : 63f));
+                float azimuth = 148f + Mathf.Repeat(hour,24f) * 4f;
+                var dayRotation = Quaternion.Euler(dayAngle,azimuth,0f);
+                // The visible sunset keeps its original path even while moonlight lifts the street surfaces.
+                sky.SetVector("_SunDirection", -(dayRotation * Vector3.forward));
+                atmosphere.sun.transform.rotation = Quaternion.Euler(Mathf.Lerp(38f,dayAngle,daylight),azimuth,0f);
+                atmosphere.sun.color += new Color(.19f,.15f,.03f,0f) * night;
+                atmosphere.sun.intensity += .18f * night * (1f-cloud*.46f);
+            }
+
+            // Keep the indoor fog switch and daytime density under CoastalAtmosphere's control.
+            float dayFog = (atmosphere.warmCoastalLighting ? .0056f : .007f) + cloud*.004f;
+            RenderSettings.fogDensity = Mathf.Lerp(.0055f+cloud*.0025f,dayFog,daylight);
         }
     }
 }

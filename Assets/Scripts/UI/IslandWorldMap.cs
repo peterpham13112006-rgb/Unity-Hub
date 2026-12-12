@@ -8,7 +8,7 @@ namespace IslandLife.UI
 {
     // Dùng chính texture và tọa độ minimap; không thêm camera hoặc dịch vụ bản đồ.
     [DefaultExecutionOrder(-600), DisallowMultipleComponent]
-    public sealed class IslandWorldMap : MonoBehaviour
+    public sealed partial class IslandWorldMap : MonoBehaviour
     {
         public enum MapLayer { Places, Residents, Docks, Quest }
         public IssumMinimap source;
@@ -44,6 +44,7 @@ namespace IslandLife.UI
         private readonly bool[] layers = { true, false, true, true };
         private IssumResident[] residents;
         private MeshCollider[] floors;
+        private readonly HashSet<MeshCollider> registeredGround = new HashSet<MeshCollider>();
         private Transform cabin;
         private bool open, altPointer, panning;
         private float oldScale, zoom = 1, nextRefresh;
@@ -74,7 +75,7 @@ namespace IslandLife.UI
             Resolve();
             bool gameAllows = CanOpen != null ? CanOpen() : Time.timeScale > 0 && (Cursor.lockState == CursorLockMode.Locked || altPointer);
             return source != null && source.island != null && source.player != null && source.mapWidth > 0 &&
-                !IslandPlayModes.MenuOpen && gameAllows;
+                  !CoastalFieldNotes.BlocksGameplayInput && !IslandPlayModes.MenuOpen && gameAllows;
         }
         public bool Open()
         {
@@ -93,6 +94,11 @@ namespace IslandLife.UI
             Cursor.visible = true;
             residents = FindObjectsByType<IssumResident>();
             floors = FindObjectsByType<MeshCollider>();
+            registeredGround.Clear();
+            var expansion = FindAnyObjectByType<IslandArchipelagoExpansion>();
+            if (expansion != null && expansion.districts != null)
+                foreach (var district in expansion.districts)
+                    if (district != null && district.terrain != null) registeredGround.Add(district.terrain);
             cabin = GameObject.Find("Nhà Gỗ Vọng Triều")?.transform;
             RefreshMarkers();
             return true;
@@ -123,7 +129,8 @@ namespace IslandLife.UI
         }
         private void Update()
         {
-            if (Active != this) return;
+            if (Active != this || CoastalFieldNotes.BlocksGameplayInput || IslandLife.IslandResidentSocial.BlocksGameplayInput) return;
+            UpdateRoute();
             if (open)
             {
                 // Đóng bản đồ trước khi xử lý bộ luật, không để hai menu giữ trạng thái pause cùng lúc.
@@ -185,8 +192,8 @@ namespace IslandLife.UI
             // Đánh dấu được cả biển; nếu là đất, lấy đúng cao độ collider nền, không lấy mái nhà.
             if (floors != null)
                 foreach (var floor in floors)
-                    if (floor != null && floor.sharedMesh != null &&
-                        (floor.sharedMesh.name.StartsWith("Coastline ", StringComparison.Ordinal) || floor.sharedMesh.name.StartsWith("Coast_", StringComparison.Ordinal) ||
+                    if (floor != null && floor.enabled && floor.sharedMesh != null &&
+                        (registeredGround.Contains(floor) || floor.sharedMesh.name == "BenDongCoast" || floor.sharedMesh.name.StartsWith("Coastline ", StringComparison.Ordinal) || floor.sharedMesh.name.StartsWith("Coast_", StringComparison.Ordinal) ||
                          floor.sharedMesh.name.StartsWith("mff_island_", StringComparison.Ordinal) || floor.name == "Issum • Đảo chính" || floor.name == "Đảo Rừng" ||
                          floor.name == "Đảo Mỏ" || floor.name == "Đảo Đồng Cỏ" || floor.name == "Đảo Bí Ẩn") &&
                         floor.Raycast(new Ray(new Vector3(world.x, 70, world.z), Vector3.down), out var hit, 90) && hit.point.y > world.y)
@@ -198,9 +205,10 @@ namespace IslandLife.UI
             if (float.IsNaN(world.x) || float.IsInfinity(world.x) || float.IsNaN(world.y) || float.IsInfinity(world.y) || float.IsNaN(world.z) || float.IsInfinity(world.z)) return;
             Waypoint = world;
             HasWaypoint = true;
+            routeDirty = true;
             SelectedName = string.IsNullOrEmpty(label) ? "Điểm đến đã đánh dấu" : label;
         }
-        public void ClearWaypoint() { HasWaypoint = false; SelectedName = "Chưa chọn điểm đến"; }
+        public void ClearWaypoint() { HasWaypoint = false; routeLegs.Clear(); routeDirty=true; SelectedName = "Chưa chọn điểm đến"; }
 
         public void RefreshMarkers()
         {
@@ -231,6 +239,33 @@ namespace IslandLife.UI
                 }
             if (day != null && day.Objective != null)
                 markers.Add(new Marker { world = day.Objective.position, label = "Nhiệm vụ hiện tại", layer = MapLayer.Quest, icon = 4 });
+            var journey = day != null ? day.GetComponent<IslandLife.IslandRegionalJourney>() : null;
+            if(journey!=null)for(int i=0;i<journey.regions.Length;i++) {
+                var region=journey.regions[i];
+                markers.Add(new Marker { world=region.camp.position, label=region.name+" · "+region.mission, layer=MapLayer.Quest, icon=4 });
+                var target=journey.ObjectiveFor(i);
+                if(target!=null&&target!=region.camp)markers.Add(new Marker { world=target.position, label=region.name+" · "+target.name, layer=MapLayer.Quest, icon=4 });
+            }
+            var contracts=day!=null?day.GetComponent<IslandLife.IslandExpeditionContracts>():null;
+            if(contracts!=null){
+                foreach(var region in contracts.regions)markers.Add(new Marker {world=region.basePoint.position,label=region.name+" · Hợp đồng mới",layer=MapLayer.Quest,icon=4});
+                if(contracts.Objective!=null)markers.Add(new Marker {world=contracts.Objective.position,label=contracts.Active!=null?contracts.Active.title:"Căn cứ công trình",layer=MapLayer.Quest,icon=4});
+            }
+            var settlement = FindAnyObjectByType<IslandSettlementRevision>();
+            if (settlement != null) foreach (var district in settlement.districts)
+            {
+                if (district.landmark != null)
+                {
+                    var entry = district.landmark.Find("ServicePoint");
+                    markers.Add(new Marker { world = entry != null ? entry.position : district.landmark.position,
+                        label = district.landmark.name, layer = MapLayer.Places, icon = 3 });
+                }
+                if (zoom > 1.8f) foreach (var home in district.homes)
+                {
+                    var entry = home.Find("DoorOutside");
+                    if (entry != null) markers.Add(new Marker { world = entry.position, label = home.name, layer = MapLayer.Places, icon = 1 });
+                }
+            }
             nextRefresh = Time.unscaledTime + .35f;
         }
 
@@ -272,18 +307,8 @@ namespace IslandLife.UI
             if (!open)
             {
                 if (!Allowed()) { GUI.depth = depth; return; }
-                var mini = IssumMinimap.Layout(Screen.width, Screen.height);
-                // IssumMinimap sở hữu vùng bấm; không thêm hotspot thứ hai gây Toggle hai lần.
-                GUI.Label(new Rect(mini.x - 20, mini.yMax + 3 * scale, mini.width + 40, 22 * scale), "Tab · Bản đồ    Alt · Chuột", centered);
-                if (HasWaypoint)
-                {
-                    var uv = source.PositionFor(Waypoint);
-                    var offset = uv - Vector2.one * .5f;
-                    if (offset.magnitude > .43f) offset = offset.normalized * .43f;
-                    var pin = mini.center + offset * mini.width;
-                    Fill(new Rect(pin.x - 4 * scale, pin.y - 4 * scale, 8 * scale, 8 * scale), new Color(1, .77f, .30f), 4 * scale);
-                    GUI.Label(new Rect(mini.x - 25, mini.yMax + 24 * scale, mini.width + 50, 22 * scale), DistanceLabel(), centered);
-                }
+                OnGUIRoute();
+                // The compact map owns its markers and footer, avoiding duplicate labels.
                 GUI.depth = depth;
                 return;
             }
@@ -293,6 +318,8 @@ namespace IslandLife.UI
             Chrome.Panel(panel, 15 * scale, new Color(.07f, .13f, .17f, .66f));
             GUI.Label(new Rect(panel.x + 24 * scale, panel.y + 15 * scale, panel.width - 110 * scale, 35 * scale), "BẢN ĐỒ ISLAND LIFE", title);
             if (Button(new Rect(panel.xMax - 61 * scale, panel.y + 14 * scale, 39 * scale, 34 * scale), "×", false, scale)) { Close(); GUI.depth = depth; return; }
+            if(panel.width>620&&day!=null&&day.Objective!=null&&Button(new Rect(panel.xMax-221*scale,panel.y+14*scale,150*scale,34*scale),"Đến nhiệm vụ",false,scale))
+                FocusDestination(day.Objective.position,"Nhiệm vụ hiện tại");
             float rail = Mathf.Min(245 * scale, panel.width * .30f);
             float top = panel.y + 66 * scale, available = panel.height - 124 * scale;
             float side = Mathf.Max(50, Mathf.Min(panel.width - rail - 65 * scale, available));
@@ -346,7 +373,7 @@ namespace IslandLife.UI
             GUI.enabled = enabled;
             y += 43 * scale;
             if (day != null && day.notes != null && day.notes.landingPoints != null)
-                for (int i = 0; i < Mathf.Min(5, day.notes.landingPoints.Length); i++)
+                for (int i = 0; i < day.notes.landingPoints.Length; i++)
                 {
                     var dock = day.notes.landingPoints[i];
                     string label = day.notes.destinations != null && i < day.notes.destinations.Length && !string.IsNullOrEmpty(day.notes.destinations[i])
@@ -373,8 +400,7 @@ namespace IslandLife.UI
 
         private string DistanceLabel()
         {
-            float distance = Vector2.Distance(new Vector2(PlayerOnMap.x, PlayerOnMap.z), new Vector2(Waypoint.x, Waypoint.z));
-            return "Khoảng cách thẳng: " + distance.ToString("F0") + " m";
+            return RouteSummary;
         }
         private void DrawMap(float scale)
         {
@@ -392,9 +418,7 @@ namespace IslandLife.UI
             }
             if (HasWaypoint)
             {
-                var a = ScreenForWorld(PlayerOnMap) - mapRect.position;
-                var b = ScreenForWorld(Waypoint) - mapRect.position;
-                DrawLine(a, b, new Color(.96f, .77f, .38f, .65f), 2 * scale);
+                DrawRouteMap(scale);
             }
             VisibleMarkerCount = 0;
             foreach (var marker in markers)
@@ -426,7 +450,7 @@ namespace IslandLife.UI
             var player = ScreenForWorld(PlayerOnMap) - mapRect.position;
             float playerSize = 19 * scale;
             var matrix = GUI.matrix;
-            GUIUtility.RotateAroundPivot(source.player.eulerAngles.y, player);
+            GUIUtility.RotateAroundPivot(NavigationHeading, player);
             if (source.icons != null && source.icons.Length > 0 && source.icons[0] != null)
                 GUI.DrawTexture(new Rect(player.x - playerSize * .5f, player.y - playerSize * .5f, playerSize, playerSize), source.icons[0]);
             else Fill(new Rect(player.x - 5 * scale, player.y - 5 * scale, 10 * scale, 10 * scale), Color.cyan, 5 * scale);
@@ -480,3 +504,7 @@ namespace IslandLife.UI
         }
     }
 }
+
+
+
+

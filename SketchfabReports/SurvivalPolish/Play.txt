@@ -1,0 +1,29 @@
+PASS trail region=0 corners=2 markers=13 boat=False length=9.78
+PASS trail region=1 corners=5 markers=24 boat=False length=66.14
+PASS trail region=2 corners=6 markers=24 boat=False length=38.93
+PASS trail region=3 corners=6 markers=24 boat=False length=55.27
+PASS trail region=4 corners=10 markers=24 boat=False length=52.25
+PASS trail region=5 corners=9 markers=24 boat=False length=69.53
+PASS actual dialogue acceptance and restored objective for Farm
+PASS actual dialogue acceptance and restored objective for Delivery
+PASS actual dialogue acceptance and restored objective for Fishing
+PASS restored two-catch fishing state routes to giver; no synthetic catch/reward claimed
+PASS trail region=1 corners=1 markers=0 boat=True length=0.00
+PASS trail hidden: island picker
+PASS trail hidden: world map
+PASS trail hidden: pause
+PASS trail hidden: social UI
+PASS trail hidden: native home
+PASS accept/work/reload/cancel, manual-pin preservation, boat first leg and unreachable-water rejection
+PASS night island=0 agents=12 actual movement=26.08m velocity+animated Speed observed
+PASS night island=1 agents=12 actual movement=25.75m velocity+animated Speed observed
+PASS night island=2 agents=12 actual movement=25.90m velocity+animated Speed observed
+PASS night island=3 agents=12 actual movement=24.21m velocity+animated Speed observed
+PASS night island=4 agents=12 actual movement=26.20m velocity+animated Speed observed
+PASS night island=5 agents=12 actual movement=25.66m velocity+animated Speed observed
+PASS actual attack reduced health 100 -> 93 bites=1
+PASS real lethal bite uses production callback, morning respawn, restored health, pack cleared. Health=1 was loaded through watch.Restore solely to bound test time.
+PASS trail hidden: closed native shelter
+PASS native closed home shelter: two seconds without health loss or bite; actual door collider intercepts strike ray
+PASS dawn/daylight and Peaceful remove the actual NavMesh pack
+Passed=True; RuntimeErrors=0; stage=17; APIs exercise real scene/NavMesh/rigs, no hardware input synthesized; player/clock/scene revert on ExitPlayMode.

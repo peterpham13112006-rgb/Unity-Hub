@@ -13,3 +13,18 @@
 *.sln
 *.suo
 *.user
+
+# Local diagnostics and generated QA scratch data; keep source and final evidence.
+/SketchfabReports/**/Backups/
+/SketchfabReports/**/Compile/**
+!/SketchfabReports/**/Compile/*.py
+/SketchfabReports/**/*.dll
+/SketchfabReports/**/*.pdb
+/SketchfabReports/**/*.rsp
+/SketchfabReports/**/*.request
+/SketchfabReports/**/*.pending
+/SketchfabReports/**/*.bak
+/SketchfabReports/**/*.backup
+/SketchfabReports/**/*.blend1
+/SketchfabReports/**/MeshGeometry.json
+/SketchfabReports/**/*Colliders.txt

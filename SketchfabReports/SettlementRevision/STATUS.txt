@@ -1,0 +1,46 @@
+ISLAND LIFE — BỐ TRÍ LẠI KHU DÂN CƯ SÁU ĐẢO
+Hoàn tất: 07/12/2026. Đã lưu trực tiếp Assets/Scenes/IslandLifeFinal.unity.
+
+NHÀ Ở VÀ BỐ CỤC
+Đã bổ sung 300 nhà ở thật, đúng50nhà mới/đảo, không tính kho, lò rèn, cổng hay nhà xưởng vào số nhà. Mỗi đảo kết hợp8mẫu nhà; toàn bộ kit có24mẫu kiến trúc và6công trình trung tâm riêng. Nhà mới có cửa bản lề dùngF, cửa sổ có lỗ thật, nội thất, móng/ramp bám đất. Năm kiểu nhà cao có cầu thang lên gác hoạt động. Tái sử dụng vật liệu PBR của dự án và cache prefab/mesh/LOD.
+Sáu vùng đất mở rộng được làm lớn để chứa khu dân cư. Đã bỏ bố trí12công trình thành vòng tròn, chuyển71xưởng/công trình nghề sang ngõ và các cụm lệch hướng. Nhà mới nằm so le, khoảng cách và hướng xoay khác nhau dọc đường uốn cong và ngõ vào từng cửa. Giữ lối nối vật lý về bờ cũ.
+Khu Nhật cũ: bố trí lại54nhà theo các ngõ cong và ô đất không đều; giữ nguyên54component cửa,18điểm nghề và6cư dân. 171cụm cây/đèn/trang trí cũ giao với nhà hoặc ngõ mới được ẩn để tránh chồng lấn.
+
+SỐ NHÀ MỚI VÀ ĐIỂM TỌA LẠC
+Issum · Khu thợ ven biển:50nhà/8mẫu — Thành cảng Vọng Hải.
+Đảo Rừng · Xóm kiểm lâm:50nhà/8mẫu — Thành Kiểm Lâm.
+Đảo Mỏ · Khu luyện kim:50nhà/8mẫu — Pháo đài Huyền Thiết.
+Đảo Đồng Cỏ · Nông trang:50nhà/8mẫu — Dinh thự Đồng Cỏ.
+Đảo Bí Ẩn · Thành di tích:50nhà/8mẫu — Thành cổ Nguyệt Thạch.
+Bến Đông · Phố nghề mới:50nhà/8mẫu — Thành Bến Đông.
+Các nhà cũ vẫn còn ngoài số300nhà mới này. Mỗi đảo vì thế đều có ít nhất50nhà thực tế.
+
+CÂY ĐẢO RỪNG
+Sửa172cây NormalTree cũ sai trục89,98độ, trong đó79cây ở đảo Rừng. Mesh nguồn đãY-up nhưng root nhập còn xoay90độ. Giữ chiều cao, gốc thân, collider và tính lạiLOD. Không xoay các cây thông vốn dùng meshZ-up với phép đổi trục đúng270độ.
+Kiểm tra sau sửa không còn NormalTree hiển thị bị sai trục. Một gốc bị bộ lọc bỏ qua do mặt đất dốc normalY0,45; audit collider thật xác nhận gap0, không phải cây nổi.
+Báo cáo TreeRepair.txt, TreeInspect.txt, LegacyTreeGroundAudit.txt; ảnh ForestTrees-before.png/ForestTrees-after.png.
+
+KIỂM TRA THỰC TẾ TRONG UNITY EDITOR
+SettlementRevision/Play.txt — PASS: sáu vùng×50nhà,8thiết kế/vùng, không chồng ô nhà, hướng xoay đa dạng và không xếp thành vành; đường tới toàn bộ300cửa hai chiều và sáu thành. Capsule thật thử đóng/mở cửa, đi vào nội thất, ra ngoài và đóng lại39nhà gồm36nhà mới/3nhà Nhật cũ. RuntimeErrors0.
+SettlementRevision/LoftPlay.txt — PASS: năm kiểu nhà cao dùng CharacterController thật đi lên/xuống13bậc, sang gác và ra cửa. Sửa khe sàn gác/chiếu nghỉ, giữ nguyên DoorIDs. RuntimeErrors0.
+ArchipelagoExpansion/Play.txt mới07/12 lúc11:45 — PASS: đi thật qua cả sáu đường nối dài hơn; Nav hai chiều tới các trạm;18hợp đồng/66công đoạn, vật tư3kiện, nhịp an toàn, hết giờ nhận lại, thưởng một lần, lưu/tải từng bước.12cư dân nghề đi/làm việc,35lượt ghé trạm. RuntimeErrors0.
+FirstDay/FinalPlayLast.txt mới11:47 — PASS9/9nhiệm vụ cũ, không lỗi runtime/điều hướng. QA này gọi tương tác và đưa người chơi đến điểm, không giả lập thao tác bàn phím.
+Minimap/Play.txt mới11:48 — PASS bản đồ2048px, tọa độ/click đúng cao độ sáu vùng mới, lọc, zoom, waypoint, con trỏ và thời gian,486cửa được đăng ký, một camera runtime; save người dùng giữ nguyên. RuntimeErrors0.
+Wayfinding/Play.txt mới11:49 — PASS sáu tuyến mới cả hai chiều, tuyến đi bộ+thuyền tới đảo Rừng, sáu vùng cũ, tính lại sau cập bến, tiếp cận nhà, hướng theo camera, từ chối điểm biển không có đường. RuntimeErrors0.
+Preservation.json — PASS:100NPC nguyên dữ liệu;186DoorIDs cũ còn nguyên;132cửa ngoài khu Nhật không đổi;54cửa Nhật chỉ đổi thông tin vị trí/hướng theo nhà, giữ liên kết native. Tổng492component cửa gồm inactive,486cửa active. NavMesh đảo gốc không đổi SHA256 BED402238B1800EDEEA573D74568FCB6EA52548BC0D5A55C1C1046C40C906494. EditorBuildSettings không đổi.
+
+BẢN ĐỒ VÀ ĐIỀU KHIỂN
+Atlas mới bao trọn360m tâm(10,-32). Sáu thành có marker riêng; phóng to trên1,8× sẽ hiện các nhà mới để chọn điểm đến. Các căn cứ hợp đồng và18hợp đồng trước được giữ; giới hạn cuối vùng đã tính theo đường đi mới,150giây.
+F: cửa/tương tác. Tab: bản đồ. F7: sổ hợp đồng. U: nhận/trả việc tại bảng, giữU để làm. G: giữ nguyên ba góc nhìn.
+
+HIỆU NĂNG VÀ PHẠM VI
+Mẫu120frame, cùng góc Issum trong Editor1920×888, AI hoạt động và không đi bộ: median18,85ms/p9522,83ms. Không phải bảo đảm FPS toàn map hay bản build phát hành. Chưa chạy phiên chơi nhiều giờ.
+Không tạo dự án/scene demo, không dùng dịch vụ tạo model trả phí. Bộ nhà được tạo bằng EditorScript và dùng trực tiếp trong scene; BlenderMCP hiện không kết nối và addon báo lệch protocol18 nên không dùng được phiên live này.
+
+SAO LƯU
+BackupPath.txt: Backups/OrganicSettlements-20261207_112309 (scene, nền, đường nối và Nav trước bố trí lại).
+Cây cũ: Backups/ForestTreeRepair-20261207_111226.
+Sàn gác: Backups/SettlementLoft-20261207_112940 và các bản clearance tương ứng.
+Các bản lưu scene trước hoàn thiện: Backups/SettlementSeats-*.
+Đã thu gọn các nhánh đường không phục vụ cụm nhà; PathPolish.txt xác nhận giữ nguyên vertices/triangles/collider/Nav. QA39nhà đã chạy lại PASS sau bước tô đường. Atlas đã Bake lại. Ảnh sau bố trí: District-0.png..District-5.png; ảnh sáu thành: Landmark-0.png..Landmark-5.png. Ảnh đường phố là ảnh debug và có thể bị vật thể gần camera che; dùng ảnh tổng thể để đối chiếu bố cục.
+Các thử bố trí mật độ/lấy điểm thành trong Editor đã được hoàn tác hoặc sửa, chẩn đoán lưu ở Resolved-*.txt; không còn bản dựng dở trong scene.

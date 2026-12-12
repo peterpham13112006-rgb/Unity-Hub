@@ -1,0 +1,45 @@
+ISLAND LIFE — CẢNH QUAN KHOẢNG TRỐNG VÀ HUD SỐ MÉT
+Bắt đầu ngày 08/12/2026, hoàn tất chỉnh hình học và HUD ngày 09/12/2026. Chỉnh trực tiếp scene Assets/Scenes/IslandLifeFinal.unity.
+
+RÀ SOÁT TRƯỚC KHI SỬA
+Lượt cảnh quan cũ chỉ phủ5vùng và cắt tọa độ ở±110, nên bỏ sót Bến Đông và các mép annex mới. Khảo sát nền vật lý sáu vùng với lưới1.5m tìm1819ô trống đủ điều kiện sau khi loại đường, dốc, cửa, công trình, nơi làm việc/nhận nhiệm vụ, bến và đèn. Đã bảo vệ1172điểm chức năng và1435đoạn đường/cửa trong bộ khảo sát. Các ô lưới là mẫu khảo sát, không phải khẳng định toàn bộ diện tích đảo.
+Kiểm kê4360thành phần cảnh vật:59Sphere thuộc nhóm đá, trong đó57đá ven biển có tên/chủ sở hữu rõ ràng và2cột vòm mỏ quặng. Các tán Crown là LOD xa của cây chi tiết, được giữ để tối ưu. Những nguồn OBJ thô không được scene sử dụng không bị tạo lại vô ích.
+
+CẢNH QUAN ĐÃ LƯU
+Parent riêng: Island Life • Vườn và cảnh quan khoảng trống.
+300cụm,46cây/trúc,4893anchor:2606khóm cỏ,872khóm hoa,718bụi cây,651cụm đá/sỏi,46cây/trúc. Tái sử dụng model/vật liệu sẵn có; không tải asset, không gọi AI tạo model trả phí.
+Issum:30cụm+8cây; rừng50+8; mỏ54+6; đồng cỏ50+6; bí ẩn50+8; Bến Đông66+10. Đặc trưng từng vùng: vườn bóng mát, tầng cây rừng, đá sỏi vùng mỏ, vườn hoa đồng cỏ, đá rêu thành cổ, vườn trúc/hoa Nhật. Cả đất gốc và phần mở rộng được xét; vùng đã có nhiều cây/nhà được bổ sung thận trọng.
+Cỏ/hoa/sỏi là hình học trang trí không sinh collider.46thân cây có CapsuleCollider và NavMeshObstacle carving khi đứng yên, nên nhân vật va vào thân và NPC có thể tìm đường tránh. Không bake lại hay sửa file NavMesh cũ.
+Chi tiết thấp gộp theo ô8m/vật liệu, LOD gần/xa.662LOD-batch,1324mesh cache (~376MB trên đĩa); không tạo4893GameObject riêng. Tất cả asset mới đặt tại Assets/IslandLifeFinal/GapLandscape.
+1105/1819ô mẫu nằm gần anchor mới(60.7%); số này dựa vào vị trí chi tiết thật, không dùng hộp bao mesh gộp để thổi phồng độ phủ. Giữ khoảng hở tự nhiên và đường khám phá; không tuyên bố phủ kín100%mọi diện tích.
+Bộ guard sauBuild đã xác nhận dữ liệu serialized của tất cả đối tượng cũ và dấu vân tay toàn bộ NavMesh asset không đổi.
+
+ĐÁ VEN BIỂN
+57mesh Sphere được thay bằng5mẫu đá bất quy tắc có sẵn. Dữ liệu đọc qua UnityEditor.MeshUtility, không sửa importer FBX gốc. Toàn bộ đỉnh mới nằm trong collider cũ(max ratio0.98864), giữ nguyên collider/transform/vật liệu/LOD và điểm gameplay. Bounds ban đầu được giữ như vùng culling bảo thủ; hình học thực tế có thể nhỏ hơn. Hai cột vòm mỏ quặng được giữ nguyên. Asset mới: Assets/IslandLifeFinal/CoastalRockRefinement.
+
+HUD ĐÍCH CÓ SỐ MÉT
+Component IslandMissionDistanceHUD trên parent Survival additions • guidance and night pack. Đọc tuyến hiện có, không điều khiển camera/nhân vật và không tự ghi đè điểm đánh dấu.
+Hiện số mét +tên điểm đến trong góc nhìn. Vàng khi theo nhiệm vụ, xanh khi chọn điểm khác trên bản đồ. Khoảng cách là đường thẳng từ nhân vật đến đích của chặng đi bộ hiện tại; mũi tên đất vẫn chỉ lối theo NavMesh. Khi qua biển, dẫn tới bến xuất phát trước. Đích sau vật cản chuyển thành chỉ hướng, không giả hiển thị điểm đích xuyên tường. Đích phía sau có mũi tên theo hướng ngang camera và dòng nhắc xoay góc nhìn. Mốc tự theo bước việc làm ruộng/giao hàng/câu cá/hợp đồng. Giữ3góc nhìn G và chuột phải đổi đảo.
+Đã loại nhãn thế giới nhỏ trùng lặp, giữ dấu nhiệm vụ mini map. Bảng số mét tránh mini map/thanh nhiệm vụ/nút tương tác F; ẩn khi mở menu/bản đồ/hội thoại, ở trong nhà hoặc đi thuyền.
+
+CÁCH XEM TRONG UNITY
+1. Mở Assets/Scenes/IslandLifeFinal.unity, bấmPlay rồi vào game.
+2. Nhận hợp đồng bằngU gần bảng, F7xem sổ; hoặcT nói chuyện với cư dân và nhận việc. Mốc vàng/số mét tự theo bước hiện tại. Đi lại để thấy khoảng cách cập nhật; Gđổi góc nhìn.
+3. Tabmở bản đồ; chọn điểm khác có chỉ dẫn màu xanh. Chuột phải chọn đảo. Dạo quanh sân/vành ngoài các khu dân cư mới và khu Nhật cũ để thấy vườn/cỏ/đá/cây bổ sung.
+
+SAO LƯU VÀ HOÀN TÁC
+Backups/SceneryAndMissionHUD-20261208_111758: scene và code gốc đầu lượt.
+Backups/MissionDistanceHUD-20261208_112544: scene trước gắn HUD.
+Backups/GapLandscape-20261208_113448: scene trước phủ cảnh quan.
+Backups/CoastalRockRefinement-20261208_114405: scene trước lượt sửa đá thành công.
+Tắt parent cảnh quan riêng để bỏ toàn bộ chi tiết/collider/carver mới. Tắt riêng IslandMissionDistanceHUD để trở về nhãn thế giới cũ; không cần tắt bầy sói trên parent chung. Hoàn tác mesh đá đầy đủ bằng scene backup. Không xóa asset đang được scene tham chiếu.
+
+KIỂM THỬ
+Build/rockguard đãPASS bảo toàn đối tượng cũ/NavMesh. HUD đã PASS sáu đảo, 3 góc nhìn, số mét giảm khi đi, 3 nghề, đổi bước/lưu tải, ghim thủ công, bến qua biển, menu/nhà ẩn và hướng phía sau. Kiểm tra bố cục cuối ngày 09/12 PASS cả 3 góc nhìn tại bến: tránh cả nút F độc lập, ngay cả khi FirstDay.ClaimsInput=False; RuntimeErrors=0. Ảnh HUD-view-0..2.png đã được xem trực tiếp.
+Cảnh quan đãPASS từng4893anchor bám nền, tránh toàn bộ vùng bảo vệ, đúng thống kê/coverage. Kiểm thử lại sau sửa hoa/bụi ngày 09/12 đã PASS va chạm thân cây bằng CharacterController thật, NPC có đường vòng, 300 lối vào nhà và 66 điểm hợp đồng đều đến được. 100 cư dân Issum + 6 Slum + 12 nhân công khu mở rộng được giữ; RuntimeErrors=0. Kiểm thử 18 hợp đồng/66 bước, hết hạn và nhận thưởng một lần, lưu/tải sau từng bước và 12 nhân công đi/làm việc cũng PASS ngày 09/12. Trạng thái cuối và các kết quả mới nhất ở Verification.txt; không dùng báo cáo QA cũ làm bằng chứng cho phiên bản mới.
+Ảnh: GapLandscape/Before-Annex-N.png,After-Annex-N.png,After-Old-Japan.png; CoastalRockRefinement/Forest-rock-before.png vàForest-rock-after.png; SceneryGapPolish/HUD-view-0..2.png.
+
+SỬA HƯỚNG HOA VÀ BỤI CÂY NGÀY 09/12
+872 khóm hoa và 718 bụi ở 312 nhóm LOD bị ảnh hưởng bởi root FBX xoay X gần 90 độ dù mesh đã Y-up. Chỉ bỏ root rotation sai của 5 nguồn Flower và Bush_Small; giữ phép đổi trục của cỏ/đá và mọi cây lớn. Đã chọn lại biến thể hoa và yaw ổn định theo anchor. Giữ nguyên toàn bộ điểm đặt, độ nghiêng theo nền, chiều cao và bán kính khảo sát; từng đỉnh sửa nằm trong footprint cũ (tỷ số lớn nhất 0.7400698).
+Thay 624 tham chiếu mesh gần/xa bằng asset có phiên bản; toàn bộ mesh cũ vẫn còn để hoàn tác. Snapshot xác nhận các GameObject và component còn lại không đổi, chỉ MeshFilter đích và bounds LOD thay. Không thay renderer/vật liệu/collider/carver/NavMesh/nhà/NPC/nhiệm vụ. Cache bổ sung 196,701,679 byte; cache gốc 376,239,318 byte được giữ vì rollback. Số renderer/nhóm LOD hoạt động không tăng. Không khẳng định đây là model photoreal; giữ phong cách tài nguyên hiện tại.
+Backup trước sửa: Backups/GapPlantUpright-20261209_004253_216. Backup code HUD: Backups/HUDLayoutClearance-20261209_003559. So sánh hoa thực tế: GapLandscape/Garden-5-before-upright.png và Garden-5.png. Nguồn gốc chẩn đoán: PlantSourceInspect.txt; proof 1590 anchor: PlantUprightBounds.csv; bảo toàn scene: PlantUprightApply.txt.

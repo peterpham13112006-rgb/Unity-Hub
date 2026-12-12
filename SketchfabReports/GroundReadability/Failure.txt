@@ -1,0 +1,13 @@
+UnityEngine.MissingComponentException: There is no 'MeshFilter' attached to the "Chữ VỌNG TRIỀU" game object, but a script is trying to access it.
+You probably need to add a MeshFilter to the game object "Chữ VỌNG TRIỀU". Or your script needs to check if the component is attached before using it.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x000b4] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at UnityEngine.MeshFilter.get_sharedMesh () [0x00006] in <2a0aacfdb6844320ae79174c32157248>:0 
+  at IslandGroundReadabilityQA+<>c__DisplayClass53_0.<GroundRenderers>b__4 (UnityEngine.MeshRenderer r) [0x00010] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandGroundReadabilityQA.cs:292 
+  at System.Linq.Enumerable+WhereArrayIterator`1[TSource].ToArray () [0x00022] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.Linq.Buffer`1[TElement]..ctor (System.Collections.Generic.IEnumerable`1[T] source) [0x0000a] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.Linq.OrderedEnumerable`1[TElement].ToArray () [0x00000] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at System.Linq.Enumerable.ToArray[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x0001f] in <a20f1d2e02704095a3695abe8dca1148>:0 
+  at IslandGroundReadabilityQA.GroundRenderers () [0x000b6] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandGroundReadabilityQA.cs:289 
+  at IslandGroundReadabilityQA.Inspect () [0x00016] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandGroundReadabilityQA.cs:317 
+  at IslandGroundReadabilityQA.Poll () [0x00052] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandGroundReadabilityQA.cs:110 

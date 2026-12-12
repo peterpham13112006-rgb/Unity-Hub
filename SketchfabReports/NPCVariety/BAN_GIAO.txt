@@ -1,0 +1,41 @@
+ISLAND LIFE — ĐA DẠNG CƯ DÂN
+
+Phạm vi: 100 IssumResident trong scene IslandLifeFinal hiện có.
+Giữ nguyên nhân vật chính Link, tên/ID/nghề, dữ liệu nhiệm vụ, lịch sinh hoạt,
+đích di chuyển, collider và thiết lập NavMeshAgent.
+
+Đã thực hiện:
+- Tái sử dụng hai model nam/nữ và skeleton đang hoạt động.
+- Blender tạo 12 mesh phụ kiện/trang phục (6 nhóm trên hai rig): tạp dề,
+  áo khoác, mũ làm vườn, mũ lính, tóc ngắn/dài và râu.
+- 100 tổ hợp phối màu và vóc dáng; thay đổi màu da/tóc, vải/da, bề rộng mặt,
+  độ cao và bề ngang phần hiển thị, không đổi capsule điều hướng.
+- Gán trang phục theo nghề; một số cư dân dùng đồ lao động thông thường.
+- 13 nhịp đi, lệch pha hoạt ảnh giữa 100 người, làm mượt tốc độ playback,
+  nhìn quanh và gật đầu nhẹ khi nghỉ/làm việc. Giữ lịch trình AI hiện có.
+- Cử chỉ đầu/ngực dùng tư thế tuyệt đối, tránh cộng dồn xoay khi Animator
+  tạm ngưng cập nhật do NPC nằm ngoài camera.
+- Dùng LOD hiện có và dùng chung mesh/material; không tạo collider phụ kiện.
+
+Tệp chính:
+Assets/Scripts/Environment/IslandResidentPersonality.cs
+Assets/IslandLifeFinal/NPCVariety/Models
+Assets/IslandLifeFinal/NPCVariety/Materials
+SketchfabReports/NPCVariety/NPCWardrobe.blend
+SketchfabReports/NPCVariety/BuildWardrobe.py
+
+Blender 5.3 cục bộ tạo và xuất FBX. Không dùng dịch vụ AI trả phí hoặc tải
+texture ngoài. Tái sử dụng texture vải/da tự tạo của lượt SurvivalVisual.
+Chưa tạo 100 model điêu khắc riêng biệt; đây là hệ biến thể trên hai model nền.
+Không thay bốn NPC tương tác đặc biệt hoặc nhân vật chính trong lượt này.
+
+Kiểm tra: Install.txt, Refined.txt, Play.txt và FirstDay/FinalPlayLast.txt.
+Ảnh npc-0.png đến npc-5.png là hình render trong Unity tại vị trí NPC thật.
+Kiểm tra tự động lấy mẫu chuyển động/điều hướng và tương tác, không thay thế
+việc đi bộ thủ công qua toàn bộ map hoặc đo FPS bản build.
+
+Hoàn tác: dừng Play; mở BackupPath.txt để lấy thư mục sao lưu, khôi phục
+IslandLifeFinal.unity và .meta về Assets/Scenes rồi mở lại scene. Tài nguyên
+mới nằm riêng trong Assets/IslandLifeFinal/NPCVariety.
+
+Kết quả cuối 02/12/2026: Play.txt Passed=True, 100 NPC di chuyển, 21.419 mẫu Walk hợp lệ, tư thế đầu giới hạn; RuntimeErrors=0. GameplayRegression.txt đạt 9/9, 119 coastal agents, 0 lỗi/cảnh báo navigation. Editor kết thúc Edit Mode, scene đã lưu. Chưa đo FPS bản build.

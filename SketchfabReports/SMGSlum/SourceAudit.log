@@ -1,0 +1,16 @@
+00:01.078  blend            | Read blend: "D:\SQL\DUANLON\IslandSurvival3D\Assets\3d\smg4-character-pack\source\SMG4 Character Pack.blend"
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\AuditSources.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  data['materials'].append({'name':m.name,'images':[{'name':n.image.name,'path':n.image.filepath,'packed':n.image.packed_file is not None,'size':list(n.image.size)} for n in m.node_tree.nodes if n.type=='TEX_IMAGE' and n.image] if m.use_nodes else []})
+smg rigs 10 meshes 43 materials 47 actions 0
+D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\SMGSlum\AuditSources.py:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  data['materials'].append({'name':m.name,'images':[{'name':n.image.name,'path':n.image.filepath,'packed':n.image.packed_file is not None,'size':list(n.image.size)} for n in m.node_tree.nodes if n.type=='TEX_IMAGE' and n.image] if m.use_nodes else []})
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7400
+citizen rigs 0 meshes 14 materials 28 actions 0
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\Admin\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+FBX version: 7700
+slum rigs 0 meshes 410 materials 11 actions 0
+Source audit saved
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

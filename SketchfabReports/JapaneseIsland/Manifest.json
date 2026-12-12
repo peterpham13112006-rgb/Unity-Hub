@@ -1,0 +1,607 @@
+{
+  "native_axes": "Blender X width, +Y interior, Z up; derive Unity facing from DoorOutside and RoomCenter markers",
+  "origin": "DoorThreshold at floor origin (0,0,0); front facade Y=0; interior +Y",
+  "door_width": 1.15,
+  "door_height": 2.1,
+  "recommended_scale_new_island": 0.29,
+  "materials": {
+    "JI_Wood_Dark": {
+      "base_color": [
+        0.11,
+        0.065,
+        0.04
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "SaltOak"
+    },
+    "JI_Wood_Cedar": {
+      "base_color": [
+        0.34,
+        0.18,
+        0.085
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "SaltOak"
+    },
+    "JI_Wood_Honey": {
+      "base_color": [
+        0.49,
+        0.31,
+        0.15
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "SaltOak"
+    },
+    "JI_Plaster_Warm": {
+      "base_color": [
+        0.82,
+        0.75,
+        0.58
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "LimePlaster"
+    },
+    "JI_Stone_Gray": {
+      "base_color": [
+        0.3,
+        0.33,
+        0.31
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "OldLimestone"
+    },
+    "JI_Stone_Moss": {
+      "base_color": [
+        0.26,
+        0.33,
+        0.22
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "OldLimestone"
+    },
+    "JI_Tatami": {
+      "base_color": [
+        0.46,
+        0.49,
+        0.28
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Tatami_Edge": {
+      "base_color": [
+        0.16,
+        0.23,
+        0.15
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Linen": {
+      "base_color": [
+        0.78,
+        0.72,
+        0.58
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Indigo": {
+      "base_color": [
+        0.12,
+        0.23,
+        0.3
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Red": {
+      "base_color": [
+        0.43,
+        0.14,
+        0.085
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Metal": {
+      "base_color": [
+        0.16,
+        0.19,
+        0.17
+      ],
+      "roughness": 0.45,
+      "metallic": 0.6,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_WindowGlass": {
+      "base_color": [
+        0.57,
+        0.76,
+        0.78
+      ],
+      "roughness": 0.15,
+      "metallic": 0,
+      "alpha": 0.17,
+      "detail_hint": "none"
+    },
+    "JI_LanternPaper": {
+      "base_color": [
+        0.95,
+        0.73,
+        0.37
+      ],
+      "roughness": 0.8,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Bamboo_Stem": {
+      "base_color": [
+        0.36,
+        0.45,
+        0.16
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Bamboo_Leaf": {
+      "base_color": [
+        0.16,
+        0.32,
+        0.12
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Pottery": {
+      "base_color": [
+        0.39,
+        0.22,
+        0.12
+      ],
+      "roughness": 0.75,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Teal_0": {
+      "base_color": [
+        0.0774,
+        0.2924,
+        0.258
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Teal_1": {
+      "base_color": [
+        0.0882,
+        0.3332,
+        0.294
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Teal_2": {
+      "base_color": [
+        0.099,
+        0.37400000000000005,
+        0.33
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Slate_0": {
+      "base_color": [
+        0.1376,
+        0.1978,
+        0.2666
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Slate_1": {
+      "base_color": [
+        0.1568,
+        0.22540000000000002,
+        0.3038
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Slate_2": {
+      "base_color": [
+        0.17600000000000002,
+        0.25300000000000006,
+        0.341
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Jade_0": {
+      "base_color": [
+        0.1462,
+        0.3182,
+        0.215
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Jade_1": {
+      "base_color": [
+        0.1666,
+        0.3626,
+        0.245
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    },
+    "JI_Roof_Jade_2": {
+      "base_color": [
+        0.18700000000000003,
+        0.40700000000000003,
+        0.275
+      ],
+      "roughness": 0.78,
+      "metallic": 0,
+      "alpha": 1,
+      "detail_hint": "none"
+    }
+  },
+  "models": [
+    {
+      "name": "MachiyaTeaHouse",
+      "kind": "tea",
+      "fbx": "MachiyaTeaHouse.fbx",
+      "blend": "BlenderSources/MachiyaTeaHouse.blend",
+      "triangles_visible": 12962,
+      "render_objects": 24,
+      "collision_objects": 30,
+      "door_hinge": "DoorHinge",
+      "door_leaf": "DoorLeaf",
+      "threshold_marker": "DoorThreshold",
+      "outside_marker": "DoorOutside",
+      "room_marker": "RoomCenter",
+      "collision_meshes": [
+        "COL_Foundation",
+        "COL_Floor",
+        "COL_FrontWall",
+        "COL_FrontWall.001",
+        "COL_FrontWall.002",
+        "COL_FrontWall.003",
+        "COL_FrontWall.004",
+        "COL_FrontWall.005",
+        "COL_FrontWall.006",
+        "COL_FrontWall.007",
+        "COL_FrontWall.008",
+        "COL_SideWall",
+        "COL_SideWall.001",
+        "COL_SideWall.002",
+        "COL_SideWall.003",
+        "COL_SideWall.004",
+        "COL_SideWall.005",
+        "COL_SideWall.006",
+        "COL_SideWall.007",
+        "COL_BackWall",
+        "COL_BackWall.001",
+        "COL_BackWall.002",
+        "COL_BackWall.003",
+        "COL_DoorLeaf",
+        "COL_EntryStep",
+        "COL_EntryStep.001",
+        "COL_EntryStep.002",
+        "COL_TeaTable",
+        "COL_MainRoof_Roof",
+        "COL_MainRoof_Roof.001"
+      ],
+      "blender_bounds": {
+        "min": [
+          -2.940000057220459,
+          -1.709999918937683,
+          -0.4599999785423279
+        ],
+        "max": [
+          2.940000057220459,
+          5.115000247955322,
+          4.15500020980835
+        ]
+      },
+      "duplicate_gables_removed": 2
+    },
+    {
+      "name": "FisherCottage",
+      "kind": "fisher",
+      "fbx": "FisherCottage.fbx",
+      "blend": "BlenderSources/FisherCottage.blend",
+      "triangles_visible": 11874,
+      "render_objects": 22,
+      "collision_objects": 30,
+      "door_hinge": "DoorHinge",
+      "door_leaf": "DoorLeaf",
+      "threshold_marker": "DoorThreshold",
+      "outside_marker": "DoorOutside",
+      "room_marker": "RoomCenter",
+      "collision_meshes": [
+        "COL_Foundation",
+        "COL_Floor",
+        "COL_FrontWall",
+        "COL_FrontWall.001",
+        "COL_FrontWall.002",
+        "COL_FrontWall.003",
+        "COL_FrontWall.004",
+        "COL_FrontWall.005",
+        "COL_FrontWall.006",
+        "COL_FrontWall.007",
+        "COL_FrontWall.008",
+        "COL_SideWall",
+        "COL_SideWall.001",
+        "COL_SideWall.002",
+        "COL_SideWall.003",
+        "COL_SideWall.004",
+        "COL_SideWall.005",
+        "COL_SideWall.006",
+        "COL_SideWall.007",
+        "COL_BackWall",
+        "COL_BackWall.001",
+        "COL_BackWall.002",
+        "COL_BackWall.003",
+        "COL_DoorLeaf",
+        "COL_EntryStep",
+        "COL_EntryStep.001",
+        "COL_EntryStep.002",
+        "COL_FishPreparationBench",
+        "COL_MainRoof_Roof",
+        "COL_MainRoof_Roof.001"
+      ],
+      "blender_bounds": {
+        "min": [
+          -2.740000009536743,
+          -1.709999918937683,
+          -0.4599999785423279
+        ],
+        "max": [
+          2.740000009536743,
+          4.514999866485596,
+          3.9050002098083496
+        ]
+      },
+      "duplicate_gables_removed": 2
+    },
+    {
+      "name": "LoftAtelier",
+      "kind": "atelier",
+      "fbx": "LoftAtelier.fbx",
+      "blend": "BlenderSources/LoftAtelier.blend",
+      "triangles_visible": 15510,
+      "render_objects": 21,
+      "collision_objects": 50,
+      "door_hinge": "DoorHinge",
+      "door_leaf": "DoorLeaf",
+      "threshold_marker": "DoorThreshold",
+      "outside_marker": "DoorOutside",
+      "room_marker": "RoomCenter",
+      "collision_meshes": [
+        "COL_Foundation",
+        "COL_Floor",
+        "COL_FrontWall",
+        "COL_FrontWall.001",
+        "COL_FrontWall.002",
+        "COL_FrontWall.003",
+        "COL_FrontWall.004",
+        "COL_FrontWall.005",
+        "COL_FrontWall.006",
+        "COL_FrontWall.007",
+        "COL_FrontWall.008",
+        "COL_SideWall",
+        "COL_SideWall.001",
+        "COL_SideWall.002",
+        "COL_SideWall.003",
+        "COL_SideWall.004",
+        "COL_SideWall.005",
+        "COL_SideWall.006",
+        "COL_SideWall.007",
+        "COL_BackWall",
+        "COL_BackWall.001",
+        "COL_BackWall.002",
+        "COL_BackWall.003",
+        "COL_DoorLeaf",
+        "COL_EntryStep",
+        "COL_EntryStep.001",
+        "COL_EntryStep.002",
+        "COL_CarpenterWorkbench",
+        "COL_UpperFloor",
+        "COL_StairLanding",
+        "COL_StairRamp",
+        "COL_UpperWall",
+        "COL_UpperWall.001",
+        "COL_UpperWall.002",
+        "COL_UpperWall.003",
+        "COL_UpperWall.004",
+        "COL_UpperWall.005",
+        "COL_UpperWall.006",
+        "COL_UpperWall.007",
+        "COL_UpperWall.008",
+        "COL_UpperWall.009",
+        "COL_UpperWall.010",
+        "COL_UpperWall.011",
+        "COL_UpperWall.012",
+        "COL_UpperWall.013",
+        "COL_UpperWall.014",
+        "COL_UpperWall.015",
+        "COL_LoftTable",
+        "COL_MainRoof_Roof",
+        "COL_MainRoof_Roof.001"
+      ],
+      "blender_bounds": {
+        "min": [
+          -3.0399999618530273,
+          -1.709999918937683,
+          -0.4599999785423279
+        ],
+        "max": [
+          3.0399999618530273,
+          5.514999866485596,
+          6.454999923706055
+        ]
+      },
+      "duplicate_gables_removed": 2
+    },
+    {
+      "name": "TownGable",
+      "kind": "town",
+      "fbx": "TownGable.fbx",
+      "blend": "BlenderSources/TownGable.blend",
+      "triangles_visible": 13154,
+      "render_objects": 23,
+      "collision_objects": 30,
+      "door_hinge": "DoorHinge",
+      "door_leaf": "DoorLeaf",
+      "threshold_marker": "DoorThreshold",
+      "outside_marker": "DoorOutside",
+      "room_marker": "RoomCenter",
+      "collision_meshes": [
+        "COL_Foundation",
+        "COL_Floor",
+        "COL_FrontWall",
+        "COL_FrontWall.001",
+        "COL_FrontWall.002",
+        "COL_FrontWall.003",
+        "COL_FrontWall.004",
+        "COL_FrontWall.005",
+        "COL_FrontWall.006",
+        "COL_FrontWall.007",
+        "COL_FrontWall.008",
+        "COL_SideWall",
+        "COL_SideWall.001",
+        "COL_SideWall.002",
+        "COL_SideWall.003",
+        "COL_SideWall.004",
+        "COL_SideWall.005",
+        "COL_SideWall.006",
+        "COL_SideWall.007",
+        "COL_BackWall",
+        "COL_BackWall.001",
+        "COL_BackWall.002",
+        "COL_BackWall.003",
+        "COL_DoorLeaf",
+        "COL_EntryStep",
+        "COL_EntryStep.001",
+        "COL_EntryStep.002",
+        "COL_WritingDesk",
+        "COL_MainRoof_Roof",
+        "COL_MainRoof_Roof.001"
+      ],
+      "blender_bounds": {
+        "min": [
+          -2.740000009536743,
+          -1.709999918937683,
+          -0.4599999785423279
+        ],
+        "max": [
+          2.740000009536743,
+          5.014999866485596,
+          4.855000019073486
+        ]
+      },
+      "duplicate_gables_removed": 2
+    },
+    {
+      "name": "StoneLantern",
+      "kind": "prop",
+      "fbx": "StoneLantern.fbx",
+      "blend": "BlenderSources/StoneLantern.blend",
+      "triangles_visible": 424,
+      "render_objects": 3,
+      "collision_objects": 0,
+      "door_hinge": null,
+      "door_leaf": null,
+      "threshold_marker": null,
+      "outside_marker": null,
+      "room_marker": null,
+      "collision_meshes": [],
+      "blender_bounds": {
+        "min": [
+          -0.4300000071525574,
+          -0.4300000071525574,
+          0.0
+        ],
+        "max": [
+          0.4300000071525574,
+          0.4300000071525574,
+          1.840000033378601
+        ]
+      }
+    },
+    {
+      "name": "BambooClump",
+      "kind": "bamboo",
+      "fbx": "BambooClump.fbx",
+      "blend": "BlenderSources/BambooClump.blend",
+      "triangles_visible": 2548,
+      "render_objects": 2,
+      "collision_objects": 0,
+      "door_hinge": null,
+      "door_leaf": null,
+      "threshold_marker": null,
+      "outside_marker": null,
+      "room_marker": null,
+      "collision_meshes": [],
+      "blender_bounds": {
+        "min": [
+          -1.1743929386138916,
+          -0.8951218724250793,
+          0.0
+        ],
+        "max": [
+          1.125630259513855,
+          1.172782301902771,
+          3.6500000953674316
+        ]
+      }
+    }
+  ]
+}

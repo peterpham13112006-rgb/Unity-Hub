@@ -1,0 +1,44 @@
+REVERSIBILITY RECORD — 2026-12-11
+No pre-edit backups of these C# files were made before the authorized edits.
+ReverseExistingSources.patch is an explicitly reconstructed reverse patch from exact predecessor snippets read in this session, not a pre-edit backup.
+It reverses only this clay-route source work in existing files. Review hashes before applying it.
+Scene rollback uses the root agent scene backup; new files/assets are separately listed and should be removed only after scene rollback.
+
+EXISTING Assets/Scripts/Environment/IssumPotteryTrade.cs
+  current SHA256 bytes=82f095f48155b00fc3c9ba92526593de08812f98ee6dd3bb2f4417b297cf3f24
+  current normalized LF SHA256=82f095f48155b00fc3c9ba92526593de08812f98ee6dd3bb2f4417b297cf3f24
+  reconstructed predecessor LF SHA256=f88043a9dace843c92cacf8f969c0e5d70d1c6ea057503b4c76627d705131f65
+EXISTING Assets/Scripts/Environment/FirstDay.IslandMissions.cs
+  current SHA256 bytes=949d6e0557469696ce7435a1cafcaf52d112153ec41ea311e085fb20e1f7535f
+  current normalized LF SHA256=949d6e0557469696ce7435a1cafcaf52d112153ec41ea311e085fb20e1f7535f
+  reconstructed predecessor LF SHA256=a3b4410375c6dad503e71e8c121b36040183638af115031e2997780c37ee2962
+EXISTING Assets/Scripts/Environment/FirstDay.FinalRoute.cs
+  current SHA256 bytes=abb56b26a178e90efb3a367275b57c6b040b46c7687b22ea6a497d5e3970b1a1
+  current normalized LF SHA256=8ca0ec936ab95169599ee70f97c0f2586f6de0bc5128fc1a9f1828ea00fa8509
+  reconstructed predecessor LF SHA256=ac62f84a70da4eff57b4d11851d888abf43e4c54022ca241974f1a66c75d097b
+EXISTING Assets/Scripts/Environment/CoastalSeafaring.cs
+  current SHA256 bytes=89144065e0ba3b7df88f7c5218ab630817a4c8b15d3d13559b86eeeb6eddfa6d
+  current normalized LF SHA256=a2ef15bccda92c44be7fc6252755f91e97efe7d608652eb344fb7a8dd5b398bb
+  reconstructed predecessor LF SHA256=48cc4a03394e937034155348b8c1c7c3fc4b8f4a7667a48a7c19c79a05022c3a
+EXISTING Assets/Scripts/UI/IslandMissionTrail.cs
+  current SHA256 bytes=a3bd91997010f91fd2c374842206e9ef55cb1f421a90803ae36ea83bc2086865
+  current normalized LF SHA256=a3bd91997010f91fd2c374842206e9ef55cb1f421a90803ae36ea83bc2086865
+  reconstructed predecessor LF SHA256=af7385e9316a3ab6a5470ae7992c0fc0e92af58dc7e2f80afcd52b8114c69dc1
+NEW Assets/Scripts/Environment/IslandClayJourney.cs
+  current SHA256 bytes=4ccdb33a5975856d07b0b38b60337afb6e8a534367ef42bdec96d2c4697b2302
+NEW Assets/Editor/IslandClayRoutePass.cs
+  current SHA256 bytes=0e2ec65ce728199d189268398f269e49265a600b036f24906888a5dd3a03e906
+NEW Assets/Editor/IslandClayRouteSurvey.cs
+  current SHA256 bytes=398b9512dfa41f97df28bd7149f8325fd577de500b8f8db9a48cdbe6bd27a626
+
+Isolated Roslyn compilation: complete Assembly-CSharp and Assembly-CSharp-Editor PASS, zero errors. The unavailable ClearSceneDirtiness call was removed before this final pass. No Unity refresh, request, scene or Play action invoked by this agent.
+
+Reverse patch validation PASS: git apply --check --ignore-space-change --ignore-whitespace SketchfabReports/ClayRoute/ReverseExistingSources.patch
+Patch is LF and supports the current mixed line endings with those flags.
+
+FINAL current source compilation PASS: complete Assembly-CSharp + Assembly-CSharp-Editor, zero errors. ClearSceneDirtiness call removed; rollback reopens restored scene with the existing OpenScene API.
+
+APPROVED NOTE UX: actual pre-edit source copies + hashes at D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Backups\NoteUX-20261211-130059-619679
+ReverseNoteUXOnly.patch rolls back only note UX to those real copies. To roll back the full clay work, apply ReverseNoteUXOnly.patch FIRST, then ReverseExistingSources.patch; both use --ignore-space-change --ignore-whitespace.
+Note now uses short toast and three persistent journal lines gated only by saved watchNoteRead; existing notes panel uses CalcHeight+16px padding.
+Full isolated runtime/editor compile PASS zero errors.

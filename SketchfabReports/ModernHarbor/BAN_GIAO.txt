@@ -1,0 +1,32 @@
+ISLAND LIFE — CẢNG GIAO THOA HIỆN ĐẠI VÀ CỔ ĐIỂN
+Cập nhật 10/12/2026 10:47:40
+
+TRẠNG THÁI THỰC TẾ
+Đã hoàn thiện tài nguyên FBX và mã. CHƯA gắn vào scene, CHƯA chạy Play xác nhận: Unity báo No valid Unity Editor license found trong Logs/StableEditor.log. Cần mở Unity Hub/kích hoạt giấy phép hiện có rồi mở Editor của dự án để tiếp tục.
+Không có request tự chạy đang chờ. Scene chính và các file ánh sáng đang dở được giữ nguyên hash so với đầu lượt này.
+
+MODEL BLENDER ĐÃ TẠO
+ModernLaunch.fbx: tàu cabin màu kem/xanh navy, boong gỗ teak, kính, lan can inox, ghế đuôi, radar.
+ModernWorkboat.fbx: thuyền nghề biển xanh teal, mái T-top mở để không chắn góc nhìn thứ nhất, kính gió, vô lăng, thùng cá, dây neo, phao cứu sinh, động cơ ngoài.
+ModernFerry.fbx: tàu khách/hàng ven biển, cabin và đài lái, cửa kính, boong hàng phía sau, cần nâng nhỏ, thùng hàng, lan can và thiết bị an toàn.
+Vật liệu và màu được thiết kế để kết hợp cảng gỗ cổ điển. Model tự dựng, không tải model hay dùng dịch vụ AI trả phí. Blender MCP không kết nối localhost:9876/addon cũ; đã dùng Blender 5.3 cài sẵn chạy nền xuất FBX.
+Assets/IslandLifeFinal/ModernHarbor/Models chứa 3 FBX (8/8/9 renderer vật liệu). Không để .blend trong Assets nhằm tránh nhập trùng; source .blend ở SketchfabReports/ModernHarbor/source.
+Đã kiểm tra roundtrip FBX, UV, gốc tọa độ/hướng và unit marker; footprint; vị trí đứng có boong thật bên dưới; lối đi boong không bị vật cản, hướng nhìn người chơi trên workboat. Bằng chứng: fleet-manifest.json, fbx-validation.json, frozen-exports.json.
+
+THỦY THỦ VÀ TÍCH HỢP ĐÃ VIẾT
+HarborDeckCrew: quản lý 4 người riêng: 1 người chăm dây neo trên launch, 2 nhân công boong hàng, 1 thuyền trưởng. Có đường đi, khoảng dừng, công việc, nhịp riêng, Walk/Idle và tư thế tay; dùng rig/controller sẵn có.
+ModernHarborCrewAssets: chuẩn bị 3 biến thể ngoại hình từ các avatar đang dùng trong game, giữ hierarchy animation, loại component gameplay/physics. Chỉ chạy khi installer được gọi trong Editor.
+Crew đi theo hull qua follower dưới service riêng, không đặt dưới nguồn thuyền 1 trước lúc nó bị nhân bản. Năm ngư dân thật của hệ thống nghề biển vẫn giữ nguyên; người chơi điều khiển thuyền như cũ.
+ModernHarborPass: Inspect/Install có guard, backup ngay trước sửa, bảo vệ mọi component cũ; chỉ tắt renderer tàu cũ và gắn model con mới, giữ ID/transform/thứ tự 3 hull, shippingLane, lateArrival. Không thêm collider/NavMeshAgent/đèn lên tàu. Nếu lỗi sẽ phục hồi scene và bỏ asset vật liệu/prefab vừa tạo trong transaction.
+HarborLife: nhịp lắc riêng đã có sẵn và được giữ; thêm guard để mẫu launch thủ tục dự phòng không sinh tàu trùng khi bộ model mới đã cài. Không sửa thuật toán tuyến tàu nhiệm vụ.
+
+ĐÃ KIỂM TRA / CÒN CHỜ
+Roslyn biên dịch toàn bộ runtime và editor: cả hai exitCode=0, không có lỗi C#. Đây là kiểm tra compile độc lập, KHÔNG thay thế chạy Editor/Play.
+ModernHarborQA đã chuẩn bị Before/Test: ảnh cùng góc trước/sau, 43 giây nhịp tàu/chu kỳ thủy thủ/khớp xương; kiểm tra 100 cư dân và assignment, thuyền cá/người chơi không bị nhân trùng crew, Board/Navigate/Fish/Disembark, 3 góc nhìn, lưu game/profile/suffix/scene/NavMesh bảo toàn.
+Cần thực hiện khi Editor mở được: Inspect → Before → Install → Test; sau đó regression tuyến tàu/ngày đầu. Không khẳng định những bước này đã PASS khi chưa chạy.
+
+BẢO TOÀN
+Backup đầu lượt: D:\SQL\DUANLON\IslandSurvival3D\Backups\ModernHarbor-20261210_103450
+ProtectedFiles.json chứng minh scene, CoastalSeafaring, IslandSkyAtmosphere, CoastalAtmosphere và EditorBuildSettings chưa đổi.
+Ảnh Blender: ModernLaunch-preview.png, ModernWorkboat-preview.png, ModernFerry-preview.png. Đây là preview model, không phải ảnh đã chạy trong Unity.
+Không thay đổi các chỉnh sửa ánh sáng đang dở.

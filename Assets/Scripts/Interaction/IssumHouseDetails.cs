@@ -4,7 +4,7 @@ using UnityEngine.Rendering.Universal;
 
 namespace FloatingIslandDefense
 {
-    // Phòng ở ngoài bản đồ dùng cùng hình ảnh ven đảo, chụp một lần khi người chơi bước vào.
+    // Address-specific furnishings and a live, perspective-correct view out of the room.
     public sealed class IssumHouseDetails : MonoBehaviour
     {
         private static readonly Color[] Palette =
@@ -16,13 +16,22 @@ namespace FloatingIslandDefense
         private MeshRenderer pane;
         private Material glass, accent;
         private RenderTexture view;
+        private Camera playerView, windowCamera;
+        private float nextCapture;
+        public int CaptureCount { get; private set; }
+        public string LastCaptureState { get; private set; }
         public bool HasWindowView => view != null && view.IsCreated() && pane != null && pane.sharedMaterial == glass;
         public int AddressStyle { get; private set; }
 
         public static void Visit(IssumRoomEntrance portal)
         {
             var details = portal.room.GetComponent<IssumHouseDetails>();
-            if (details != null) return;
+            if (details != null)
+            {
+                details.entrance = portal;
+                details.enabled = true;
+                return;
+            }
             details = portal.room.gameObject.AddComponent<IssumHouseDetails>();
             details.entrance = portal;
             details.MakeRoom();
@@ -96,44 +105,71 @@ namespace FloatingIslandDefense
 
         private void LateUpdate()
         {
-            if (pane == null || HasWindowView || IssumRoomEntrance.Active != entrance) return;
+            if (pane == null || entrance == null || !entrance.enabled || IssumRoomEntrance.Active != entrance) { LastCaptureState = "Inactive window or entrance"; return; }
+            if (playerView == null && entrance.player != null)
+                playerView = entrance.player.GetComponent<IssumDoorInteraction>()?.view;
+            if (playerView == null) { LastCaptureState = "Missing player camera"; return; }
+            if (Time.unscaledTime < nextCapture) return;
+            if (!GeometryUtility.TestPlanesAABB(GeometryUtility.CalculateFrustumPlanes(playerView), pane.bounds)) { LastCaptureState = "Window outside player frustum"; return; }
+            nextCapture = Time.unscaledTime + .067f;
             CaptureWindow();
-            enabled = false;
         }
 
         private void CaptureWindow()
         {
             var shader=Resources.Load<Shader>("IssumDoorwayInterior");
-            if (shader == null) return;
-            var outside = entrance.door.outward;
-            outside.y=0;
-            outside.Normalize();
-            var side = Vector3.Cross(Vector3.up,outside) * Mathf.Sign(pane.transform.localPosition.x);
-            var eye = entrance.door.threshold + outside*.67f + side*.34f + Vector3.up*.57f;
-            var camera = new GameObject("Góc nhìn ngoài cửa sổ").AddComponent<Camera>();
-            camera.enabled = false;
-            camera.transform.SetPositionAndRotation(eye,Quaternion.LookRotation((outside + side*.46f).normalized));
-            camera.nearClipPlane = .045f;
-            camera.farClipPlane = 205;
-            camera.fieldOfView = 56;
-            camera.clearFlags = CameraClearFlags.Skybox;
-            camera.allowHDR=false;
-            camera.allowMSAA=false;
-            var data = camera.GetUniversalAdditionalCameraData();
-            data.renderShadows = false;
-            data.renderPostProcessing = false;
-            data.requiresDepthOption = CameraOverrideOption.On;
-            view = new RenderTexture(384,256,24,RenderTextureFormat.ARGB32){name="Phong cảnh nhìn qua cửa sổ"};
+            if (shader == null) { LastCaptureState = "Missing doorway shader"; return; }
+            if (windowCamera == null)
+            {
+                windowCamera = new GameObject("Góc nhìn ngoài cửa sổ").AddComponent<Camera>();
+                windowCamera.transform.SetParent(transform, false);
+                windowCamera.enabled = false;
+                windowCamera.clearFlags = CameraClearFlags.Skybox;
+                windowCamera.allowHDR = false;
+                windowCamera.allowMSAA = false;
+                windowCamera.useOcclusionCulling = false;
+                var data = windowCamera.GetUniversalAdditionalCameraData();
+                data.renderShadows = false;
+                data.renderPostProcessing = false;
+                data.requiresColorOption = CameraOverrideOption.Off;
+                data.requiresDepthOption = CameraOverrideOption.Off;
+            }
+            if (view == null)
+                view = new RenderTexture(384, 288, 24, RenderTextureFormat.ARGB32) { name = "Phong cảnh nhìn qua cửa sổ" };
+            if (glass == null)
+            {
+                glass = new Material(shader);
+                glass.SetTexture("_RoomTex", view);
+            }
+            var interior = entrance.InteriorDoor;
+            if (interior == null || entrance.door == null || entrance.door.targetZone == null) return;
+            Quaternion map = entrance.door.transform.rotation * Quaternion.Euler(0, 180, 0) * Quaternion.Inverse(interior.rotation);
+            var window = pane.transform;
+            Vector3 at = interior.InverseTransformPoint(window.position);
+            Vector3 outward = map * window.forward;
+            // Old interiors live away from the island. Anchor their side window just
+            // outside the original house facade, and map eye movement through that plane.
+            Vector3 center = entrance.door.threshold - entrance.door.outward * Mathf.Clamp(at.z * .45f, .3f, 1.1f)
+                + outward * (entrance.door.targetZone.size.x * .5f + .16f) + Vector3.up * at.y;
+            Vector3 eye = center + map * (playerView.transform.position - window.position);
+            Vector3 bottomLeft = center + map * (window.TransformPoint(new Vector3(-.5f, -.5f, 0)) - window.position);
+            Vector3 bottomRight = center + map * (window.TransformPoint(new Vector3(.5f, -.5f, 0)) - window.position);
+            Vector3 topLeft = center + map * (window.TransformPoint(new Vector3(-.5f, .5f, 0)) - window.position);
+            if (!IssumPortalProjection.Configure(windowCamera, eye, bottomLeft, bottomRight, topLeft, 240f)) { LastCaptureState = "Window eye behind projection plane: " + Vector3.Dot(bottomLeft-eye,Vector3.Cross(bottomRight-bottomLeft,topLeft-bottomLeft).normalized).ToString("F4"); return; }
+            windowCamera.cullingMask = playerView.cullingMask;
+            windowCamera.targetTexture = view;
+            bool paneWasEnabled = pane.enabled;
             try
             {
-                var request = new RenderPipeline.StandardRequest { destination=view };
-                if (!RenderPipeline.SupportsRenderRequest(camera,request)) return;
-                RenderPipeline.SubmitRenderRequest(camera,request);
-                glass=new Material(shader);
-                glass.SetTexture("_RoomTex",view);
-                pane.sharedMaterial=glass;
+                pane.enabled = false;
+                var request = new RenderPipeline.StandardRequest { destination = view };
+                if (!RenderPipeline.SupportsRenderRequest(windowCamera, request)) { LastCaptureState = "Render request unavailable"; return; }
+                RenderPipeline.SubmitRenderRequest(windowCamera, request);
+                pane.sharedMaterial = glass;
+                CaptureCount++;
+                LastCaptureState = "Captured";
             }
-            finally { Destroy(camera.gameObject); }
+            finally { pane.enabled = paneWasEnabled; }
         }
 
         private Transform Add(string label, Vector3 at, Vector3 scale, Material material, Mesh mesh)
@@ -161,6 +197,7 @@ namespace FloatingIslandDefense
 
         private void OnDestroy()
         {
+            if (windowCamera != null) Destroy(windowCamera.gameObject);
             if (view != null) { view.Release(); Destroy(view); }
             if (glass != null) Destroy(glass);
             if (accent != null) Destroy(accent);

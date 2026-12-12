@@ -39,6 +39,7 @@ namespace FloatingIslandDefense.EditorTools
             {
                 finalStage = finalErrors = searchStartupErrors = 0;
                 finalTimeout = EditorApplication.timeSinceStartup + 110;
+                Application.runInBackground = true; // QA must keep advancing while external tools inspect the Editor.
                 Application.logMessageReceived += ObserveFinalLog;
                 EditorApplication.update += TickFinalTest;
             }
@@ -129,6 +130,7 @@ namespace FloatingIslandDefense.EditorTools
                         finalStage = 4;
                         break;
                     case 4:
+                        File.WriteAllText(SketchfabIslandFiles.FullPath(Reports + "/FinalArrivalQA.txt"), $"Time={Time.time}; TimeScale={Time.timeScale}; focused={Application.isFocused}; runInBackground={Application.runInBackground}; State={day.State}; ShipArrival={day.ShipArrival}; Map={IslandLife.UI.IslandWorldMap.BlocksGameplayInput}; Modes={IslandPlayModes.MenuOpen}");
                         if (day.State != FirstDay.Chapter.Complete) return;
                         Require(day.ShipArrival == 1f && Time.timeScale == 0 && notes.Coins == 75, "Finale failed without side jobs");
                         ReloadFinal(5);
@@ -226,3 +228,4 @@ namespace FloatingIslandDefense.EditorTools
         }
     }
 }
+

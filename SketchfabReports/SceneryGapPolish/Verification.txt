@@ -1,0 +1,44 @@
+ISLAND LIFE — KIỂM CHỨNG CẢNH QUAN VÀ HUD SỐ MÉT
+Hoàn tất ngày 09/12/2026. Chỉ chỉnh scene sản phẩm hiện tại.
+
+KẾT QUẢ ĐÃ LƯU
+300 cụm cảnh quan trên 6 đảo: 46 cây/trúc, 2606 khóm cỏ, 872 khóm hoa, 718 bụi, 651 cụm đá/sỏi. Tổng 4893 anchor, 662 nhóm LOD.
+872 hoa và 718 bụi được sửa hướng root nguồn FBX, chọn lại biến thể/yaw ổn định. 624 mesh mới thay vào 312 nhóm LOD sẵn có; không tăng renderer. Từng đỉnh đều nằm trong bán kính khảo sát cũ (max ratio 0.7400698).
+57 đá ven biển Sphere đã được thay bằng đá bất quy tắc sẵn có, giữ collider/transform/material/LOD. Hai cột vòm mỏ chức năng được giữ.
+HUD chỉ điểm đến + số mét trong góc nhìn; tránh mini map, nhiệm vụ và nút F độc lập; giữ 3 góc nhìn G, chỉ đường theo nghề/hợp đồng và chặng bến trước khi qua biển.
+
+KIỂM THỬ MỚI NHẤT
+09/12/2026 00:45:38 — SceneryGapPolish/HUDLayout.txt
+PASS 3 góc nhìn gốc tại bến, khoảng cách/bố cục không chồng nút tương tác kể cả ClaimsInput=False; RuntimeErrors=0. Đã xem ảnh thực tế.
+09/12/2026 00:47:12 — GapLandscape/Play.txt
+PASS 4893 anchor bám nền và vùng bảo vệ; 300 cửa nhà + 66 điểm hợp đồng tới được sau carving; va chạm thân cây bằng CharacterController thật và worker thật tìm đường vòng; 100 Issum +6 Slum +12 nhân công giữ nghề/home/work; 3 góc nhìn và một camera/listener; RuntimeErrors=0. Đã xem Garden-5 sau sửa, hoa dựng đứng.
+09/12/2026 00:49:25 — ArchipelagoExpansion/Play.txt
+PASS 18 hợp đồng/66 bước, thời hạn và làm lại, hàng hóa, lưu/tải từng bước, thưởng đúng một lần (1275 xu tổng), 12 nhân công có walking/working; CharacterController qua cả 6 lối nối; RuntimeErrors=0.
+09/12/2026 00:50:48 — FirstDay/FinalPlayLast.txt
+PASS 9/9 nhiệm vụ gốc qua các lần tải lại scene, ngày/đêm, giao hàng, câu cá, rương và khám phá; 119 coastal agents; runtime errors/navigation warnings=0.
+
+KIỂM THỬ BỔ SUNG ĐÃ QUA TRƯỚC SỬA HÌNH HỌC THUẦN TÚY
+08/12 12:09 — SceneryGapPolish/HUDPlay.txt: 6 đảo, 3 nghề, chuyển bước/lưu tải, chọn điểm thủ công, số mét giảm khi CC di chuyển, ẩn trong menu/nhà, bến qua biển, vật cản và đích phía sau; RuntimeErrors=0.
+08/12 12:11 — SurvivalPolish/Play.txt: bầy sói ở 6 đảo có animation/di chuyển, cắn gây sát thương và chết/hồi sinh, an toàn trong nhà đóng cửa/vùng sáng, dọn bầy ban ngày/Bình yên; RuntimeErrors=0. Bản sửa 09/12 không thay physics/NavMesh/hệ thống sói.
+
+BẢO TOÀN VÀ TRẠNG THÁI CUỐI
+PlantUprightApply.txt: snapshot mọi serialized component còn lại bằng nhau, chỉ target MeshFilter references/LOD bounds đổi; anchor, renderer/material, tree colliders/carvers, nhà/cửa/NPC/nhiệm vụ và toàn bộ file NavMesh giữ nguyên.
+GapLandscape/Restoration.txt và SceneryGapPolish/HUDLayoutRestoration.txt: profile thật/isolated, suffix, vị trí người chơi/đồng hồ Editor đã khôi phục; assignment NPC khôi phục.
+Editor hiện Edit Mode, scene chính đã lưu, Dirty=False, Compiling=False. Không còn request chạy chờ. Scene hash vẫn giống ngay sau Apply qua toàn bộ kiểm thử.
+Scene SHA256=EA4DF84151FD9544050A735FA7A5B25F45BE2FE8DC8E6050CF61643F11AB6721
+EditorBuildSettings SHA256=09FFC8BCBDE3BA7E9F48B58FF8A805C5AAD9A16EE598EF57D7E4D76207B861C7 (giữ nguyên sau regression).
+
+HIỆU NĂNG VÀ GIỚI HẠN
+Editor frame sample (fixed Issum viewpoint, active AI, no walking): 1920x888; frames=120 median=21.53ms p95=30.37ms; not a standalone build FPS guarantee
+Mẫu cố định trong Editor chỉ dùng tham khảo; không phải phép so sánh FPS trước/sau có kiểm soát hay cam kết FPS bản build.
+1105/1819 ô trống đã khảo sát ở gần anchor mới (60.7%). Đây là ô mẫu hợp lệ, không phải 100% diện tích map. Giữ vùng trống cần thiết cho đường, cửa và nơi làm việc.
+Nguồn model hiện có giữ phong cách stylized/low-poly. Không tuyên bố chất lượng photoreal. Không tải texture, không gọi dịch vụ model AI trả phí.
+Unity Account/AI Toolkit còn thông báo dịch vụ 403/entitlement ở Editor; các kiểm thử game ở trên không phát sinh lỗi runtime. Log công cụ chia sẻ request đã được sửa retry IOException; không còn làm gián đoạn thao tác.
+
+SAO LƯU VÀ ẢNH
+Backups/GapPlantUpright-20261209_004253_216: scene trước sửa hoa/bụi + các mesh cũ được sao lưu; mesh gốc không bị ghi đè.
+Backups/HUDLayoutClearance-20261209_003559: code HUD/QA/Build trước chỉnh.
+Bản sao lưu cảnh quan ban đầu: Backups/GapLandscape-20261208_113448; đá: Backups/CoastalRockRefinement-20261208_114405.
+Tắt parent Island Life • Vườn và cảnh quan khoảng trống để hoàn tác toàn bộ bổ sung cảnh quan. Không xóa asset đang được scene tham chiếu.
+Ảnh trước/sau cùng góc: GapLandscape/Garden-5-before-upright.png và Garden-5.png; Before/After-Annex-0..5.png; Before/After-Old-Japan.png.
+HUD trong game: SceneryGapPolish/HUD-view-0..2.png. Chi tiết và cách xem trong Unity: BAN_GIAO.txt.

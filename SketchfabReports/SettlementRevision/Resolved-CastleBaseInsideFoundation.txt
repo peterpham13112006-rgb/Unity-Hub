@@ -1,0 +1,4 @@
+System.Exception: Castle base is not walkable 1
+  at ArchipelagoExpansionPass.SetSettlementSeats (IslandLife.IslandSettlementRevision revision) [0x00106] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\ArchipelagoSettlementLayout.cs:218 
+  at ArchipelagoExpansionPass.FinishSettlementSeats () [0x00212] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\ArchipelagoSettlementLayout.cs:224 
+  at IslandSettlementRevisionPass.Poll () [0x00057] in D:\SQL\DUANLON\IslandSurvival3D\Assets\Editor\IslandSettlementRevisionPass.cs:18 

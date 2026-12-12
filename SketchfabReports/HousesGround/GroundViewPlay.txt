@@ -1,0 +1,3 @@
+Safe terrain locations=6; each checks 3 modes x 5 pitches x 4 yaws, camera origin and 4 near-plane corners.
+Camera poses=360; terrain/near-plane samples=1449; minimum clearance=0.0869; original stone supports=85
+Shader compilation and terrain clearance passed; source G camera modes unchanged; isolated profile, user save unchanged. RuntimeErrors=0; Passed=True

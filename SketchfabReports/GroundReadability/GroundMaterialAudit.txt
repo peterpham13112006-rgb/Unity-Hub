@@ -1,0 +1,80 @@
+GROUND MATERIAL AUDIT AND IMPLEMENTATION PROPOSAL
+Read-only inspection completed 2026-12-11. Production assets were not changed by this audit.
+
+PRODUCTION SCENE
+Assets/Scenes/IslandLifeFinal.unity
+Physical ground inventory: 21 colliders, matching GapLandscape/Audit.txt.
+5 original coast colliders + 2 Issum high-ground colliders + 1 EastShore collider + 1 BenDong collider + 6 annex land colliders + 6 real connector colliders.
+Main island renders MarketNorth/Generated/Pass-20261120_170553_825/GardenRoadGround.asset, but collides with original Coast_0.asset. The four outer islands render/collide with Coast_1..4.asset. High-ground render meshes are OpenWorld replacements; their physical colliders remain original. Never change those physical assets for this visual pass.
+
+CONFIRMED CAUSES
+1. CoastalLand.cs AddFace uses Perlin noise at point.x*.17/point.z*.16 to assign entire triangles to grass material slots 2/3/4.
+2. NaturalGround.shader and OpenWorldGround.shader replace grass with 65 percent tinted forest soil plus 35 percent dimmed grass texture. Albedo is further multiplied by .82..1.12 macro noise at world*.39. Soil samples are also mixed using world*.73 noise. Rain adds world*.92/2.2 dark blotches.
+3. Terrain_TropicalGrass_Albedo.png is only 512x512 and visually a smooth green noise wash, without natural blade detail. Its provenance is not established by the records inspected. Increasing its importer maximum will not create detail.
+4. Terrain_TropicalGrass_Normal.png is 512x512, textureType 0 Default, sRGB 1, aniso 1, while the shader calls UnpackNormalScale. It needs NormalMap/linear import. Forest-ground normal is correctly NormalMap/linear, aniso 4.
+5. UV mismatch is not the cause: both current shaders ignore mesh UV and sample world coordinates.
+6. Reference/Harbor/Southwest overlays have deterministic route-distance vertex masks with alpha feathers. Their original ReferenceGround materials have been replaced in the production scene. Do not edit the unused original and assume the scene changed.
+7. East-Meadow.mat still uses URP Lit and a green-tinted forest-soil texture, so it needs an explicit material-copy binding in the new pass.
+
+CURRENT ACTIVE MATERIAL OWNERS
+Path prefix NL = Assets/IslandLifeFinal/NaturalLandscape/Materials/.
+All NL Ground materials use NaturalGround shader GUID 084bf7e8983c8a04383795557548e6b1.
+NL Ground-0: most kingdom lanes/yards; some inactive historic BenDong paths. GUID 0563c73a6b3f84540a0a2c402f2c1fc3
+NL Ground-1: forest/mine lanes. GUID d4e9b2b6004a449468e0e5459decaae5
+NL Ground-2: branch roads 1..4. GUID d2838905258019e4c9c83782b8dd6a2d
+NL Ground-3: coast slot 1 on all five original coasts. GUID 35c14bd00eb67b145ae778e4efb8ed9d
+NL Ground-4/5/6: outer-island grass slots 2/3/4. GUIDs f73e5379c90cbd6419521ad235fbd222 / 51bbf7482552f544f85c6831e462eb66 / f9eeb8449d2ec654483f0024129faa65
+NL Ground-7: branch roads 5..8. GUID 6aec8b1de035fd84393b31fec74d737f
+NL Ground-8: main-island slot 0. GUID 67d86f6fddc5806419f0e4fd7dc83dbf
+NL Ground-9/10/11: main-island grass slots 2/3/4. GUIDs 6e7188830fc889d4b88fe7aa18230023 / 0499807ebf1be2e44be49a4f51636c1e / 38853023b197ecb4f80e9c18d246dc88
+NL Ground-12/13/14: main-island road slots 6/7/8. GUIDs 3e6d34b6c3e813b4096e073120fce646 / c0ab58ed790a86b4589e4ff846d59ed8 / bdccbdfd6d74ae9458fae58f6693a50f
+NL Ground-15: harbor road, HousesGround/GroundFit-20261204_094953/Road-0.asset. GUID 88efe02c0353e76429d933b286629ca0
+NL Ground-16: HarborGarden overlay. GUID aa6496709b433ee479b52c4f0b559462
+NL Ground-17/18: MarketRoads opaque center/feather. GUIDs f0e42fd082e41864b92a9436dc5fdc13 / c5d127ee5e67be5468fa45024417d7aa
+NL Ground-19: East beach feather. GUID bbfbf05ade273a2418f64fd2eb90674f
+NL Ground-20: East road feather. GUID a067795a74ad7b9428a2a52c020b29b8
+NL Ground-21: SouthwestGround overlay. GUID cf280bd780434c84cb5c562f0ee96d8a
+NL Ground-22: VongTrieu reference overlay, FBX prefab override. GUID b7ab8d619c046924e8b0169c3fb4d809
+Ground-16/18/19/20/21/22: UseColor 1, ZWrite 0, queue 2021. Ground-17: UseColor 1, ZWrite 1, queue 2020. Main grass 9/10/11: fixed grass mode, UseColor 0.
+
+Other active owners:
+ArchipelagoExpansion/Ground-0..5.mat: annex Land-0..5.asset; UseColor 1, GroundMode 1, ZWrite 1, queue 2015.
+GUIDs 3a5eaa5df1b55c4409945967c7784041 / e6e39752561f7e343a9123fab35c6a6a / 41ab17bede11b924db9c00dd664d4038 / b29c65881eb3d0e4982197f888bd5285 / 6b734a4a0f7cd3d4d86cdd006039106b / d6e51eb2a427e0049af646f543f03114.
+SMGSlum/Materials/SlumCoast.mat: BenDongCoast render; Natural shader; UseColor 1, GroundMode 0, ZWrite 1, queue 2020; GUID 3f1bf4e0b87a5a84c8ac72de2c880cac.
+OpenWorld/Ground-1.mat: high-ground grass, GUID a3da01c963abb8540b395c3d9dedc377.
+OpenWorld/Ground-3.mat: high-ground rock, GUID fbe26f6bcfd2c5d47b106fa10803621d.
+OpenWorld shader GUID c4fe4f28e98b0a144ae880a0017c25fd.
+ReferenceGround/Materials/East-Meadow.mat: EastSurface, URP Lit; GUID 1eab96410f642414392a0dfd14e99c7b.
+Six real connectors use JapaneseIsland/Materials/JI_Wood_Dark.mat and must retain their surfaces/physics.
+
+SHORE MODE CLARIFICATION
+Current Ground-3 and Ground-8 are GroundMode 0, UseColor 0, BaseMap forest_ground_04_Diffuse_1k.jpg, BumpMap forest_ground_04_nor_gl_1k.jpg. Ground-19 EastBeachBlend is GroundMode 1, UseColor 1, and also binds forest soil. Thus the current materials do NOT preserve true sand semantics despite their coast/beach ownership. Original CoastalLand bands 0/1 represent lower/upper shore (height < sea+.26 / sea+.78). Do not infer current material mode from its slot name. If beach is restored, do so explicitly on NEW material copies with GroundMode 2 and sand albedo/normal, excluding those copies from the road/grass atlas. Original cliff slot 5 retains Coast-Tint-3 URP Lit. OpenWorld mode 3 must retain rock projection.
+
+TEXTURE PROVENANCE
+ReferenceGround/Textures/forest_ground_04_*_1k.jpg: genuine 1024x1024 Poly Haven set; download/source metadata exists in SketchfabReports/ReferenceGround/PolyHaven-files.json.
+Diffuse GUID e9debc8f27f6202428945b18aa9a4afa; normal GUID 19b5a9fb0eb6baf40bbf1484fcc1aeee; roughness GUID 7572a90107cb84047b4dc1d7bb125ca3; AO GUID b1b003fa1ffb379459bf86e737904221.
+Tropical grass albedo GUID 7e2462e297047054d86804ea1a5e1012; normal GUID 4cf0c19d82e936f4eae4ea03cd79d1a1.
+
+AGREED IMPLEMENTATION SHAPE, AWAITING BEFORE CAPTURE AND ROOT GO
+Own only NaturalGround.shader, OpenWorldGround.shader, a shared HLSL include under NaturalLandscape, and the wrong grass-normal importer correction after the backup/Before gate.
+Add _ZoneTex default black, _ZoneWorld=(minX,minZ,invWidth,invHeight), and _UseZones default 0. New material copies can enable the atlas during Preview. Modes >=2 ignore the atlas; grass/dirt modes sample zone red when enabled. Outside atlas bounds, preserve the authored fallback. Fallback vertex dirt uses smoothstep(.32,.68,vertexRed); alpha remains unchanged.
+One shared evaluator supplies both ground shaders: true grass texture multiplied by GrassColor, true soil texture multiplied by BaseColor, deterministic border-only interpolation, no 65-percent soil contamination, no .82..1.12 macro color modulation. Rain affects subtle relief/smoothness with small uniform darkening, preserving clear dirt and grass zones. Existing puddle geometry/shaders remain intact.
+Preserve all original alpha/depth/cull/shadow/fog behavior and OpenWorld rock projection. Keep UnityPerMaterial layouts identical in Forward, DepthOnly and DepthNormals passes.
+Root authors atlas from actual road/yard footprints and settlement streets; no random zoning noise. Roads, village yards and clay pit remain coherent matte brown. Large meadow/slope grass zones stay continuous. Wheel tracks/runnels are relief INSIDE dirt, not separate color islands. Castle uphill route remains readable from distance.
+Suggested new-copy starting values with proper natural PBR sources: soil BaseColor=(.92,.86,.74,1), grass GrassColor=(.72,.80,.60,1), soil relief .45..60, grass relief .35..45; establish final tint from captured daylight views. Material tint is a multiplier, not a flat final color. Avoid doubling tint on already green textures. Retain roughness-driven low smoothness approximately .025..16 for dry dirt, cap rainy dirt around .24..30 instead of .52.
+No postprocessing, lighting, geometry, collider, NavMesh, door, NPC or mission mutation is part of this shader task.
+
+PLAN UPDATE: REAL LEAFY GRASS SOURCE AND REVERSIBLE PREVIEW
+Root acquired CC0 Poly Haven leafy_grass_diff_1k.jpg and leafy_grass_nor_gl_1k.jpg under GroundReadability/Textures with primary-source metadata/checksums. The texture contains brown leaf/soil hues, so cleaned grass uses luminance detail with one green GrassColor instead of the source hue. Initial GrassColor should be approximately (.25,.36,.16,1), calibrated in daylight.
+Measured diffuse luminance after sRGB-to-linear conversion: median .2313, 5th percentile .1412, 95th percentile .3927. clamp(luma*2.2,.70,1.15) would flatten 84.2 percent of pixels to .70. Proposed detail remap is clamp(sqrt(luma)*.90+.55,.78,1.12): median .983, 5th/95th approximately .888/1.114, retaining natural detail without brown-green camouflage.
+Proposed safe preview: _UseZones 0 keeps legacy shader appearance; new copied materials set _UseZones 1 to activate the clean evaluator and atlas. Clean materials outside atlas bounds use the authored fallback. Modes 2/3 skip atlas and can still use the clean evaluator. The legacy branch preserves original values for reversible material-binding preview. This final gate behavior awaits root confirmation/GO.
+
+IMPLEMENTED AFTER ROOT GO, 2026-12-11
+Root confirmed Before: 24 images, zero runtime errors, exact restored scene; backup GroundAndClayRoute-20261211_121939.
+NaturalGround.shader and OpenWorldGround.shader now share CleanGroundSurface.hlsl. All three passes include one identical UnityPerMaterial declaration. The three new properties default _UseZones to 0, preserving legacy material appearance. Copies with _UseZones 1 receive the atlas for soil/grass modes and the clean evaluator; mode 2/3 remain outside atlas classification. Outside atlas bounds or with an invalid atlas rectangle, authored vertex/mode fallback remains available. Existing alpha/depth/fog/shadow and OpenWorld rock projection are retained.
+Clean grass uses luminance remap sqrt(luma)*.90+.55 clamped .78..1.12 with uniform GrassColor. It contains no soil albedo or brown source hue. Clean soil samples the original detailed soil texture directly. Clean rain is uniform and subtle, dirt smoothness capped at .24, grass at .16, with no new rain color islands. Soil AO is excluded from grass.
+No original normal importer metadata was changed, per final root instruction: the new CC0 grass normal is used on material copies; root owns new texture import and WarmSand_Normal correction. No Unity actions were executed by the shader agent.
+Static validation passed: both shaders have three shared include references, one definition of each new property, balanced braces, existing alpha/depth masks; include has one CBUFFER and an opt-in clean branch. Unity compiler/runtime validation remains root-owned.
+
+ACCEPTANCE CHECKS
+Before/After overview plus player-height views for all six islands and six annexes; check dry/wet, castle climb, village yards, clay pit, road/meadow border, shoreline and high-ground rock. Hash collider meshes, NavMesh assets and road geometry; compare door thresholds and NPC references. Verify compiler errors, shader messages and atlas coverage before production material binding.

@@ -1,0 +1,29 @@
+00:06.031  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\ErodedBridge-preview.png'
+00:07.578  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\FlatStone-0-preview.png'
+00:09.219  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\FlatStone-1-preview.png'
+00:10.734  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\FlatStone-2-preview.png'
+00:13.203  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\AbandonedWatchHut-preview.png'
+00:16.422  render           | Saved: 'D:\SQL\DUANLON\IslandSurvival3D\SketchfabReports\ClayRoute\Blender\AbandonedWatchHut-interior-preview.png'
+00:16.422  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:16.422  reports          | WARNING Path 'C:\Program Files\Blender Foundation\Blender 5.3\5.3\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+00:16.422  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Admin\.thumbnails\large\blender_12924_d5b6a3a69a2a086c19ed8a499df99f79.png.png"
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\ErodedBridge.fbx'
+export finished in 0.0257 sec.
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-0.fbx'
+export finished in 0.0043 sec.
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-1.fbx'
+export finished in 0.0036 sec.
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-2.fbx'
+export finished in 0.0040 sec.
+
+FBX export starting... 'D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\AbandonedWatchHut.fbx'
+export finished in 0.0677 sec.
+Info: Saved as "ClayRouteProduction.blend"
+CLAY_ROUTE_PRODUCTION_DONE {"blender_version": "5.3.0", "unit_metres": 1, "basis": "Blender +X right,+Y bow,+Z up; normalize FBX using exact U_Origin/U_Up/U_Bow", "assets": [{"name": "ErodedBridge", "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\ErodedBridge.fbx", "meshes": 51, "vertices": 2186, "triangles": 4168, "blender_bounds_min": [-0.31088167428970337, -0.6005246043205261, -0.6009146571159363], "blender_bounds_max": [0.2987847328186035, 0.6002285480499268, 0.0009999999310821295], "unity_dimensions_X_Y_Z": [0.6096664071083069, 0.6019146570470184, 1.2007531523704529], "semantic_materials": ["Iron", "Moss", "WoodCut", "WoodWeathered"], "markers": {"U_Origin": [0, 0, 0], "U_Up": [0, 0, 1], "U_Bow": [0, 1, 0]}, "note_anchor_blender": null}, {"name": "FlatStone-0", "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-0.fbx", "meshes": 1, "vertices": 188, "triangles": 372, "blender_bounds_min": [-0.2295057624578476, -0.25967490673065186, -0.11999999731779099], "blender_bounds_max": [0.22972361743450165, 0.2590031027793884, 0.0], "unity_dimensions_X_Y_Z": [0.45922937989234924, 0.11999999731779099, 0.5186780095100403], "semantic_materials": ["Moss", "StoneDry", "StoneWet"], "markers": {"U_Origin": [0, 0, 0], "U_Up": [0, 0, 1], "U_Bow": [0, 1, 0]}, "note_anchor_blender": null}, {"name": "FlatStone-1", "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-1.fbx", "meshes": 1, "vertices": 180, "triangles": 356, "blender_bounds_min": [-0.2242809534072876, -0.26364973187446594, -0.11500000208616257], "blender_bounds_max": [0.22405575215816498, 0.26467442512512207, 0.0], "unity_dimensions_X_Y_Z": [0.4483367055654526, 0.11500000208616257, 0.528324156999588], "semantic_materials": ["Moss", "StoneDry", "StoneWet"], "markers": {"U_Origin": [0, 0, 0], "U_Up": [0, 0, 1], "U_Bow": [0, 1, 0]}, "note_anchor_blender": null}, {"name": "FlatStone-2", "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\FlatStone-2.fbx", "meshes": 1, "vertices": 188, "triangles": 372, "blender_bounds_min": [-0.23921798169612885, -0.24970726668834686, -0.11999999731779099], "blender_bounds_max": [0.239710733294487, 0.2489289492368698, 0.0], "unity_dimensions_X_Y_Z": [0.47892871499061584, 0.11999999731779099, 0.4986362159252167], "semantic_materials": ["Moss", "StoneDry", "StoneWet"], "markers": {"U_Origin": [0, 0, 0], "U_Up": [0, 0, 1], "U_Bow": [0, 1, 0]}, "note_anchor_blender": null}, {"name": "AbandonedWatchHut", "file": "D:\\SQL\\DUANLON\\IslandSurvival3D\\SketchfabReports\\ClayRoute\\Blender\\Exports\\AbandonedWatchHut.fbx", "meshes": 159, "vertices": 8970, "triangles": 17304, "blender_bounds_min": [-0.6000000238418579, -0.6000000238418579, -0.048243649303913116], "blender_bounds_max": [0.6000000238418579, 0.6000000238418579, 1.0040839910507202], "unity_dimensions_X_Y_Z": [1.2000000476837158, 1.0523276403546333, 1.2000000476837158], "semantic_materials": ["Iron", "Moss", "Paper", "Roof", "WoodCut", "WoodWeathered"], "markers": {"U_Origin": [0, 0, 0], "U_Up": [0, 0, 1], "U_Bow": [0, 1, 0]}, "note_anchor_blender": [-0.24500000476837158, 0.2750000059604645, 0.3569999933242798]}]}
+
+Blender quit

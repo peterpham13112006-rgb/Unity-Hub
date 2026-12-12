@@ -1,0 +1,4 @@
+PASS actual camera mode Thứ nhất meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:905.55, y:361.26, width:248.64, height:85.67)
+PASS actual camera mode Qua vai meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:882.88, y:361.26, width:248.64, height:85.67)
+PASS actual camera mode Thứ ba meter indicator, viewport/minimap/interaction clearance; dock interaction active=False rect=(x:897.29, y:258.56, width:248.64, height:85.67)
+Passed=True; RuntimeErrors=0; Stage=17; layout-only checks use the saved scene and three native dock camera modes, with unconditional interaction clearance; no hardware input synthesized. Camera pose overrides are runtime-only for direction/occlusion fixtures.
